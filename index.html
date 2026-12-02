@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAMM · How Should Robots Act?</title>
+  <meta name="description" content="A benchmark for preference-aligned mobile manipulation. Explore four ways to tidy a kitchen, simulation results, and real-world Unitree G1D rollouts.">
+  <meta name="theme-color" content="#171b19">
+  <meta property="og:title" content="PAMM · How Should Robots Act?">
+  <meta property="og:description" content="Evaluating Preference-Aligned Mobile Manipulation in simulated kitchens and on a real robot.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hcplab-sysu.github.io/PAMM/">
+  <meta property="og:image" content="https://hcplab-sysu.github.io/PAMM/assets/media/hero.jpg">
+  <link rel="canonical" href="https://hcplab-sysu.github.io/PAMM/">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 24V12.5a5 5 0 0 1 10 0V20a3.5 3.5 0 0 0 7 0V9"/><circle cx="24" cy="7.5" r="2" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-paper" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4v13H6zM14 3.5v5h4M9 12h6M9 15.5h5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.5v15l12-7.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 5h4v14H6zm8 0h4v14h-4z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v12c0 4 16 4 16 0v-12M4 11.5c0 4 16 4 16 0"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="PAMM home"><span class="mark"><svg><use href="#i-mark"/></svg></span>PAMM</a>
+      <nav id="site-nav" aria-label="Sections">
+        <a href="#film">Film</a><a href="#benchmark">Benchmark</a><a href="#results">Results</a><a href="#episodes">Episodes</a><a href="#publication">Resources</a>
+      </nav>
+      <a class="nav-paper" href="https://arxiv.org/abs/2612.02116"><svg class="icon"><use href="#i-paper"/></svg>Paper</a>
+      <button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" hidden><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <video id="hero-motion" class="hero-media" poster="assets/media/hero.jpg" muted playsinline loop preload="none" aria-hidden="true"></video>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span></span>Robotics research <i>/</i> December 2026</p>
+          <h1 id="hero-title">How Should<br><em>Robots Act?</em></h1>
+          <p class="subtitle">Evaluating Preference-Aligned<br class="desktop-break"> Mobile Manipulation</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#film" id="watch-film"><svg class="icon"><use href="#i-play"/></svg>Watch film</a>
+            <a class="button glass" href="https://arxiv.org/abs/2612.02116"><svg class="icon"><use href="#i-paper"/></svg>Read paper</a>
+          </div>
+        </div>
+        <div class="hero-camera"><span>Unitree G1D <i>/</i> Real-world rollout</span><button id="motion-toggle" class="motion-toggle" hidden aria-label="Play background video"><svg class="icon"><use href="#i-play"/></svg></button></div>
+      </div>
+    </section>
+    <div class="stats-band">
+      <dl class="wrap stats">
+        <div><dt>Simulation demonstrations</dt><dd>2,284</dd></div>
+        <div><dt>Real-world demonstrations</dt><dd>400</dd></div>
+        <div><dt>Simulation test tasks</dt><dd>234</dd></div>
+        <div><dt>Process preferences</dt><dd>4</dd></div>
+      </dl>
+    </div>
+    <section class="section wrap" id="film" aria-labelledby="film-title">
+      <div class="section-intro">
+        <div><p class="eyebrow">Project film</p><h2 id="film-title">Inside <em>PAMM.</em></h2></div>
+        <p>Two robots can leave a kitchen equally tidy. One groups utensils before putting them away. The other takes the shortest trip. PAMM measures how closely each sequence follows the user’s priorities.</p>
+      </div>
+      <figure class="film-frame">
+        <video id="film-player" controls playsinline preload="none" width="1440" height="810" poster="assets/media/overview.jpg" aria-label="PAMM project film"><source src="assets/media/overview.mp4" type="video/mp4"></video>
+        <figcaption><span class="film-name"><span class="amber-rule"></span>PAMM project film</span><span>Simulation &amp; real-world demonstrations</span></figcaption>
+      </figure>
+    </section>
+    <section class="section paper-band" id="benchmark" aria-labelledby="benchmark-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow">The benchmark</p><h2 id="benchmark-title">One kitchen, <em>four priorities.</em></h2></div>
+          <p>The instruction is “Tidy the kitchen.” The objects and their storage locations stay fixed. A preference changes the route, the order of pickups, and where the robot stages objects along the way.</p>
+        </div>
+        <dl class="preference-key">
+          <div><dt><span class="pref-dot functional"></span>Functional</dt><dd>Bring items used together to the same workspace.</dd></div>
+          <div><dt><span class="pref-dot categorical"></span>Categorical</dt><dd>Group items of the same category before stowing them.</dd></div>
+          <div><dt><span class="pref-dot greedy"></span>Greedy</dt><dd>Return the most accessible object with minimal travel.</dd></div>
+          <div><dt><span class="pref-dot safety"></span>Safety</dt><dd>Resolve hazards early and keep fragile objects secure.</dd></div>
+        </dl>
+        <div class="figure-explorer" data-tabs>
+          <div class="tab-strip" role="group" aria-label="Benchmark figures">
+            <button data-panel="fig-preferences" aria-pressed="true">Preference example</button>
+            <button data-panel="fig-task" aria-pressed="false">Task overview</button>
+            <button data-panel="fig-data" aria-pressed="false">Data collection</button>
+            <button data-panel="fig-lab" aria-pressed="false">Robot setup</button>
+          </div>
+          <figure id="fig-preferences" class="paper-figure">
+            <a href="assets/figures/preferences.pdf" aria-label="Open the full preference example figure"><img src="assets/figures/preferences.webp" width="2180" height="772" loading="lazy" alt="Four routes in one kitchen illustrate staging a cup, stowing it directly, using a sprayer first, and closing an open drawer first."></a>
+            <figcaption><p><strong>A change of priority changes the next move.</strong> Categorical favors a stop at the utensils. Greedy takes the cup straight to the drawer. Safety closes the open drawer before the robot handles the sprayer.</p><a href="assets/figures/preferences.pdf">Original PDF</a></figcaption>
+          </figure>
+          <figure id="fig-task" class="paper-figure">
+            <a href="assets/figures/overview.pdf" aria-label="Open the full task overview figure"><img src="assets/figures/overview.webp" width="2180" height="813" loading="lazy" alt="PAMM combines a shared terminal arrangement with four process preferences across simulated and physical environments."></a>
+            <figcaption><p><strong>Task specification.</strong> Each task distributes four to six objects across two to four surfaces. The goal specifies their final homes and the preference specifies how to get there.</p><a href="assets/figures/overview.pdf">Original PDF</a></figcaption>
+          </figure>
+          <figure id="fig-data" class="paper-figure">
+            <a href="assets/figures/collection.pdf" aria-label="Open the full data collection figure"><img src="assets/figures/collection.webp" width="2180" height="1331" loading="lazy" alt="Collection pipeline from layout generation and preference conflicts through planning, recovery, and trajectory verification."></a>
+            <figcaption><p><strong>From scenes to demonstrations.</strong> A planner orders object transfers, retries failed actions, and calls for human corrections when needed. The Franka training set spans 20 simulated kitchens.</p><a href="assets/figures/collection.pdf">Original PDF</a></figcaption>
+          </figure>
+          <figure id="fig-lab" class="paper-figure">
+            <a href="assets/figures/environment.pdf" aria-label="Open the full real-world setup figure"><img src="assets/figures/environment.webp" width="2180" height="984" loading="lazy" alt="Physical test area, mobile Unitree G1D, storage furniture, fruit, bottles, and packaged objects used in the hardware experiments."></a>
+            <figcaption><p><strong>The hardware setup.</strong> Human operators collected 400 demonstrations through VR teleoperation on the Unitree G1D. Five physical layouts were used to evaluate direct and harness-guided execution.</p><a href="assets/figures/environment.pdf">Original PDF</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="section results-section" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow">Evaluation</p><h2 id="results-title">What does the <em>robot achieve?</em></h2></div>
+          <p>Task success measures the final arrangement. Independent subgoal success credits individual goals. Preference compliance tracks behavior through the episode, and preference satisfaction scores the final step.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-controls">
+            <div class="segmented" role="group" aria-label="Evaluation environment"><button type="button" data-study="sim" aria-pressed="true">Simulation</button><button type="button" data-study="real" aria-pressed="false">Real robot</button></div>
+            <label class="metric-select" id="study-picker">Study <select id="sim-study"><option value="sim">Reinforcement learning</option><option value="imitation">Imitation learning</option><option value="language">Language-guided control</option></select></label>
+            <label class="metric-select">Metric <select id="metric"><option value="ISR">Independent subgoal success</option><option value="PC">Preference compliance</option><option value="PS">Preference satisfaction</option><option value="SR">Task success</option></select></label>
+          </div>
+          <div class="chart-layout">
+            <div><h3 id="chart-title">Learning from preference rewards</h3><p id="chart-note">Starting from a mixed-preference checkpoint, reinforcement learning raises π0.5’s independent subgoal success across all four preferences.</p><a class="source-link" id="chart-source" href="https://arxiv.org/pdf/2612.02116#page=7">Paper · Table 1(b)</a></div>
+            <div class="chart" role="group" aria-labelledby="chart-title"><div id="chart-legend" class="legend"></div><div id="chart-rows"></div><p class="chart-unit">Percentage · 0–100%</p></div>
+          </div>
+          <noscript><p>Simulation independent subgoal success for π0.5 before and after reinforcement learning (%) — Functional 26.81 / 52.04, Categorical 24.49 / 52.35, Greedy 25.00 / 48.33, Safety 19.44 / 56.50. <a href="https://arxiv.org/pdf/2612.02116#page=21">Real-world results in Table 8</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="episodes" aria-labelledby="episodes-title">
+      <div class="section-intro">
+        <div><p class="eyebrow">Case studies</p><h2 id="episodes-title">Watch the <em>episodes.</em></h2></div>
+        <p>Follow the planner’s instructions and camera observations in RoboCasa, then see how the G1D handles household objects in the lab.</p>
+      </div>
+      <div class="segmented light" role="group" aria-label="Episode environment"><button data-environment="sim" aria-pressed="true">Simulation <small>3</small></button><button data-environment="real" aria-pressed="false">Real robot <small>6</small></button></div>
+      <div class="episode-grid">
+        <figure class="episode-feature">
+          <div class="episode-screen"><video id="episode-video" controls playsinline preload="none" poster="assets/media/sim-24.jpg" src="assets/media/sim-24.mp4" width="1280" height="720" aria-label="Case 24, Functional grouping"></video></div>
+          <figcaption aria-live="polite"><p class="eyebrow" id="episode-meta">RoboCasa · Case 24 · Functional</p><h3 id="episode-title">Recognizing the sprayer</h3><p id="episode-caption">A wrist-camera view reveals a spray head. The planner redirects the bottle to the sink, and the action reviewer opens the gripper beside the dish brush.</p></figcaption>
+        </figure>
+        <div class="episode-list" id="episode-list" aria-label="Choose an episode"></div>
+      </div>
+      <noscript><p>Watch simulation cases <a href="assets/media/sim-24.mp4">24</a>, <a href="assets/media/sim-26.mp4">26</a>, and <a href="assets/media/sim-15.mp4">15</a>. G1D excerpts: <a href="assets/media/real-01.mp4">1</a>, <a href="assets/media/real-02.mp4">2</a>, <a href="assets/media/real-03.mp4">3</a>, <a href="assets/media/real-04.mp4">4</a>, <a href="assets/media/real-05.mp4">5</a>, <a href="assets/media/real-06.mp4">6</a>.</p></noscript>
+    </section>
+    <section class="section paper-band publication" id="publication" aria-labelledby="publication-title">
+      <div class="wrap">
+        <p class="eyebrow">Publication &amp; resources</p>
+        <h2 id="publication-title">How Should Robots Act? <em>Evaluating Preference-Aligned Mobile Manipulation</em></h2>
+        <p class="authors"><span>Xinshuai Song<sup>1*</sup></span><span>Erqi Fang<sup>2*</sup></span><span>Qianran Sun<sup>1</sup></span><span>Han Huang<sup>3</sup></span><span>Jianheng Ye<sup>1</sup></span><span>Tao Pu<sup>5</sup></span><span>Yang Liu<sup>1,5†</sup></span><span>Liang Lin<sup>1,4,5</sup></span></p>
+        <p class="affiliations"><span><sup>1</sup> Sun Yat-sen University</span><span><sup>2</sup> Southern University of Science and Technology</span><span><sup>3</sup> South China University of Technology</span><span><sup>4</sup> Peng Cheng Laboratory</span><span><sup>5</sup> X-Era AI Lab</span></p>
+        <p class="author-note">* Equal contribution <span>† Corresponding author</span></p>
+        <div class="resource-links">
+          <a href="https://arxiv.org/abs/2612.02116"><svg class="icon"><use href="#i-paper"/></svg><span><strong>Paper</strong><small>arXiv · 2612.02116</small></span></a>
+          <a href="https://github.com/HCPLab-SYSU/PAMM"><svg class="icon"><use href="#i-code"/></svg><span><strong>Code</strong><small>GitHub · HCPLab-SYSU/PAMM</small></span></a>
+          <a href="https://huggingface.co/pamm-project"><svg class="icon"><use href="#i-data"/></svg><span><strong>Datasets &amp; models</strong><small>Hugging Face · pamm-project</small></span></a>
+        </div>
+        <p class="release">Code, datasets, and models are scheduled for release before December 15, 2026.</p>
+        <details class="citation"><summary>Cite this work <span>BibTeX</span></summary><div><pre id="bibtex">@article{song2026pamm,
+  title   = {How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation},
+  author  = {Song, Xinshuai and Fang, Erqi and Sun, Qianran and Huang, Han and
+             Ye, Jianheng and Pu, Tao and Liu, Yang and Lin, Liang},
+  journal = {arXiv preprint arXiv:2612.02116},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.02116}
+}</pre><button id="copy-citation" hidden><svg class="icon"><use href="#i-copy"/></svg><span>Copy BibTeX</span></button></div></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#top"><span class="mark"><svg><use href="#i-mark"/></svg></span>PAMM</a><span>Preference-Aligned Mobile Manipulation</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
