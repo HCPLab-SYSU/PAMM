@@ -22,19 +22,19 @@ button, a, select, summary { -webkit-tap-highlight-color:transparent }
 .icon { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; flex:none }
 .skip { position:fixed; left:16px; top:-80px; z-index:9; background:white; padding:12px 18px }
 .skip:focus { top:8px }
-.topbar { position:sticky; top:0; z-index:6; background:rgba(22,27,24,.97); color:#f9f8f2; border-bottom:1px solid #ffffff20 }
+.topbar { position:sticky; top:0; z-index:6; background:#fff; color:var(--ink); border-bottom:1px solid var(--line) }
 .nav-inner { display:flex; align-items:center; gap:32px; min-height:var(--header) }
-.brand { display:inline-flex; align-items:center; gap:.53rem; text-decoration:none; font-size:1.48rem; font-weight:700; letter-spacing:-.065em; line-height:1 }
-.mark { display:grid; place-items:center; width:30px; height:30px; border-radius:7px; background:var(--amber); color:var(--ink) }
-.mark svg { display:block; width:100%; height:100% }
+.brand { display:inline-flex; align-items:center; text-decoration:none; flex:none }
+.brand img { display:block; width:156px; height:auto; margin-inline:-24px -29px; image-rendering:pixelated }
 #site-nav { display:flex; gap:clamp(15px,2.6vw,38px); margin-left:auto; align-items:center }
 #site-nav a,.nav-paper { text-decoration:none; font-size:.91rem; font-weight:550 }
-#site-nav a { color:#d8ded7; padding:.5rem 0; border-bottom:1px solid transparent }
-#site-nav a:hover,#site-nav a[aria-current] { color:var(--amber); border-color:currentColor }
+#site-nav a { color:#37423b; padding:.5rem 0; border-bottom:1px solid transparent }
+#site-nav a:hover,#site-nav a[aria-current] { color:#784818; border-color:currentColor }
 .nav-paper { display:flex; align-items:center; gap:6px; padding:6px 14px; border:1px solid #7c857d; border-radius:100px }
 .nav-paper .icon { width:15px; height:15px }
-.nav-paper:hover,.motion-toggle:hover { color:var(--amber); border-color:var(--amber) }
-.menu-button { color:white; border:0; background:transparent; padding:8px }
+.nav-paper:hover { background:#f1f3ed; border-color:#738075 }
+.motion-toggle:hover { color:var(--amber); border-color:var(--amber) }
+.menu-button { color:var(--ink); border:0; background:transparent; padding:8px }
 .hero { position:relative; isolation:isolate; background:#202824; color:var(--white); overflow:hidden }
 .hero-media,.hero-shade { position:absolute; inset:0; width:100%; height:100%; z-index:-1 }
 .hero-media { object-fit:cover; object-position:center 44% }
@@ -160,7 +160,7 @@ sup { font-size:.68em; line-height:0 }
 pre { overflow-x:auto; background:#e8ebe4; border-radius:8px; padding:15px; font:.84rem/1.5 var(--mono) }
 #copy-citation { display:inline-flex; gap:8px; align-items:center; font-size:.85rem; border:1px solid #bfc7be; background:transparent; border-radius:7px; padding:7px 10px }
 #copy-citation .icon { width:16px; height:16px }
-footer { background:var(--dark); color:#d2dad3 }
+footer { background:white; color:var(--muted) }
 .footer-inner { min-height:88px; display:flex; align-items:center; gap:22px; font-size:.87rem }
 .footer-inner>a:last-child { margin-left:auto }
 @media (min-width:781px) { .menu-button { display:none } }
@@ -174,7 +174,7 @@ footer { background:var(--dark); color:#d2dad3 }
   .nav-inner { gap:10px; flex-wrap:wrap }
   .nav-paper { margin-left:auto }
   #site-nav { order:4; width:100%; justify-content:space-between; margin:0; gap:5px; padding-bottom:8px }
-  .js #site-nav { display:none; position:absolute; inset:var(--header) 0 auto; background:#181e19; padding:12px var(--gutter) 18px; border-top:1px solid #424b43 }
+  .js #site-nav { display:none; position:absolute; inset:var(--header) 0 auto; background:#fff; padding:12px var(--gutter) 18px; border-top:1px solid var(--line) }
   .js #site-nav.open { display:grid }
   .hero-copy { max-width:75% }
   .hero-inner { min-height:525px }
