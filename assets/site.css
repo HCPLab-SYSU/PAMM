@@ -189,7 +189,7 @@ footer { background:white; color:var(--muted) }
 @media (max-width:520px) {
   .hero-inner { min-height:590px; justify-content:flex-end; padding-block:190px 63px }
   .hero-copy { max-width:100% }
-  .hero-media { object-position:72% center }
+  .hero-media { object-position:84% center }
   .hero-shade { background:linear-gradient(0deg,rgba(12,19,15,.96) 0%,rgba(12,19,15,.87) 26%,rgba(12,19,15,.51) 52%,rgba(12,19,15,.09) 80%),linear-gradient(90deg,#151c174d,transparent 65%) }
   h1 { font-size:clamp(2.85rem,15vw,4.75rem) }
   .subtitle { margin-top:16px; font-size:1.15rem }
