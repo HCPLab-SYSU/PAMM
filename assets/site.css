@@ -25,7 +25,7 @@ button, a, select, summary { -webkit-tap-highlight-color:transparent }
 .topbar { position:sticky; top:0; z-index:6; background:#fff; color:var(--ink); border-bottom:1px solid var(--line) }
 .nav-inner { display:flex; align-items:center; gap:32px; min-height:var(--header) }
 .brand { display:inline-flex; align-items:center; text-decoration:none; flex:none }
-.brand img { display:block; width:156px; height:auto; margin-inline:-24px -29px; image-rendering:pixelated }
+.brand img { display:block; width:180px; max-width:none; flex:none; height:auto; margin-inline:-28px -43px; image-rendering:pixelated }
 #site-nav { display:flex; gap:clamp(15px,2.6vw,38px); margin-left:auto; align-items:center }
 #site-nav a,.nav-paper { text-decoration:none; font-size:.91rem; font-weight:550 }
 #site-nav a { color:#37423b; padding:.5rem 0; border-bottom:1px solid transparent }
