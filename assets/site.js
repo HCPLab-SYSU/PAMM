@@ -23,7 +23,7 @@ document.addEventListener("keydown", event => {
 
 const navLinks = all("a", nav);
 function updateSection() {
-  const threshold = one(".topbar").offsetHeight + Math.min(180, innerHeight * .25);
+  const threshold = one(".topbar").offsetHeight + 32;
   let current;
   for (const link of navLinks) {
     if (one(link.hash).getBoundingClientRect().top <= threshold) current = link;
