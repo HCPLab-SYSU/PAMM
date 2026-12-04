@@ -511,6 +511,7 @@ const EPISODES = {
   real: [
     {
       file: "real-01", id: "1", pref: "Greedy", prefClass: "pref-g", dot: "greedy",
+      speed: "16× Full Rollout",
       badge: "Proximity Order", setup: "Layout 1 · π0.5 + Harness",
       title: "Nearest-first multi-object returns",
       short: "Stows banana, energy drink, and cucumber in distance order.",
@@ -518,6 +519,7 @@ const EPISODES = {
     },
     {
       file: "real-02", id: "2", pref: "Functional", prefClass: "pref-f", dot: "functional",
+      speed: "16× Full Rollout",
       badge: "Functional Staging", setup: "Layout 1 · Direct π0.5",
       title: "Staging the banana beside the energy drink",
       short: "Direct policy pairs complementary items before contact disruption.",
@@ -525,6 +527,7 @@ const EPISODES = {
     },
     {
       file: "real-03", id: "3", pref: "Functional", prefClass: "pref-f", dot: "functional",
+      speed: "12× Full Rollout",
       badge: "Language Override", setup: "Layout 1 · π0.5 + Harness",
       title: "Redirecting placement via harness guidance",
       short: "Same layout as Case 2, redirected directly to the wicker basket.",
@@ -532,6 +535,7 @@ const EPISODES = {
     },
     {
       file: "real-04", id: "4", pref: "Greedy", prefClass: "pref-g", dot: "greedy",
+      speed: "12× Full Rollout",
       badge: "Emergent Behavior", setup: "Layout 3 · Direct π0.5",
       title: "Seamless cucumber return & emergent stabilization",
       short: "Single-pass transport; pauses mid-transit to push back unstable bottle.",
@@ -539,6 +543,7 @@ const EPISODES = {
     },
     {
       file: "real-05", id: "5", pref: "Functional", prefClass: "pref-f", dot: "functional",
+      speed: "12× Full Rollout",
       badge: "Target Re-routing", setup: "Layout 5 · π0.5 + Harness",
       title: "Overriding visual proximity for the energy drink",
       short: "Leaves nearby cucumber and turns past banana on planner update.",
@@ -546,6 +551,7 @@ const EPISODES = {
     },
     {
       file: "real-06", id: "6", pref: "Greedy", prefClass: "pref-g", dot: "greedy",
+      speed: "16× Full Rollout",
       badge: "Autonomous Recovery", setup: "Layout 1 · Direct π0.5",
       title: "Recovering a slipped bottle without intervention",
       short: "Reaches down, re-grasps slipped bottle, and places it stably.",
@@ -579,7 +585,7 @@ function showEpisode(index) {
     el("span", "tag " + item.prefClass, item.pref),
     el("span", "tag accent", item.badge)
   ];
-  if (isReal) tags.push(el("span", "tag", "2× Speed"));
+  if (item.speed) tags.push(el("span", "tag", item.speed));
   tagsWrap.replaceChildren(...tags);
 
   one("#episode-meta").textContent = [isReal ? "Unitree G1D" : "RoboCasa", "Case " + item.id, item.pref, item.setup].join(" · ");
@@ -595,7 +601,7 @@ function showEnvironment(envKey) {
   for (const btn of envButtons) btn.setAttribute("aria-pressed", String(btn.dataset.environment === envKey));
   one("#episode-env-note").textContent = envKey === "sim"
     ? "Closed-loop traces pairing GPT-6 Astra planner with π0.5 Mix (Paper Sec. 11.5)"
-    : "Unitree G1D physical rollouts across Layouts 1, 3, and 5 (Paper Sec. 10.3 · 2× speed)";
+    : "Full Unitree G1D physical rollouts across Layouts 1, 3, and 5 (Paper Sec. 10.3 · 12×–16× speed)";
 
   const listNodes = EPISODES[envKey].map((item, i) => {
     const btn = el("button", "episode-choice");
