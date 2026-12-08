@@ -73,7 +73,7 @@ All released artifacts are hosted under [`huggingface.co/pamm-project`](https://
 
 We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** independent/prerequisite subgoal return) from process alignment (**`PC`** trajectory compliance, **`PS`** terminal satisfaction; **`Col↓`** collisions/trial). Interactive charts and full tables (`SPL`, `CSR`, `PS`) are available on the [Project Page](https://hcplab-sysu.github.io/PAMM/#results).
 
-**RoboCasa Simulation (`234` test tasks, Paper Table 1 — `SR / ISR / PC` in `% ↑`):**
+**RoboCasa Simulation (`234/40` test tasks, Paper Table 1 — `SR / ISR / PC` in `% ↑`):**
 
 | Paradigm & Method | Functional | Categorical | Greedy | Safety |
 | :--- | :---: | :---: | :---: | :---: |
