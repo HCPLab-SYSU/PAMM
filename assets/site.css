@@ -1387,16 +1387,24 @@ h3 {
   flex-wrap: wrap;
 }
 
+.leaderboard-banner.is-live {
+  background: linear-gradient(135deg, rgba(242, 168, 30, 0.09), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(242, 168, 30, 0.34);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+}
+
 .banner-pill {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font: 600 0.72rem/1 var(--mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 4px 10px;
+  padding: 5px 11px;
   border-radius: 999px;
   background: rgba(242, 168, 30, 0.16);
   color: var(--amber-soft);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .leaderboard-banner p {
@@ -1538,7 +1546,7 @@ sup { font-size: 0.68em; line-height: 0; }
 
 .resource-links {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 14px;
   margin-top: 32px;
 }
@@ -1668,6 +1676,7 @@ pre#bibtex {
   .preference-grid { grid-template-columns: repeat(2, 1fr); }
   .pipeline-steps { grid-template-columns: repeat(2, 1fr); }
   .finding-strip { grid-template-columns: 1fr; }
+  .resource-links { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 960px) {
