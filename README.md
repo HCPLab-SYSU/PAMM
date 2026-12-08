@@ -12,6 +12,7 @@
   <a href="https://arxiv.org/abs/2612.02116"><img src="https://img.shields.io/badge/arXiv-2612.02116-b31b1b?logo=arxiv&logoColor=white" alt="arXiv" /></a>
   <a href="https://hcplab-sysu.github.io/PAMM/"><img src="https://img.shields.io/badge/Project_Page-PAMM-1f6feb?logo=googlechrome&logoColor=white" alt="Project Page" /></a>
   <a href="https://huggingface.co/pamm-project"><img src="https://img.shields.io/badge/Hugging_Face-pamm--project-ffd21e?logo=huggingface&logoColor=black" alt="Hugging Face Organization" /></a>
+  <a href="https://huggingface.co/spaces/pamm-project/leaderboard"><img src="https://img.shields.io/badge/Leaderboard-PAMM-4f46e5?logo=huggingface&logoColor=white" alt="PAMM Leaderboard" /></a>
 </p>
 
 </div>
@@ -27,6 +28,7 @@
 ## News
 
 - **December 8, 2026**
+  - Launched the interactive [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard) on Hugging Face Spaces, unifying Fine-tuned and Language-guided tracks under the calibrated `PAMM-Score (0–100)`.
   - Released the [simulation training dataset](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) (`2,284` RoboCasa trajectories), [simulation `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5), [real-world Unitree G1D evaluation recordings](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) (`80` trials), and [real-world `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5) on [Hugging Face](https://huggingface.co/pamm-project).
 - **December 4, 2026** — Updated the interactive [project page](https://hcplab-sysu.github.io/PAMM/) with full synchronized Unitree G1D rollouts, simulation case studies, and benchmark tables.
 - **December 2026** — Released the [PAMM paper](https://arxiv.org/abs/2612.02116) on arXiv.
@@ -54,8 +56,8 @@
 - [x] **Simulation `π₀.₅` Fine-Tuned Weights** (`F`, `C`, `G`, `S`, `MIX` OpenPI checkpoints) — [pamm-project/pamm-franka-simulation-pi0.5](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5)
 - [x] **Real-World Evaluation Recordings** (`80` Unitree G1D trials, `320` videos & logs) — [pamm-project/RealRobot_G1D_Evaluation](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)
 - [x] **Real-World `π₀.₅` Fine-Tuned Weights** (`F`, `C`, `G`, `S` Unitree G1D OpenPI checkpoints) — [pamm-project/pamm-g1d-realworld-pi0.5](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5)
+- [x] **Public Leaderboard** (Fine-tuned & Language-guided tracks, calibrated `PAMM-Score`) — [pamm-project/leaderboard](https://huggingface.co/spaces/pamm-project/leaderboard)
 - [ ] **Real-World Training Dataset** (`400` VR-teleoperated Unitree G1D demonstrations) — *Before December 9, 2026*
-- [ ] **Public Leaderboard** (RoboCasa simulation & real-robot tracks) — *Before December 10, 2026*
 - [ ] **Simulation Evaluation Recordings & Codebase** (benchmark tasks, metrics, RL/BC & harness code, and sim rollout logs) — *Before December 15, 2026*
 
 ## 📦 Datasets & Models
@@ -71,7 +73,7 @@ All released artifacts are hosted under [`huggingface.co/pamm-project`](https://
 
 ## 📊 Main Results
 
-We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** independent/prerequisite subgoal return) from process alignment (**`PC`** trajectory compliance, **`PS`** terminal satisfaction; **`Col↓`** collisions/trial). Interactive charts and full tables (`SPL`, `CSR`, `PS`) are available on the [Project Page](https://hcplab-sysu.github.io/PAMM/#results).
+We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** independent/prerequisite subgoal return) from process alignment (**`PC`** trajectory compliance, **`PS`** terminal satisfaction; **`Col↓`** collisions/trial). Explore live `PAMM-Score (0–100)` rankings and all-12-metric diagnostics on the [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard), or view interactive charts on the [Project Page](https://hcplab-sysu.github.io/PAMM/#results).
 
 **RoboCasa Simulation (`234/40` test tasks, Paper Table 1 — `SR / ISR / PC` in `% ↑`):**
 
