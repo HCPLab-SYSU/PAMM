@@ -501,6 +501,13 @@ const EPISODES = {
       caption: "After repeated empty closures on a metal measuring cup’s handle, the planner inspects wrist feedback and issues a rim-pinch instruction—securing the cup and placing it upright beside the tray in the drawer (Categorical utility 0.18 → 0.57)."
     },
     {
+      file: "sim-39", id: "39", pref: "Greedy", prefClass: "pref-g", dot: "greedy",
+      badge: "Single-Grasp Return", setup: "Harness + Opus 5.5 Action Review",
+      title: "Redirecting the container to the open drawer",
+      short: "A nearby drawer saves a return trip to the island tray.",
+      caption: "As π0.5 carries the gray container away from the island tray, the planner spots an open drawer and redirects the robot there. The container settles in the drawer at step 1903 after a single grasp. Repeated attempts to lift a bread slice end the rollout with one of six objects home."
+    },
+    {
       file: "sim-15", id: "15", pref: "Safety", prefClass: "pref-s", dot: "safety",
       badge: "Controllability Gap", setup: "Harness + Direct π0.5 Mix",
       title: "Diagnostic failure under persistent base rotation",
@@ -600,7 +607,7 @@ function showEnvironment(envKey) {
   activeEnv = envKey;
   for (const btn of envButtons) btn.setAttribute("aria-pressed", String(btn.dataset.environment === envKey));
   one("#episode-env-note").textContent = envKey === "sim"
-    ? "Closed-loop traces pairing GPT-6 Astra planner with π0.5 Mix (Paper Sec. 11.5)"
+    ? "GPT-6 Astra planner with π0.5 Mix · Cases 24, 26 and 15 in Paper Sec. 11.5"
     : "Full Unitree G1D physical rollouts across Layouts 1, 3, and 5 (Paper Sec. 10.3 · 12×–16× speed)";
 
   const listNodes = EPISODES[envKey].map((item, i) => {
