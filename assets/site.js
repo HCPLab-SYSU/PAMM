@@ -50,6 +50,7 @@ function updateNavState() {
   const threshold = 110;
   let current = null;
   for (const link of navLinks) {
+    if (!link.hash) continue;
     const target = one(link.hash);
     if (target && target.getBoundingClientRect().top <= threshold) current = link;
   }

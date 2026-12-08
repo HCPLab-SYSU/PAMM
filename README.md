@@ -28,7 +28,7 @@
 ## News
 
 - **December 8, 2026**
-  - Launched the interactive [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard) on Hugging Face Spaces, unifying Fine-tuned and Language-guided tracks under the calibrated `PAMM-Score (0–100)`.
+  - Launched the interactive [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard) on Hugging Face Spaces, unifying Fine-tuned and Language-guided tracks under the calibrated `PAMM-Score`.
   - Released the [simulation training dataset](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) (`2,284` RoboCasa trajectories), [simulation `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5), [real-world Unitree G1D evaluation recordings](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) (`80` trials), and [real-world `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5) on [Hugging Face](https://huggingface.co/pamm-project).
 - **December 4, 2026** — Updated the interactive [project page](https://hcplab-sysu.github.io/PAMM/) with full synchronized Unitree G1D rollouts, simulation case studies, and benchmark tables.
 - **December 2026** — Released the [PAMM paper](https://arxiv.org/abs/2612.02116) on arXiv.
@@ -73,7 +73,7 @@ All released artifacts are hosted under [`huggingface.co/pamm-project`](https://
 
 ## 📊 Main Results
 
-We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** independent/prerequisite subgoal return) from process alignment (**`PC`** trajectory compliance, **`PS`** terminal satisfaction; **`Col↓`** collisions/trial). Explore live `PAMM-Score (0–100)` rankings and all-12-metric diagnostics on the [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard), or view interactive charts on the [Project Page](https://hcplab-sysu.github.io/PAMM/#results).
+We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** independent/prerequisite subgoal return) from process alignment (**`PC`** trajectory compliance, **`PS`** terminal satisfaction; **`Col↓`** collisions/trial). Explore live `PAMM-Score` rankings and all-12-metric diagnostics on the [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard), or view interactive charts on the [Project Page](https://hcplab-sysu.github.io/PAMM/#results).
 
 **RoboCasa Simulation (`234/40` test tasks, Paper Table 1 — `SR / ISR / PC` in `% ↑`):**
 
