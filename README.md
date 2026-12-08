@@ -4,10 +4,14 @@
 
 <h2 align="center">PAMM: How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation</h2>
 
-<h2 align="center"><a href="https://hcplab-sysu.github.io/PAMM/">Webpage</a> | <a href="https://arxiv.org/abs/2612.02116">Paper</a> | <a href="https://huggingface.co/pamm-project">Hugging Face</a> | <a href="https://hcplab-sysu.github.io/PAMM/#results">Results</a> | <a href="https://hcplab-sysu.github.io/PAMM/#episodes">Demos</a></h2>
-
 <p align="center">
   <sub>Sun Yat-sen University &nbsp;·&nbsp; SUSTech &nbsp;·&nbsp; SCUT &nbsp;·&nbsp; Peng Cheng Laboratory &nbsp;·&nbsp; X-Era AI Lab</sub>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.02116"><img src="https://img.shields.io/badge/arXiv-2612.02116-b31b1b?logo=arxiv&logoColor=white" alt="arXiv" /></a>
+  <a href="https://hcplab-sysu.github.io/PAMM/"><img src="https://img.shields.io/badge/Project_Page-PAMM-1f6feb?logo=googlechrome&logoColor=white" alt="Project Page" /></a>
+  <a href="https://huggingface.co/pamm-project"><img src="https://img.shields.io/badge/Hugging_Face-pamm--project-ffd21e?logo=huggingface&logoColor=black" alt="Hugging Face Organization" /></a>
 </p>
 
 </div>
@@ -115,11 +119,3 @@ PAMM builds on [RoboCasa](https://robocasa.ai/), [OpenPI (`π₀.₅`)](https://
 ## ⚖️ License
 
 Released datasets ([`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) and [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)) are licensed under the **MIT License**. Fine-tuned `π₀.₅` checkpoints are distributed under the upstream **Gemma Terms of Use**, and third-party simulator assets follow their respective licenses.
-
-<p align="center">
-  <img alt="RoboCasa Sim" src="https://img.shields.io/badge/Sim-RoboCasa-475569?style=flat-square&labelColor=64748b" height="22" />&nbsp;
-  <img alt="Unitree G1D" src="https://img.shields.io/badge/Real-Unitree_G1D-475569?style=flat-square&labelColor=64748b" height="22" />&nbsp;
-  <img alt="LeRobot v3.0" src="https://img.shields.io/badge/Format-LeRobot_v3.0-475569?style=flat-square&labelColor=64748b" height="22" />&nbsp;
-  <img alt="OpenPI pi0.5" src="https://img.shields.io/badge/Checkpoints-OpenPI_%CF%800.5-475569?style=flat-square&labelColor=64748b" height="22" />&nbsp;
-  <img alt="License MIT &amp; Gemma" src="https://img.shields.io/badge/License-MIT_%26_Gemma-475569?style=flat-square&labelColor=64748b" height="22" />
-</p>
