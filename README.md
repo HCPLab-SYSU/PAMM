@@ -27,6 +27,7 @@
 
 ## News
 
+- **December 9, 2026** — Released the [real-world Unitree G1D training dataset](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld) (`402` VR-teleoperated demonstrations, `1.09M` frames, LeRobot v3.0) on [Hugging Face](https://huggingface.co/pamm-project).
 - **December 8, 2026**
   - Launched the interactive [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard) on Hugging Face Spaces, unifying Fine-tuned and Language-guided tracks under the calibrated `PAMM-Score`.
   - Released the [simulation training dataset](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) (`2,284` RoboCasa trajectories), [simulation `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5), [real-world Unitree G1D evaluation recordings](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) (`80` trials), and [real-world `π₀.₅` weights](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5) on [Hugging Face](https://huggingface.co/pamm-project).
@@ -68,6 +69,7 @@ All released artifacts are hosted under [`huggingface.co/pamm-project`](https://
 | :--- | :--- | :--- | :---: | :---: |
 | [`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) | RoboCasa Franka · `2,284` demos (`491` orig + `1,793` aug) | LeRobot v3.0 (`11.48M` frames, `20 Hz`, `F`/`C`/`G`/`S`) | MIT | ✅ Released |
 | [`pamm-franka-simulation-pi0.5`](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5) | RoboCasa Sim `π₀.₅` · `5` policies (`F`/`C`/`G`/`S`/`MIX`) | OpenPI Orbax (`step 29999`, `20`-dim → `(10, 12)`) | Gemma | ✅ Released |
+| [`pamm-g1d-realworld`](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld) | Unitree G1D · `402` VR-teleoperated demos (`~10.1 h`) | LeRobot v3.0 (`1.09M` frames, `30 Hz`, `3` cams, `F`/`C`/`G`/`S`) | MIT | ✅ Released |
 | [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) | Unitree G1D · `80` trials (`5` layouts × `4` prefs × `2` modes) | `240` FPV + `80` TPV MP4s + `artifacts.tar` JSONL logs | MIT | ✅ Released |
 | [`pamm-g1d-realworld-pi0.5`](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5) | Unitree G1D Real `π₀.₅` · `4` policies (`F`/`C`/`G`/`S`) | OpenPI Orbax (`step 29999`, `11`-dim → `(30, 10)`) | Gemma | ✅ Released |
 
@@ -120,4 +122,4 @@ PAMM builds on [RoboCasa](https://robocasa.ai/), [OpenPI (`π₀.₅`)](https://
 
 ## ⚖️ License
 
-Released datasets ([`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) and [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)) are licensed under the **MIT License**. Fine-tuned `π₀.₅` checkpoints are distributed under the upstream **Gemma Terms of Use**, and third-party simulator assets follow their respective licenses.
+Released datasets ([`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation), [`pamm-g1d-realworld`](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld), and [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)) are licensed under the **MIT License**. Fine-tuned `π₀.₅` checkpoints are distributed under the upstream **Gemma Terms of Use**, and third-party simulator assets follow their respective licenses.
