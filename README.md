@@ -57,7 +57,7 @@
 - [x] **Real-World Evaluation Recordings** (`80` Unitree G1D trials, `320` videos & logs) — [pamm-project/RealRobot_G1D_Evaluation](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)
 - [x] **Real-World `π₀.₅` Fine-Tuned Weights** (`F`, `C`, `G`, `S` Unitree G1D OpenPI checkpoints) — [pamm-project/pamm-g1d-realworld-pi0.5](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5)
 - [x] **Public Leaderboard** (Fine-tuned & Language-guided tracks, calibrated `PAMM-Score`) — [pamm-project/leaderboard](https://huggingface.co/spaces/pamm-project/leaderboard)
-- [ ] **Real-World Training Dataset** (`400` VR-teleoperated Unitree G1D demonstrations) — *Before December 9, 2026*
+- [x] **Real-World Training Dataset** (`400` VR-teleoperated Unitree G1D demonstrations) — [pamm-project/pamm-g1d-realworld](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld)
 - [ ] **Simulation Evaluation Recordings & Codebase** (benchmark tasks, metrics, RL/BC & harness code, and sim rollout logs) — *Before December 15, 2026*
 
 ## 📦 Datasets & Models
