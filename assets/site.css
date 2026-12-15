@@ -510,6 +510,64 @@ h1 {
   color: var(--muted-light);
 }
 
+/* Project news */
+.news-band {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.news-inner {
+  display: grid;
+  grid-template-columns: 14% 1fr;
+  padding-block: clamp(26px, 3.3vw, 44px);
+}
+.news-band h2 {
+  font-size: clamp(1.6rem, 2.4vw, 2rem);
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+.news-entry {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  align-items: baseline;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+.news-entry time {
+  font: 500 0.8rem/1.5 var(--mono);
+  color: var(--muted);
+}
+.news-entry time::before {
+  content: "";
+  display: inline-block;
+  margin-right: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--amber);
+  vertical-align: 0.08em;
+}
+.news-entry a {
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration-color: var(--amber);
+  text-decoration-thickness: 1.5px;
+}
+.news-entry a:hover { text-decoration-color: currentColor; }
+.news-entry p { text-wrap: pretty; }
+.news-band summary {
+  width: fit-content;
+  margin-top: 12px;
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+.news-band summary:hover { color: var(--ink); }
+.news-band ol { margin: 14px 0 0; padding: 0; }
+.news-band li { padding-block: 12px; border-top: 1px solid var(--line); }
+.news-band li:last-child { padding-bottom: 0; }
+.news-band li time::before { background: var(--line-strong); }
+
 /* ==========================================================================
    Section Rhythm & Typography
    ========================================================================== */
@@ -1681,6 +1739,11 @@ pre#bibtex {
   .menu-button { display: none !important; }
 }
 
+@media (min-width: 961px) and (max-width: 1080px) {
+  .nav-pill { gap: 10px; }
+  #site-nav a { padding-inline: 6px; }
+}
+
 @media (max-width: 1080px) {
   .preference-grid { grid-template-columns: repeat(2, 1fr); }
   .pipeline-steps { grid-template-columns: repeat(2, 1fr); }
@@ -1720,6 +1783,8 @@ pre#bibtex {
 }
 
 @media (max-width: 780px) {
+  .news-inner { grid-template-columns: 1fr; gap: 18px; }
+  .news-entry { grid-template-columns: 1fr; gap: 6px; font-size: 0.95rem; }
   .section-intro { grid-template-columns: 1fr; gap: 16px; }
   .stats { grid-template-columns: repeat(2, 1fr); gap: 22px 0; }
   .stats > div:nth-child(odd) { padding-left: 0; border-left: 0; }

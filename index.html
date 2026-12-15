@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=5">
+  <link rel="stylesheet" href="assets/site.css?v=6">
   <script src="assets/site.js?v=5" defer></script>
 </head>
 <body>
@@ -47,6 +47,7 @@
         <span class="brand-badge"><img src="assets/pamm-logo.png" width="960" height="288" alt="PAMM"></span>
       </a>
       <nav id="site-nav" aria-label="Sections">
+        <a href="#news">News</a>
         <a href="#film">Film</a>
         <a href="#benchmark">Benchmark</a>
         <a href="#method">Method</a>
@@ -141,6 +142,43 @@
         </div>
       </dl>
     </div>
+
+    <section class="news-band" id="news" data-band="light" aria-labelledby="news-heading">
+      <div class="wrap news-inner">
+        <h2 id="news-heading">News</h2>
+        <div>
+          <div class="news-entry">
+            <time datetime="2026-12-15">2026/12/15</time>
+            <p>Released the PAMM codebase, including <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/collection/README.md" target="_blank" rel="noopener">simulation data collection</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/training/README.md" target="_blank" rel="noopener">π₀.₅ behavior cloning and inference</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/benchmark/README.md" target="_blank" rel="noopener">the evaluation benchmark</a>, and <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/harness/README.md" target="_blank" rel="noopener">the Agent Harness</a>.</p>
+          </div>
+          <details>
+            <summary>Earlier updates</summary>
+            <ol>
+              <li class="news-entry">
+                <time datetime="2026-12-09">2026/12/09</time>
+                <p>Released the <a href="https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld" target="_blank" rel="noopener">Unitree G1D training dataset</a> with 402 VR demonstrations and 1.09M frames in LeRobot v3.0 format.</p>
+              </li>
+              <li class="news-entry">
+                <time datetime="2026-12-08">2026/12/08</time>
+                <p>Launched the <a href="https://huggingface.co/spaces/pamm-project/leaderboard" target="_blank" rel="noopener">PAMM-Sim Leaderboard</a> with 13 baselines across the Fine-tuned and Language-guided tracks.</p>
+              </li>
+              <li class="news-entry">
+                <time datetime="2026-12-08">2026/12/08</time>
+                <p>Released <a href="https://huggingface.co/datasets/pamm-project/pamm-franka-simulation" target="_blank" rel="noopener">2,284 RoboCasa trajectories</a>, π₀.₅ weights for <a href="https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5" target="_blank" rel="noopener">Franka</a> and <a href="https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5" target="_blank" rel="noopener">Unitree G1D</a>, and <a href="https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation" target="_blank" rel="noopener">recordings from 80 real-world trials</a>.</p>
+              </li>
+              <li class="news-entry">
+                <time datetime="2026-12-04">2026/12/04</time>
+                <p>Added <a href="#episodes">synchronized Unitree G1D videos and RoboCasa case studies</a> and <a href="#results">interactive benchmark results</a> to the project page.</p>
+              </li>
+              <li class="news-entry">
+                <time datetime="2026-12-01">2026/12/01</time>
+                <p>Released the <a href="https://arxiv.org/abs/2612.02116" target="_blank" rel="noopener">PAMM paper</a> on arXiv.</p>
+              </li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
 
     <!-- 01 · PROJECT FILM (Light Band) -->
     <section class="section light-band" id="film" data-band="light" aria-labelledby="film-title">
