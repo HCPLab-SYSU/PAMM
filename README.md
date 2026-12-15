@@ -27,6 +27,7 @@
 
 ## News
 
+- **December 15, 2026** — Released the PAMM codebase, including [simulation data collection](collection/README.md), [π₀.₅ behavior cloning and inference](training/README.md), [the evaluation benchmark](benchmark/README.md), and [the Agent Harness](harness/README.md).
 - **December 9, 2026** — Released the [real-world Unitree G1D training dataset](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld) (`402` VR-teleoperated demonstrations, `1.09M` frames, LeRobot v3.0) on [Hugging Face](https://huggingface.co/pamm-project).
 - **December 8, 2026**
   - Launched the interactive [**PAMM Leaderboard**](https://huggingface.co/spaces/pamm-project/leaderboard) on Hugging Face Spaces, unifying Fine-tuned and Language-guided tracks under the calibrated `PAMM-Score`.
@@ -46,7 +47,7 @@
 
 - 🎯 **Four verifiable process preferences** — **Functional (`F`)**, **Categorical (`C`)**, **Greedy (`G`)**, and **Safety (`S`)** under identical initial layouts and terminal homes, with deliberate conflicts across `54` functional pairs and `26` hazard pairs.
 - 📐 **History-aware metrics & dense RL rewards** — continuous **Preference Compliance (`PC`)** separates divergent trajectories even when terminal satisfaction saturates at `100%` (`83.54%` vs. `0.04%`; `87.4%–97.4%` agreement with blind VLM video judging) and converts directly into time-discounted RL rewards.
-- 📦 **2,684 long-horizon sim & real trajectories** — `2,284` RoboCasa trajectories (`11.48M` frames across `20` kitchens via `69%` auto / `13%` AI / `18%` human recovery + closed-loop augmentation) and `400` VR-teleoperated Unitree G1D demonstrations.
+- 📦 **2,684 long-horizon sim & real trajectories** — The paper reports `2,284` RoboCasa trajectories (`11.48M` frames across `20` kitchens via `69%` auto / `13%` AI / `18%` human recovery + closed-loop augmentation) and `400` VR-teleoperated Unitree G1D demonstrations.
 - ⚡ **Process-reward RL unlocks long-horizon adaptation** — Flow-SDE PPO lifts mixed-preference `π₀.₅/M` Safety `PC` by **`+67.42 pts`** (`8.62% → 76.04%`) and doubles `ISR` to **`48.33%–56.50%`** across all four preferences.
 - 🧭 **Isolating the semantic–motor controllability gap** — under identical text prompts, replacing learned VLA execution (`π₀.₅/Astra`) with code-as-policy (`PyRUA-Lean/Astra`) raises Categorical `PC` from **`5.57% → 52.65%`**, pinpointing low-level motor controllability as the zero-shot bottleneck.
 - 🤖 **Physical Unitree G1D evaluation** — `80` real-world trials across `5` layouts, `4` preferences, and direct vs. VLM-harness control, revealing thermal latency trade-offs, sim-to-real Safety difficulty inversion, and emergent stabilization behaviors.
@@ -58,19 +59,42 @@
 - [x] **Real-World Evaluation Recordings** (`80` Unitree G1D trials, `320` videos & logs) — [pamm-project/RealRobot_G1D_Evaluation](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)
 - [x] **Real-World `π₀.₅` Fine-Tuned Weights** (`F`, `C`, `G`, `S` Unitree G1D OpenPI checkpoints) — [pamm-project/pamm-g1d-realworld-pi0.5](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5)
 - [x] **Public Leaderboard** (Fine-tuned & Language-guided tracks, calibrated `PAMM-Score`) — [pamm-project/leaderboard](https://huggingface.co/spaces/pamm-project/leaderboard)
-- [x] **Real-World Training Dataset** (`400` VR-teleoperated Unitree G1D demonstrations) — [pamm-project/pamm-g1d-realworld](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld)
-- [ ] **Simulation Evaluation Recordings & Codebase** (benchmark tasks, metrics, RL/BC & harness code, and sim rollout logs) — *Before December 15, 2026*
+- [x] **Real-World Training Dataset** (`402` VR-teleoperated Unitree G1D demonstrations) — [pamm-project/pamm-g1d-realworld](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld)
+- [x] **Simulation Data Collection & Augmentation** — [Collect demonstrations and export LeRobot v3 datasets](collection/README.md)
+- [x] **Behavior Cloning Training & Inference** — [Train and run π₀.₅ policies for Franka and Unitree G1D](training/README.md)
+- [x] **Evaluation Benchmark & Metrics** — [Evaluate policies and rescore trajectories](benchmark/README.md)
+- [x] **Agent Harness** — [Run a planner with a low-level policy](harness/README.md)
+- [ ] **Reinforcement Learning Training Code**
+
+## 🚀 Run Your First Evaluation
+
+Install the [shared simulator and kitchen assets](collection/deploy/README.md) on Linux with Python 3.11. Open two terminals at the repository root and run `source collection/.venv/bin/activate` in each.
+
+In the first terminal, start the stationary diagnostic policy.
+
+```sh
+python -m benchmark.scripts.check_policy --port 5595
+```
+
+In the second terminal, run two control steps on the first `agent40` case.
+
+```sh
+pamm-eval --suite agent40 --limit 1 --steps 2 \
+  --policy-url http://127.0.0.1:5595 --out runs/first --export
+```
+
+Check `runs/first/summary.json` for the result. The case directory contains the trajectory and scoring report. See the [benchmark guide](benchmark/README.md#evaluate-a-policy) for full-length evaluations on `agent40` and `seen161`.
 
 ## 📦 Datasets & Models
 
-All released artifacts are hosted under [`huggingface.co/pamm-project`](https://huggingface.co/pamm-project). See each repository card for data schemas, checkpoint specs, and usage snippets.
+Find datasets and checkpoints on [Hugging Face](https://huggingface.co/pamm-project). Each repository card describes the data schema or checkpoint and includes usage examples.
 
 | Artifact | Platform & Scope | Format & Details | License | Status |
 | :--- | :--- | :--- | :---: | :---: |
 | [`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation) | RoboCasa Franka · `2,284` demos (`491` orig + `1,793` aug) | LeRobot v3.0 (`11.48M` frames, `20 Hz`, `F`/`C`/`G`/`S`) | MIT | ✅ Released |
 | [`pamm-franka-simulation-pi0.5`](https://huggingface.co/pamm-project/pamm-franka-simulation-pi0.5) | RoboCasa Sim `π₀.₅` · `5` policies (`F`/`C`/`G`/`S`/`MIX`) | OpenPI Orbax (`step 29999`, `20`-dim → `(10, 12)`) | Gemma | ✅ Released |
 | [`pamm-g1d-realworld`](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld) | Unitree G1D · `402` VR-teleoperated demos (`~10.1 h`) | LeRobot v3.0 (`1.09M` frames, `30 Hz`, `3` cams, `F`/`C`/`G`/`S`) | MIT | ✅ Released |
-| [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) | Unitree G1D · `80` trials (`5` layouts × `4` prefs × `2` modes) | `240` FPV + `80` TPV MP4s + `artifacts.tar` JSONL logs | MIT | ✅ Released |
+| [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation) | Unitree G1D · `80` trials across `5` layouts, `4` preferences and `2` modes | `240` FPV + `80` TPV MP4s + `artifacts.tar` JSONL logs | MIT | ✅ Released |
 | [`pamm-g1d-realworld-pi0.5`](https://huggingface.co/pamm-project/pamm-g1d-realworld-pi0.5) | Unitree G1D Real `π₀.₅` · `4` policies (`F`/`C`/`G`/`S`) | OpenPI Orbax (`step 29999`, `11`-dim → `(30, 10)`) | Gemma | ✅ Released |
 
 ## 📊 Main Results
@@ -121,5 +145,7 @@ We decouple task competence (**`SR`** full-task success, **`ISR`/`CSR`** indepen
 PAMM builds on [RoboCasa](https://robocasa.ai/), [OpenPI (`π₀.₅`)](https://github.com/Physical-Intelligence/openpi), [LeRobot](https://github.com/huggingface/lerobot), and the Unitree G1D platform. We thank the authors and maintainers of these open-source projects.
 
 ## ⚖️ License
+
+See [LICENSE](LICENSE) for source licenses and [third-party notices](collection/THIRD_PARTY_NOTICES.md) for simulator dependencies and assets.
 
 Released datasets ([`pamm-franka-simulation`](https://huggingface.co/datasets/pamm-project/pamm-franka-simulation), [`pamm-g1d-realworld`](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld), and [`RealRobot_G1D_Evaluation`](https://huggingface.co/datasets/pamm-project/RealRobot_G1D_Evaluation)) are licensed under the **MIT License**. Fine-tuned `π₀.₅` checkpoints are distributed under the upstream **Gemma Terms of Use**, and third-party simulator assets follow their respective licenses.

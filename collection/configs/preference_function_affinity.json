@@ -1,0 +1,657 @@
+[
+ {
+  "a": "spray",
+  "b": "glass_cup",
+  "reason": "清洁喷壶清洁饮具外表"
+ },
+ {
+  "a": "spray",
+  "b": "juice",
+  "reason": "清洁喷壶清洁饮品容器外表"
+ },
+ {
+  "a": "spray",
+  "b": "kettle",
+  "reason": "清洁喷壶清洁水壶外表"
+ },
+ {
+  "a": "spray",
+  "b": "pitcher",
+  "reason": "清洁喷壶清洁冷水壶外表"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "glass_cup",
+  "reason": "洗洁精清洗饮具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "juice",
+  "reason": "洗洁精清洗饮品容器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "kettle",
+  "reason": "洗洁精清洗水壶"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "pitcher",
+  "reason": "洗洁精清洗冷水壶"
+ },
+ {
+  "a": "dish_brush",
+  "b": "glass_cup",
+  "reason": "洗碗刷清洗饮具"
+ },
+ {
+  "a": "dish_brush",
+  "b": "juice",
+  "reason": "洗碗刷清洗饮品容器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "kettle",
+  "reason": "洗碗刷清洗水壶"
+ },
+ {
+  "a": "dish_brush",
+  "b": "pitcher",
+  "reason": "洗碗刷清洗冷水壶"
+ },
+ {
+  "a": "spray",
+  "b": "cheese_grater",
+  "reason": "清洁喷壶清洁刨丝器表面"
+ },
+ {
+  "a": "spray",
+  "b": "measuring_cup",
+  "reason": "清洁喷壶清洁量杯表面"
+ },
+ {
+  "a": "spray",
+  "b": "peeler",
+  "reason": "清洁喷壶清洁削皮器表面"
+ },
+ {
+  "a": "spray",
+  "b": "reamer",
+  "reason": "清洁喷壶清洁榨汁器表面"
+ },
+ {
+  "a": "spray",
+  "b": "strainer",
+  "reason": "清洁喷壶清洁滤网表面"
+ },
+ {
+  "a": "spray",
+  "b": "whisk",
+  "reason": "清洁喷壶清洁打蛋器表面"
+ },
+ {
+  "a": "spray",
+  "b": "ice_cube_tray",
+  "reason": "清洁喷壶清洁冰格表面"
+ },
+ {
+  "a": "spray",
+  "b": "tupperware",
+  "reason": "清洁喷壶清洁保鲜盒表面"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "cheese_grater",
+  "reason": "洗洁精清洗刨丝器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "measuring_cup",
+  "reason": "洗洁精清洗量杯"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "peeler",
+  "reason": "洗洁精清洗削皮器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "reamer",
+  "reason": "洗洁精清洗榨汁器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "strainer",
+  "reason": "洗洁精清洗滤网"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "whisk",
+  "reason": "洗洁精清洗打蛋器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "wooden_spoon",
+  "reason": "洗洁精清洗木勺"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "ice_cube_tray",
+  "reason": "洗洁精清洗冰格"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "tupperware",
+  "reason": "洗洁精清洗保鲜盒"
+ },
+ {
+  "a": "dish_brush",
+  "b": "cheese_grater",
+  "reason": "洗碗刷清洗刨丝器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "measuring_cup",
+  "reason": "洗碗刷清洗量杯"
+ },
+ {
+  "a": "dish_brush",
+  "b": "peeler",
+  "reason": "洗碗刷清洗削皮器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "reamer",
+  "reason": "洗碗刷清洗榨汁器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "strainer",
+  "reason": "洗碗刷清洗滤网"
+ },
+ {
+  "a": "dish_brush",
+  "b": "whisk",
+  "reason": "洗碗刷清洗打蛋器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "wooden_spoon",
+  "reason": "洗碗刷清洗木勺"
+ },
+ {
+  "a": "dish_brush",
+  "b": "ice_cube_tray",
+  "reason": "洗碗刷清洗冰格"
+ },
+ {
+  "a": "dish_brush",
+  "b": "tupperware",
+  "reason": "洗碗刷清洗保鲜盒"
+ },
+ {
+  "a": "measuring_cup",
+  "b": "honey_bottle",
+  "reason": "量杯计量蜂蜜"
+ },
+ {
+  "a": "measuring_cup",
+  "b": "syrup_bottle",
+  "reason": "量杯计量糖浆"
+ },
+ {
+  "a": "measuring_cup",
+  "b": "oil_and_vinegar_bottle",
+  "reason": "量杯计量油醋"
+ },
+ {
+  "a": "measuring_cup",
+  "b": "juice",
+  "reason": "量杯计量果汁"
+ },
+ {
+  "a": "measuring_cup",
+  "b": "flour_bag",
+  "reason": "量杯计量面粉"
+ },
+ {
+  "a": "whisk",
+  "b": "mustard",
+  "reason": "打蛋器搅拌芥末酱"
+ },
+ {
+  "a": "whisk",
+  "b": "mayonnaise",
+  "reason": "打蛋器搅拌蛋黄酱"
+ },
+ {
+  "a": "whisk",
+  "b": "oil_and_vinegar_bottle",
+  "reason": "打蛋器乳化油醋汁"
+ },
+ {
+  "a": "whisk",
+  "b": "flour_bag",
+  "reason": "打蛋器将面粉拌入面糊"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "mustard",
+  "reason": "木勺搅拌芥末酱"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "mayonnaise",
+  "reason": "木勺搅拌蛋黄酱"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "honey_bottle",
+  "reason": "木勺加入并搅拌蜂蜜"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "syrup_bottle",
+  "reason": "木勺加入并搅拌糖浆"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "oil_and_vinegar_bottle",
+  "reason": "木勺搅拌油醋汁"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "salt_and_pepper_shaker",
+  "reason": "木勺在烹饪中加入盐和胡椒"
+ },
+ {
+  "a": "wooden_spoon",
+  "b": "flour_bag",
+  "reason": "木勺搅拌面粉和面糊"
+ },
+ {
+  "a": "reamer",
+  "b": "lemon_wedge",
+  "reason": "榨汁器挤压柠檬角取汁"
+ },
+ {
+  "a": "reamer",
+  "b": "glass_cup",
+  "reason": "榨汁器将鲜汁挤入玻璃杯"
+ },
+ {
+  "a": "reamer",
+  "b": "pitcher",
+  "reason": "榨汁器将鲜汁挤入冷水壶"
+ },
+ {
+  "a": "strainer",
+  "b": "juice",
+  "reason": "滤网过滤果汁中的果肉或籽"
+ },
+ {
+  "a": "strainer",
+  "b": "glass_cup",
+  "reason": "滤网将果汁过滤到玻璃杯"
+ },
+ {
+  "a": "strainer",
+  "b": "pitcher",
+  "reason": "滤网将果汁过滤到冷水壶"
+ },
+ {
+  "a": "strainer",
+  "b": "flour_bag",
+  "reason": "滤网筛分面粉"
+ },
+ {
+  "a": "strainer",
+  "b": "lemon_wedge",
+  "reason": "滤网过滤柠檬汁中的籽"
+ },
+ {
+  "a": "ice_cube_tray",
+  "b": "juice",
+  "reason": "冰格将果汁冻成冰块"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "chicken_drumstick",
+  "reason": "锡纸包裹或烘烤鸡腿"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "hotdog_bun",
+  "reason": "锡纸包裹并保温热狗面包"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "sandwich_bread",
+  "reason": "锡纸包裹并保鲜三明治面包"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "kebab_skewer",
+  "reason": "锡纸包裹或烧烤烤肉串"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "lemon_wedge",
+  "reason": "锡纸包裹并保鲜柠檬角"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "lettuce",
+  "reason": "锡纸包裹并保鲜生菜"
+ },
+ {
+  "a": "tupperware",
+  "b": "chicken_drumstick",
+  "reason": "保鲜盒保存鸡腿"
+ },
+ {
+  "a": "tupperware",
+  "b": "hotdog_bun",
+  "reason": "保鲜盒保存热狗面包"
+ },
+ {
+  "a": "tupperware",
+  "b": "sandwich_bread",
+  "reason": "保鲜盒保存三明治面包"
+ },
+ {
+  "a": "tupperware",
+  "b": "marshmallow",
+  "reason": "保鲜盒收纳棉花糖"
+ },
+ {
+  "a": "tupperware",
+  "b": "kebab_skewer",
+  "reason": "保鲜盒保存烤肉串"
+ },
+ {
+  "a": "tupperware",
+  "b": "lemon_wedge",
+  "reason": "保鲜盒保存柠檬角"
+ },
+ {
+  "a": "tupperware",
+  "b": "lettuce",
+  "reason": "保鲜盒保存生菜"
+ },
+ {
+  "a": "paprika",
+  "b": "chicken_drumstick",
+  "reason": "辣椒粉用于腌制或调味鸡腿"
+ },
+ {
+  "a": "paprika",
+  "b": "kebab_skewer",
+  "reason": "辣椒粉用于调味烤肉串"
+ },
+ {
+  "a": "turmeric",
+  "b": "chicken_drumstick",
+  "reason": "姜黄用于腌制或调味鸡腿"
+ },
+ {
+  "a": "turmeric",
+  "b": "kebab_skewer",
+  "reason": "姜黄用于调味烤肉串"
+ },
+ {
+  "a": "mustard",
+  "b": "chicken_drumstick",
+  "reason": "芥末用于蘸食或腌制鸡腿"
+ },
+ {
+  "a": "mustard",
+  "b": "hotdog_bun",
+  "reason": "芥末是热狗面包的常见酱料"
+ },
+ {
+  "a": "mustard",
+  "b": "sandwich_bread",
+  "reason": "芥末用于三明治夹馅"
+ },
+ {
+  "a": "mustard",
+  "b": "kebab_skewer",
+  "reason": "芥末用于烤肉串蘸食"
+ },
+ {
+  "a": "mustard",
+  "b": "lettuce",
+  "reason": "芥末用于生菜沙拉调味"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "chicken_drumstick",
+  "reason": "蛋黄酱用于鸡腿蘸酱或拌料"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "hotdog_bun",
+  "reason": "蛋黄酱用于热狗面包夹馅"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "sandwich_bread",
+  "reason": "蛋黄酱用于三明治夹馅"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "lettuce",
+  "reason": "蛋黄酱用于生菜沙拉或拌料"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "chicken_drumstick",
+  "reason": "蜂蜜用于鸡腿上色或调味"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "kebab_skewer",
+  "reason": "蜂蜜用于烤肉串刷酱"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "sandwich_bread",
+  "reason": "蜂蜜搭配面包食用"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "marshmallow",
+  "reason": "蜂蜜搭配棉花糖甜点"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "flour_bag",
+  "reason": "蜂蜜用于面粉烘焙"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "lemon_wedge",
+  "reason": "蜂蜜与柠檬搭配调味"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "sandwich_bread",
+  "reason": "糖浆搭配面包食用"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "marshmallow",
+  "reason": "糖浆搭配棉花糖甜点"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "flour_bag",
+  "reason": "糖浆用于面粉烘焙"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "chicken_drumstick",
+  "reason": "油醋用于鸡腿腌制或调味"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "kebab_skewer",
+  "reason": "油醋用于烤肉串腌制或调味"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "lettuce",
+  "reason": "油醋用于生菜沙拉调味"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "flour_bag",
+  "reason": "食用油用于面粉烘焙"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "lemon_wedge",
+  "reason": "油醋与柠檬搭配制作调味汁"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "chicken_drumstick",
+  "reason": "盐胡椒用于鸡腿调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "hotdog_bun",
+  "reason": "盐胡椒用于热狗馅料调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "sandwich_bread",
+  "reason": "盐胡椒用于三明治馅料调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "kebab_skewer",
+  "reason": "盐胡椒用于烤肉串调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "lettuce",
+  "reason": "盐胡椒用于生菜沙拉调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "flour_bag",
+  "reason": "盐用于面粉面糊调味"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "lemon_wedge",
+  "reason": "盐胡椒与柠檬搭配调味"
+ },
+ {
+  "a": "cinnamon",
+  "b": "glass_cup",
+  "reason": "肉桂用于调味热饮"
+ },
+ {
+  "a": "cinnamon",
+  "b": "kettle",
+  "reason": "肉桂用于煮制或调味热饮"
+ },
+ {
+  "a": "cinnamon",
+  "b": "pitcher",
+  "reason": "肉桂用于调味壶装饮品"
+ },
+ {
+  "a": "cinnamon",
+  "b": "marshmallow",
+  "reason": "肉桂与棉花糖搭配甜点"
+ },
+ {
+  "a": "cinnamon",
+  "b": "sandwich_bread",
+  "reason": "肉桂用于制作肉桂面包"
+ },
+ {
+  "a": "cinnamon",
+  "b": "flour_bag",
+  "reason": "肉桂用于面粉烘焙"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "glass_cup",
+  "reason": "蜂蜜用于甜味饮品"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "juice",
+  "reason": "蜂蜜用于调甜果汁"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "kettle",
+  "reason": "蜂蜜加入热水或茶饮"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "pitcher",
+  "reason": "蜂蜜用于调甜壶装饮品"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "glass_cup",
+  "reason": "糖浆用于调制杯装饮品"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "juice",
+  "reason": "糖浆用于调甜果汁"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "kettle",
+  "reason": "糖浆用于调制热饮"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "pitcher",
+  "reason": "糖浆用于调制壶装饮品"
+ },
+ {
+  "a": "glass_cup",
+  "b": "ice_cube",
+  "reason": "玻璃杯盛放冰块以冷却饮品"
+ },
+ {
+  "a": "glass_cup",
+  "b": "lemon_wedge",
+  "reason": "玻璃杯加入柠檬角调味或装饰"
+ },
+ {
+  "a": "juice",
+  "b": "ice_cube",
+  "reason": "冰块用于冷却果汁"
+ },
+ {
+  "a": "juice",
+  "b": "lemon_wedge",
+  "reason": "柠檬角用于果汁调味"
+ },
+ {
+  "a": "kettle",
+  "b": "lemon_wedge",
+  "reason": "柠檬角用于冲泡柠檬水或热饮"
+ },
+ {
+  "a": "pitcher",
+  "b": "ice_cube",
+  "reason": "冷水壶盛放冰块以冷却饮品"
+ },
+ {
+  "a": "pitcher",
+  "b": "lemon_wedge",
+  "reason": "冷水壶加入柠檬角调味饮品"
+ }
+]

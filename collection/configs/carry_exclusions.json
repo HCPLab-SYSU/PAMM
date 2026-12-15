@@ -1,0 +1,1866 @@
+{
+ "schema": "mm-carry-exclusions/1",
+ "created_at": 1790953618.7397428,
+ "profile": "slow",
+ "rule": "variant dropped during a 3-leg assisted carry (slow profile); category drop rate >= 40%",
+ "categories": [
+  "chicken_drumstick",
+  "flour_bag",
+  "juice",
+  "lemon_wedge",
+  "lettuce",
+  "reamer",
+  "soap_dispenser",
+  "whisk",
+  "wooden_spoon"
+ ],
+ "variants": [
+  "lightwheel/cheese_grater/CheeseGrater006/model.xml",
+  "lightwheel/chicken_drumstick/ChickenDrumstick001/model.xml",
+  "lightwheel/chicken_drumstick/ChickenDrumstick002/model.xml",
+  "lightwheel/chicken_drumstick/ChickenDrumstick005/model.xml",
+  "lightwheel/chicken_drumstick/ChickenDrumstick012/model.xml",
+  "lightwheel/chicken_drumstick/ChickenDrumstick013/model.xml",
+  "lightwheel/cinnamon/Cinnamon011/model.xml",
+  "lightwheel/flour_bag/FlourBag001/model.xml",
+  "lightwheel/flour_bag/FlourBag002/model.xml",
+  "lightwheel/flour_bag/FlourBag004/model.xml",
+  "lightwheel/flour_bag/FlourBag006/model.xml",
+  "lightwheel/flour_bag/FlourBag007/model.xml",
+  "lightwheel/honey_bottle/HoneyBottle009/model.xml",
+  "lightwheel/hotdog_bun/HotdogBun001/model.xml",
+  "lightwheel/ice_cube_tray/IceCubeTray004/model.xml",
+  "lightwheel/juice/Juice002/model.xml",
+  "lightwheel/juice/Juice003/model.xml",
+  "lightwheel/juice/Juice004/model.xml",
+  "lightwheel/juice/Juice005/model.xml",
+  "lightwheel/juice/Juice012/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge001/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge002/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge003/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge004/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge005/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge006/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge007/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge008/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge010/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge011/model.xml",
+  "lightwheel/lemon_wedge/LemonWedge012/model.xml",
+  "lightwheel/lettuce/Lettuce004/model.xml",
+  "lightwheel/lettuce/Lettuce005/model.xml",
+  "lightwheel/lettuce/Lettuce007/model.xml",
+  "lightwheel/measuring_cup/MeasuringCup001/model.xml",
+  "lightwheel/measuring_cup/MeasuringCup004/model.xml",
+  "lightwheel/measuring_cup/MeasuringCup011/model.xml",
+  "lightwheel/mustard/Mustard002/model.xml",
+  "lightwheel/mustard/Mustard003/model.xml",
+  "lightwheel/peeler/Peeler002/model.xml",
+  "lightwheel/pitcher/Pitcher015/model.xml",
+  "lightwheel/reamer/Reamer002/model.xml",
+  "lightwheel/reamer/Reamer003/model.xml",
+  "lightwheel/reamer/Reamer007/model.xml",
+  "lightwheel/reamer/Reamer008/model.xml",
+  "lightwheel/reamer/Reamer009/model.xml",
+  "lightwheel/reamer/Reamer011/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser001/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser004/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser005/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser006/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser007/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser008/model.xml",
+  "lightwheel/soap_dispenser/SoapDispenser012/model.xml",
+  "lightwheel/tupperware/Tupperware028/model.xml",
+  "lightwheel/whisk/Whisk001/model.xml",
+  "lightwheel/whisk/Whisk002/model.xml",
+  "lightwheel/whisk/Whisk005/model.xml",
+  "lightwheel/whisk/Whisk006/model.xml",
+  "lightwheel/wooden_spoon/WoodenSpoon005/model.xml",
+  "lightwheel/wooden_spoon/WoodenSpoon007/model.xml",
+  "lightwheel/wooden_spoon/WoodenSpoon008/model.xml",
+  "lightwheel/wooden_spoon/WoodenSpoon010/model.xml",
+  "lightwheel/wooden_spoon/WoodenSpoon011/model.xml"
+ ],
+ "evidence": {
+  "categories": {
+   "aluminum_foil": {
+    "carried": 6,
+    "dropped": 0
+   },
+   "cheese_grater": {
+    "no_grasp": 9,
+    "carried": 2,
+    "dropped": 1
+   },
+   "chicken_drumstick": {
+    "dropped": 5,
+    "error": 2,
+    "carried": 5
+   },
+   "cinnamon": {
+    "carried": 11,
+    "dropped": 1
+   },
+   "dish_brush": {
+    "error": 4,
+    "carried": 1,
+    "dropped": 0
+   },
+   "flour_bag": {
+    "dropped": 5,
+    "carried": 4
+   },
+   "glass_cup": {
+    "carried": 24,
+    "dropped": 0
+   },
+   "honey_bottle": {
+    "carried": 5,
+    "dropped": 1
+   },
+   "hotdog_bun": {
+    "dropped": 1,
+    "error": 10,
+    "carried": 1
+   },
+   "ice_cube": {
+    "carried": 6,
+    "dropped": 0
+   },
+   "ice_cube_tray": {
+    "carried": 3,
+    "dropped": 1
+   },
+   "juice": {
+    "dropped": 5,
+    "carried": 4,
+    "no_grasp": 1
+   },
+   "kebab_skewer": {
+    "error": 3,
+    "carried": 3,
+    "dropped": 0
+   },
+   "lemon_wedge": {
+    "dropped": 12,
+    "carried": 0
+   },
+   "lettuce": {
+    "dropped": 3,
+    "error": 2,
+    "carried": 1
+   },
+   "marshmallow": {
+    "carried": 6,
+    "dropped": 0
+   },
+   "mayonnaise": {
+    "carried": 12,
+    "dropped": 0
+   },
+   "measuring_cup": {
+    "dropped": 3,
+    "carried": 8,
+    "no_grasp": 1
+   },
+   "mustard": {
+    "carried": 10,
+    "dropped": 2
+   },
+   "oil_and_vinegar_bottle": {
+    "carried": 4,
+    "no_grasp": 8,
+    "dropped": 0
+   },
+   "paprika": {
+    "carried": 12,
+    "dropped": 0
+   },
+   "peeler": {
+    "carried": 4,
+    "dropped": 1
+   },
+   "pitcher": {
+    "error": 4,
+    "carried": 3,
+    "dropped": 1
+   },
+   "reamer": {
+    "dropped": 6,
+    "carried": 4
+   },
+   "salt_and_pepper_shaker": {
+    "carried": 24,
+    "dropped": 0
+   },
+   "sandwich_bread": {
+    "error": 10,
+    "carried": 0,
+    "dropped": 0
+   },
+   "soap_dispenser": {
+    "dropped": 7,
+    "carried": 5
+   },
+   "spray": {
+    "carried": 2,
+    "dropped": 0
+   },
+   "strainer": {
+    "error": 6,
+    "carried": 0,
+    "dropped": 0
+   },
+   "syrup_bottle": {
+    "no_grasp": 3,
+    "carried": 0,
+    "dropped": 0
+   },
+   "tupperware": {
+    "dropped": 1,
+    "carried": 5,
+    "no_grasp": 2
+   },
+   "turmeric": {
+    "carried": 12,
+    "dropped": 0
+   },
+   "whisk": {
+    "dropped": 4,
+    "carried": 2
+   },
+   "wooden_spoon": {
+    "carried": 5,
+    "dropped": 5,
+    "no_grasp": 1
+   }
+  },
+  "variants": {
+   "lightwheel/aluminum_foil/AluminumFoil001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/aluminum_foil/AluminumFoil002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/aluminum_foil/AluminumFoil003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/aluminum_foil/AluminumFoil004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/aluminum_foil/AluminumFoil005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/aluminum_foil/AluminumFoil006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater001/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater003/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater004/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater005/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater006/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.85,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater007/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater009/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater010/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater011/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/cheese_grater/CheeseGrater012/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.6,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.71,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick004/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.89,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.91,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.61,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.23,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.23,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick012/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.6,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick013/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.63,
+    "object": "o2"
+   },
+   "lightwheel/chicken_drumstick/ChickenDrumstick014/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/cinnamon/Cinnamon001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon011/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/cinnamon/Cinnamon012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/dish_brush/DishBrush002/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/dish_brush/DishBrush004/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/dish_brush/DishBrush007/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/dish_brush/DishBrush008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.65,
+    "object": "o2"
+   },
+   "lightwheel/dish_brush/DishBrush011/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.8,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.8,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.05,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.83,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag006/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.8,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.8,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.68,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/flour_bag/FlourBag011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.41,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.24,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.71,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.68,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.68,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.71,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup013/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup014/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.7,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup015/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup016/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.48,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup017/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.69,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup018/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup019/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup020/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.68,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup021/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.69,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup022/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.47,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup023/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.48,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup024/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/glass_cup/GlassCup025/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.88,
+    "object": "o2"
+   },
+   "lightwheel/honey_bottle/HoneyBottle001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/honey_bottle/HoneyBottle002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/honey_bottle/HoneyBottle003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/honey_bottle/HoneyBottle007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/honey_bottle/HoneyBottle008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/honey_bottle/HoneyBottle009/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/hotdog_bun/HotdogBun001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.63,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun002/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun004/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun005/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun006/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.58,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun008/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun009/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun010/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun011/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/hotdog_bun/HotdogBun012/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.88,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.88,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube/IceCube006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/ice_cube_tray/IceCubeTray001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/ice_cube_tray/IceCubeTray002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/ice_cube_tray/IceCubeTray004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.86,
+    "object": "o0"
+   },
+   "lightwheel/ice_cube_tray/IceCubeTray007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.66,
+    "object": "o0"
+   },
+   "lightwheel/juice/Juice002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.7,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice003/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.7,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.7,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.7,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.88,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.68,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.49,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice011/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/juice/Juice012/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 5.48,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer001/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.23,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer004/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.23,
+    "object": "o2"
+   },
+   "lightwheel/kebab_skewer/KebabSkewer006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.23,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.88,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.74,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge003/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.92,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 7.87,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.88,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge006/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.92,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.88,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge008/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.88,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge009/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.89,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge010/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.89,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge011/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.88,
+    "object": "o2"
+   },
+   "lightwheel/lemon_wedge/LemonWedge012/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.89,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.6,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.7,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 5.03,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce008/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.0,
+    "object": "o2"
+   },
+   "lightwheel/lettuce/Lettuce010/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.91,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.88,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.45,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.99,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.48,
+    "object": "o2"
+   },
+   "lightwheel/marshmallow/Marshmallow006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 8.45,
+    "object": "o2"
+   },
+   "lightwheel/mayonnaise/Mayonnaise001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mayonnaise/Mayonnaise012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 3.71,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.48,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup009/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup011/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 0.99,
+    "object": "o0"
+   },
+   "lightwheel/measuring_cup/MeasuringCup012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.22,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard003/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/mustard/Mustard012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle003/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle004/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle006/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle007/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/OilBottle013/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle003/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle004/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle006/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle007/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/oil_and_vinegar_bottle/VinegarBottle013/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/paprika/Paprika012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/peeler/Peeler001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/peeler/Peeler002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/peeler/Peeler003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/peeler/Peeler004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/peeler/Peeler005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/pitcher/Pitcher001/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.67,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.8,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher008/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.72,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher015/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.8,
+    "object": "o2"
+   },
+   "lightwheel/pitcher/Pitcher016/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/reamer/Reamer002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.22,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer003/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.89,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer008/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer009/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer011/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.22,
+    "object": "o0"
+   },
+   "lightwheel/reamer/Reamer012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/PepperShaker012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/salt_and_pepper_shaker/SaltShaker012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/sandwich_bread/SandwichBread002/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread004/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread005/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread006/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread007/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread008/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread009/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread010/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/sandwich_bread/SandwichBread011/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.12,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.09,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser004/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser006/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser008/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.13,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.08,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.13,
+    "object": "o2"
+   },
+   "lightwheel/soap_dispenser/SoapDispenser012/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.77,
+    "object": "o2"
+   },
+   "lightwheel/spray/Spray004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.33,
+    "object": "o2"
+   },
+   "lightwheel/spray/Spray006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 7.31,
+    "object": "o2"
+   },
+   "lightwheel/strainer/Strainer002/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/strainer/Strainer003/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/strainer/Strainer005/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/strainer/Strainer006/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/strainer/Strainer009/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/strainer/Strainer011/model.xml": {
+    "outcome": "error",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/syrup_bottle/SyrupBottle003/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/syrup_bottle/SyrupBottle004/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/syrup_bottle/SyrupBottle007/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware028/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 4.22,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware032/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware033/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware034/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware036/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware037/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware039/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/tupperware/Tupperware040/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric005/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric007/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric008/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric009/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric010/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric011/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/turmeric/Turmeric012/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk001/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.48,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk002/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.46,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.4,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/whisk/Whisk006/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon001/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.87,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon002/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.87,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon003/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon004/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon005/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.48,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon006/model.xml": {
+    "outcome": "carried",
+    "carry_length_m": 6.88,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon007/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 6.9,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon008/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.5,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon009/model.xml": {
+    "outcome": "no_grasp",
+    "carry_length_m": 0.0,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon010/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.5,
+    "object": "o0"
+   },
+   "lightwheel/wooden_spoon/WoodenSpoon011/model.xml": {
+    "outcome": "dropped",
+    "carry_length_m": 1.5,
+    "object": "o0"
+   }
+  }
+ }
+}

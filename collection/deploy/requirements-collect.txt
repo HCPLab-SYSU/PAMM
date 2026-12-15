@@ -1,0 +1,28 @@
+# Linux and Python 3.11 collection dependencies.
+# Install the two pinned simulator source trees separately (see deploy/README.md).
+aiohttp==3.14.3
+requests==2.34.2
+numpy==2.2.5
+scipy==1.15.3
+numba==0.61.2
+llvmlite==0.44.0
+mujoco==3.3.1
+Pillow==12.3.0
+opencv-python-headless==5.0.0.93
+PyYAML==6.0.3
+imageio==2.37.4
+imageio-ffmpeg==0.6.0
+h5py==3.16.0
+lxml==6.1.1
+gymnasium==0.29.1
+qpsolvers==4.13.0
+quadprog==0.1.13
+PyOpenGL==3.1.10
+glfw==2.10.2
+pygame==2.6.1
+pynput==1.8.2
+hidapi==0.15.0
+tqdm==4.70.0
+termcolor==3.3.0
+psutil==7.2.2
+pytest==9.1.1

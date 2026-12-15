@@ -1,0 +1,9 @@
+PAMM component licenses
+
+Collection and shared simulator sources: collection/LICENSE (MIT)
+Benchmark-specific sources: benchmark/LICENSE (MIT)
+Training and project integration sources: training/LICENSE (MIT)
+OpenPI sources and derived components: training/vendor/openpi/LICENSE (Apache-2.0)
+Harness and inherited components: harness/LICENSE, harness/NOTICE, harness/pamm_harness/vla/LICENSE
+Simulator patches and assets: collection/THIRD_PARTY_NOTICES.md
+Model and data licenses appear on their Hugging Face repository cards.

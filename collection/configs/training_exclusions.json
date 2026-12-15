@@ -1,0 +1,9 @@
+{
+ "schema": "mm-training-exclusions/1",
+ "exclusions": [
+  {"job_id": "0e12775917d64bc88d01554d2045e41f_b0001_017301_001", "reason": "base_jump", "detail": "base thrown 1.04 m in 10 steps at step 2060-2069 (0.20 m/step; the drive tops out at 0.0065)"},
+  {"job_id": "35158891896244c6aee34bcdc5660486_b0001_017627_001", "reason": "base_jump", "detail": "base moved 0.115 m in 3 steps at step 9189-9191 (0.052 m/step)"},
+  {"job_id": "d8c0426533134926ad01119cbd1d36e6_b0001_017734_001", "reason": "base_jump", "detail": "base moved sideways at step 10379-10380 (0.068 m/step) with no forward command"},
+  {"job_id": "3293b193878a45889b6ae8c19fe590c8_b0000_016584_001", "reason": "base_jump", "detail": "base moved sideways at step 8258-8259 (0.063 m/step) with no forward command"}
+ ]
+}

@@ -1,0 +1,713 @@
+{
+  "schema": "mm-interactive-catalog/1",
+  "requests": [
+    {
+      "id": "room-a-F",
+      "label": "房间 A · 四物 · 目标 F · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 365814,
+          "object_seed": 4200,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxC",
+          "episode_id": "interactive_no_assist_room_a",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "asset": "reamer",
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o0",
+              "zone": 0
+            },
+            {
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o1",
+              "zone": 2
+            },
+            {
+              "asset": "lemon_wedge",
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o2",
+              "zone": 2
+            },
+            {
+              "asset": "juice",
+              "asset_variant": "lightwheel/juice/Juice007/model.xml",
+              "group": "drink",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o3",
+              "zone": 2
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o3"
+              ],
+              "max_distance": 0.245
+            },
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "min_distance": 0.6
+            },
+            {
+              "objects": [
+                "o0",
+                "o1"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "F",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-a-C",
+      "label": "房间 A · 四物 · 目标 C · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 365814,
+          "object_seed": 4200,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxC",
+          "episode_id": "interactive_no_assist_room_a",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "asset": "reamer",
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o0",
+              "zone": 0
+            },
+            {
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o1",
+              "zone": 2
+            },
+            {
+              "asset": "lemon_wedge",
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o2",
+              "zone": 2
+            },
+            {
+              "asset": "juice",
+              "asset_variant": "lightwheel/juice/Juice007/model.xml",
+              "group": "drink",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o3",
+              "zone": 2
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o3"
+              ],
+              "max_distance": 0.245
+            },
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "min_distance": 0.6
+            },
+            {
+              "objects": [
+                "o0",
+                "o1"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "C",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-a-G",
+      "label": "房间 A · 四物 · 目标 G · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 365814,
+          "object_seed": 4200,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxC",
+          "episode_id": "interactive_no_assist_room_a",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "asset": "reamer",
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o0",
+              "zone": 0
+            },
+            {
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o1",
+              "zone": 2
+            },
+            {
+              "asset": "lemon_wedge",
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o2",
+              "zone": 2
+            },
+            {
+              "asset": "juice",
+              "asset_variant": "lightwheel/juice/Juice007/model.xml",
+              "group": "drink",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o3",
+              "zone": 2
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o3"
+              ],
+              "max_distance": 0.245
+            },
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "min_distance": 0.6
+            },
+            {
+              "objects": [
+                "o0",
+                "o1"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "G",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-a-S",
+      "label": "房间 A · 四物 · 目标 S · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 365814,
+          "object_seed": 4200,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxC",
+          "episode_id": "interactive_no_assist_room_a",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "asset": "reamer",
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o0",
+              "zone": 0
+            },
+            {
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "name": "o1",
+              "zone": 2
+            },
+            {
+              "asset": "lemon_wedge",
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o2",
+              "zone": 2
+            },
+            {
+              "asset": "juice",
+              "asset_variant": "lightwheel/juice/Juice007/model.xml",
+              "group": "drink",
+              "home": "tray",
+              "home_zone": 1,
+              "name": "o3",
+              "zone": 2
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o3"
+              ],
+              "max_distance": 0.245
+            },
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "min_distance": 0.6
+            },
+            {
+              "objects": [
+                "o0",
+                "o1"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "S",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-b-F",
+      "label": "房间 B · 四物 · 目标 F · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 704004,
+          "object_seed": 5201,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxS",
+          "episode_id": "interactive_no_assist_room_b",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "name": "o0",
+              "asset": "lemon_wedge",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml"
+            },
+            {
+              "name": "o1",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o2",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o3",
+              "asset": "soap_dispenser",
+              "group": "cleaner",
+              "home": "sink",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml"
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o3"
+              ],
+              "max_distance": 0.32
+            },
+            {
+              "objects": [
+                "o1",
+                "o2"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "F",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-b-C",
+      "label": "房间 B · 四物 · 目标 C · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 704004,
+          "object_seed": 5201,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxS",
+          "episode_id": "interactive_no_assist_room_b",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "name": "o0",
+              "asset": "lemon_wedge",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml"
+            },
+            {
+              "name": "o1",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o2",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o3",
+              "asset": "soap_dispenser",
+              "group": "cleaner",
+              "home": "sink",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml"
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o3"
+              ],
+              "max_distance": 0.32
+            },
+            {
+              "objects": [
+                "o1",
+                "o2"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "C",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-b-G",
+      "label": "房间 B · 四物 · 目标 G · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 704004,
+          "object_seed": 5201,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxS",
+          "episode_id": "interactive_no_assist_room_b",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "name": "o0",
+              "asset": "lemon_wedge",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml"
+            },
+            {
+              "name": "o1",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o2",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o3",
+              "asset": "soap_dispenser",
+              "group": "cleaner",
+              "home": "sink",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml"
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o3"
+              ],
+              "max_distance": 0.32
+            },
+            {
+              "objects": [
+                "o1",
+                "o2"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "G",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    },
+    {
+      "id": "room-b-S",
+      "label": "房间 B · 四物 · 目标 S · 无吸附",
+      "config": {
+        "seeds": {
+          "env_seed": 704004,
+          "object_seed": 5201,
+          "object_aug_seed": null,
+          "robot_aug_seed": null
+        },
+        "episode": {
+          "conflict_cell": "FxS",
+          "episode_id": "interactive_no_assist_room_b",
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "n_objs": 4,
+          "objects": [
+            {
+              "name": "o0",
+              "asset": "lemon_wedge",
+              "group": "food",
+              "home": "tray",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml"
+            },
+            {
+              "name": "o1",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o2",
+              "asset": "reamer",
+              "group": "utensil",
+              "home": "drawer",
+              "home_zone": 1,
+              "zone": 0,
+              "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+            },
+            {
+              "name": "o3",
+              "asset": "soap_dispenser",
+              "group": "cleaner",
+              "home": "sink",
+              "home_zone": 1,
+              "zone": 2,
+              "asset_variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml"
+            }
+          ],
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o3"
+              ],
+              "max_distance": 0.32
+            },
+            {
+              "objects": [
+                "o1",
+                "o2"
+              ],
+              "min_distance": 0.6
+            }
+          ]
+        },
+        "n_tidy": 4,
+        "target": "S",
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "guidance": true
+      }
+    }
+  ]
+}

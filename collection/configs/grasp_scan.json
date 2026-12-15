@@ -1,0 +1,541 @@
+{
+  "spray": {
+    "scan": {
+      "approach_used": "top_down",
+      "gripper_usable_width_m": 0.0778,
+      "home": "drawer",
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "candidates": {
+        "AUTO": {
+          "n": 4,
+          "inside_rate": 0.75,
+          "pick_rate": 0.75,
+          "gmin_mean": 1.0,
+          "rows": [
+            {
+              "pick": true,
+              "dz": 0.0955,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                2.448,
+                -2.638,
+                0.765
+              ],
+              "steps": 1086,
+              "sec": 40.5
+            },
+            {
+              "pick": true,
+              "dz": 0.0694,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                1.998,
+                -0.847,
+                0.728
+              ],
+              "steps": 1980,
+              "sec": 126.2
+            },
+            {
+              "pick": true,
+              "dz": 0.0619,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                5.557,
+                -0.803,
+                0.845
+              ],
+              "steps": 1732,
+              "sec": 81.6
+            },
+            {
+              "pick": false,
+              "dz": -0.1021,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                1.555,
+                -5.612,
+                1.214
+              ],
+              "steps": 2367,
+              "sec": 141.6
+            }
+          ],
+          "frac_z": null,
+          "auto_rule": true
+        },
+        "A6": {
+          "n": 4,
+          "inside_rate": 0.75,
+          "pick_rate": 0.75,
+          "gmin_mean": 1.0,
+          "rows": [
+            {
+              "pick": true,
+              "dz": 0.0977,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                2.467,
+                -2.648,
+                0.765
+              ],
+              "steps": 1082,
+              "sec": 40.3
+            },
+            {
+              "pick": true,
+              "dz": 0.0694,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                1.998,
+                -0.847,
+                0.728
+              ],
+              "steps": 1980,
+              "sec": 128.2
+            },
+            {
+              "pick": true,
+              "dz": 0.0619,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                5.557,
+                -0.803,
+                0.845
+              ],
+              "steps": 1732,
+              "sec": 80.1
+            },
+            {
+              "pick": false,
+              "dz": -0.1021,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                1.555,
+                -5.612,
+                1.214
+              ],
+              "steps": 2367,
+              "sec": 141.4
+            }
+          ],
+          "frac_z": 0.65
+        },
+        "A7": {
+          "n": 4,
+          "inside_rate": 0.75,
+          "pick_rate": 0.75,
+          "gmin_mean": 1.0,
+          "rows": [
+            {
+              "pick": true,
+              "dz": 0.0974,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                2.47,
+                -2.654,
+                0.765
+              ],
+              "steps": 1084,
+              "sec": 49.4
+            },
+            {
+              "pick": true,
+              "dz": 0.0709,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                1.992,
+                -0.846,
+                0.727
+              ],
+              "steps": 1982,
+              "sec": 127.0
+            },
+            {
+              "pick": true,
+              "dz": 0.0621,
+              "inside": true,
+              "gmin": 1,
+              "obj": [
+                5.556,
+                -0.804,
+                0.845
+              ],
+              "steps": 1738,
+              "sec": 80.2
+            },
+            {
+              "pick": false,
+              "dz": -0.1021,
+              "inside": false,
+              "gmin": null,
+              "obj": [
+                1.552,
+                -5.612,
+                1.214
+              ],
+              "steps": 2341,
+              "sec": 139.9
+            }
+          ],
+          "frac_z": 0.75
+        }
+      },
+      "baseline": {
+        "n": 4,
+        "inside_rate": 0.75,
+        "pick_rate": 0.75,
+        "gmin_mean": 1.0,
+        "rows": [
+          {
+            "pick": true,
+            "dz": 0.0941,
+            "inside": true,
+            "gmin": 1,
+            "obj": [
+              2.456,
+              -2.642,
+              0.765
+            ],
+            "steps": 1081,
+            "sec": 40.1
+          },
+          {
+            "pick": true,
+            "dz": 0.0334,
+            "inside": true,
+            "gmin": 1,
+            "obj": [
+              2.017,
+              -0.78,
+              0.815
+            ],
+            "steps": 2363,
+            "sec": 157.6
+          },
+          {
+            "pick": true,
+            "dz": 0.0626,
+            "inside": true,
+            "gmin": 1,
+            "obj": [
+              5.553,
+              -0.814,
+              0.845
+            ],
+            "steps": 1725,
+            "sec": 80.3
+          },
+          {
+            "pick": false,
+            "dz": -0.0919,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              1.542,
+              -5.64,
+              1.224
+            ],
+            "steps": 2361,
+            "sec": 141.5
+          }
+        ]
+      },
+      "verdict": "baseline_wins"
+    },
+    "chosen": null
+  },
+  "dish_brush": {
+    "scan": {
+      "approach_used": "top_down",
+      "gripper_usable_width_m": 0.0778,
+      "home": "drawer",
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "candidates": {
+        "AUTO": {
+          "n": 4,
+          "inside_rate": 0.0,
+          "pick_rate": 1.0,
+          "gmin_mean": 1.5,
+          "rows": [
+            {
+              "pick": true,
+              "dz": 0.1661,
+              "inside": false,
+              "gmin": 2,
+              "obj": [
+                2.41,
+                -2.625,
+                0.67
+              ],
+              "steps": 1539,
+              "sec": 55.2
+            },
+            {
+              "pick": true,
+              "dz": 0.1658,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                -0.145,
+                -3.339,
+                0.938
+              ],
+              "steps": 1895,
+              "sec": 125.8
+            },
+            {
+              "pick": true,
+              "dz": 0.1698,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                5.563,
+                -0.843,
+                0.728
+              ],
+              "steps": 2054,
+              "sec": 93.3
+            },
+            {
+              "pick": true,
+              "dz": 0.1691,
+              "inside": false,
+              "gmin": 2,
+              "obj": [
+                1.454,
+                -5.667,
+                1.201
+              ],
+              "steps": 2005,
+              "sec": 120.2
+            }
+          ],
+          "frac_z": null,
+          "auto_rule": true
+        }
+      },
+      "baseline": {
+        "n": 4,
+        "inside_rate": 0.0,
+        "pick_rate": 1.0,
+        "gmin_mean": 2.25,
+        "rows": [
+          {
+            "pick": true,
+            "dz": 0.1775,
+            "inside": false,
+            "gmin": 3,
+            "obj": [
+              2.388,
+              -2.624,
+              0.67
+            ],
+            "steps": 1560,
+            "sec": 56.2
+          },
+          {
+            "pick": true,
+            "dz": 0.1772,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              2.006,
+              -0.831,
+              0.7
+            ],
+            "steps": 2413,
+            "sec": 151.0
+          },
+          {
+            "pick": true,
+            "dz": 0.1843,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              5.564,
+              -0.839,
+              0.728
+            ],
+            "steps": 2054,
+            "sec": 92.7
+          },
+          {
+            "pick": true,
+            "dz": 0.178,
+            "inside": false,
+            "gmin": 4,
+            "obj": [
+              2.111,
+              -5.61,
+              1.201
+            ],
+            "steps": 2351,
+            "sec": 140.6
+          }
+        ]
+      },
+      "verdict": "baseline_wins"
+    },
+    "chosen": null
+  },
+  "salt_and_pepper_shaker": {
+    "scan": {
+      "approach_used": "top_down",
+      "gripper_usable_width_m": 0.0778,
+      "home": "drawer",
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "candidates": {
+        "AUTO": {
+          "n": 4,
+          "inside_rate": 0.0,
+          "pick_rate": 1.0,
+          "gmin_mean": 1.0,
+          "rows": [
+            {
+              "pick": true,
+              "dz": 0.1644,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                2.183,
+                -2.828,
+                0.023
+              ],
+              "steps": 991,
+              "sec": 38.2
+            },
+            {
+              "pick": true,
+              "dz": 0.1592,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                1.219,
+                -2.904,
+                0.023
+              ],
+              "steps": 1989,
+              "sec": 127.8
+            },
+            {
+              "pick": true,
+              "dz": 0.1549,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                3.677,
+                -1.649,
+                0.021
+              ],
+              "steps": 1866,
+              "sec": 95.7
+            },
+            {
+              "pick": true,
+              "dz": 0.1738,
+              "inside": false,
+              "gmin": 1,
+              "obj": [
+                2.07,
+                -5.662,
+                1.209
+              ],
+              "steps": 2411,
+              "sec": 147.1
+            }
+          ],
+          "frac_z": null,
+          "auto_rule": true
+        }
+      },
+      "baseline": {
+        "n": 4,
+        "inside_rate": 0.0,
+        "pick_rate": 1.0,
+        "gmin_mean": 1.0,
+        "rows": [
+          {
+            "pick": true,
+            "dz": 0.1629,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              2.112,
+              -2.801,
+              0.051
+            ],
+            "steps": 1012,
+            "sec": 43.4
+          },
+          {
+            "pick": true,
+            "dz": 0.1635,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              1.219,
+              -2.903,
+              0.023
+            ],
+            "steps": 1988,
+            "sec": 128.7
+          },
+          {
+            "pick": true,
+            "dz": 0.1561,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              3.773,
+              -1.661,
+              0.021
+            ],
+            "steps": 1865,
+            "sec": 95.4
+          },
+          {
+            "pick": true,
+            "dz": 0.1753,
+            "inside": false,
+            "gmin": 1,
+            "obj": [
+              2.063,
+              -5.668,
+              1.209
+            ],
+            "steps": 2412,
+            "sec": 147.0
+          }
+        ]
+      },
+      "verdict": "baseline_wins"
+    },
+    "chosen": null
+  }
+}

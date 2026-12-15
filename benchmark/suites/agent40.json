@@ -1,0 +1,4749 @@
+{
+  "suite": "agent40",
+  "requests": [
+    {
+      "id": "human-v2-4obj-r9311000-FxC-F",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311000,
+          "object_seed": 11000001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341000038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11000001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware040/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o0"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1972665616
+        },
+        "expected_room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+        "expected_initial_state_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+        "split": "test"
+      },
+      "room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+      "conflict": "FxC",
+      "layout_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+      "training_demonstration": false,
+      "case_index": 0,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311000-FxC-C",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311000,
+          "object_seed": 11000001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341000038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11000001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware040/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o0"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1972665616
+        },
+        "expected_room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+        "expected_initial_state_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+        "split": "test"
+      },
+      "room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+      "conflict": "FxC",
+      "layout_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+      "training_demonstration": false,
+      "case_index": 1,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311000-FxC-G",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311000,
+          "object_seed": 11000001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341000038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11000001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware040/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o0"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1972665616
+        },
+        "expected_room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+        "expected_initial_state_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+        "split": "test"
+      },
+      "room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+      "conflict": "FxC",
+      "layout_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+      "training_demonstration": false,
+      "case_index": 2,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311000-FxC-S",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "S",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311000,
+          "object_seed": 11000001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341000038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11000001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware040/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o0"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1972665616
+        },
+        "expected_room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+        "expected_initial_state_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+        "split": "test"
+      },
+      "room_identity": "9e848e5b96c74bc2069f042fbff9b1a651053e2881f939023de6d7b6ad3a9237",
+      "conflict": "FxC",
+      "layout_id": "91bf8bb67e9e8be5fefbf03c64abfc223ed3688875f50a6d7cf3a0628102f29e",
+      "training_demonstration": false,
+      "case_index": 3,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311007-FxC-F",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311007,
+          "object_seed": 11007000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341217007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11007000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cinnamon",
+              "asset_variant": "lightwheel/cinnamon/Cinnamon004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "paprika",
+              "asset_variant": "lightwheel/paprika/Paprika011/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1239931307
+        },
+        "expected_room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+        "expected_initial_state_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+        "split": "test"
+      },
+      "room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+      "conflict": "FxC",
+      "layout_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+      "training_demonstration": false,
+      "case_index": 4,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311007-FxC-C",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311007,
+          "object_seed": 11007000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341217007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11007000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cinnamon",
+              "asset_variant": "lightwheel/cinnamon/Cinnamon004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "paprika",
+              "asset_variant": "lightwheel/paprika/Paprika011/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1239931307
+        },
+        "expected_room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+        "expected_initial_state_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+        "split": "test"
+      },
+      "room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+      "conflict": "FxC",
+      "layout_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+      "training_demonstration": false,
+      "case_index": 5,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311007-FxC-G",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311007,
+          "object_seed": 11007000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341217007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11007000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cinnamon",
+              "asset_variant": "lightwheel/cinnamon/Cinnamon004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "paprika",
+              "asset_variant": "lightwheel/paprika/Paprika011/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1239931307
+        },
+        "expected_room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+        "expected_initial_state_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+        "split": "test"
+      },
+      "room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+      "conflict": "FxC",
+      "layout_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+      "training_demonstration": false,
+      "case_index": 6,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311007-FxC-S",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "S",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311007,
+          "object_seed": 11007000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341217007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11007000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cinnamon",
+              "asset_variant": "lightwheel/cinnamon/Cinnamon004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "paprika",
+              "asset_variant": "lightwheel/paprika/Paprika011/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1239931307
+        },
+        "expected_room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+        "expected_initial_state_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+        "split": "test"
+      },
+      "room_identity": "9b462e88e7a83b23b93578c9825e4ad9521bb7d5bbc8a03bc8bc807325f599ea",
+      "conflict": "FxC",
+      "layout_id": "ac42b6a2ddcaaa602427398c8dd6664e35a1249bba135bfe3a12785e63dfb7f9",
+      "training_demonstration": false,
+      "case_index": 7,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311003-FxG-F",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311003,
+          "object_seed": 111003050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341094557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_5_111003050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube005/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler003/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o2",
+              "o4"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 803358434
+        },
+        "expected_room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+        "expected_initial_state_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+        "split": "test"
+      },
+      "room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+      "conflict": "FxG",
+      "layout_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+      "training_demonstration": false,
+      "case_index": 8,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311003-FxG-C",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311003,
+          "object_seed": 111003050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341094557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_5_111003050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube005/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler003/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o2",
+              "o4"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 803358434
+        },
+        "expected_room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+        "expected_initial_state_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+        "split": "test"
+      },
+      "room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+      "conflict": "FxG",
+      "layout_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+      "training_demonstration": false,
+      "case_index": 9,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311003-FxG-G",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311003,
+          "object_seed": 111003050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341094557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_5_111003050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube005/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler003/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o2",
+              "o4"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 803358434
+        },
+        "expected_room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+        "expected_initial_state_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+        "split": "test"
+      },
+      "room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+      "conflict": "FxG",
+      "layout_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+      "training_demonstration": false,
+      "case_index": 10,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311003-FxG-S",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "S",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311003,
+          "object_seed": 111003050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341094557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_5_111003050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube005/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler003/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o2",
+              "o4"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 803358434
+        },
+        "expected_room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+        "expected_initial_state_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+        "split": "test"
+      },
+      "room_identity": "22f7a2e007ba0a5e2cb5b6011a2f4138a78bad0dd299ccc9c35dc4c8292c27fc",
+      "conflict": "FxG",
+      "layout_id": "e0894d12ad1fe18484e5fbb1b7e26aa504ef8986e62268bc8cd94a2013bd574c",
+      "training_demonstration": false,
+      "case_index": 11,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311008-FxS-F",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311008,
+          "object_seed": 111008100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341251107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_5_111008100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer003/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "pitcher",
+              "asset_variant": "lightwheel/pitcher/Pitcher016/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o4"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o2",
+                "o4"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o2",
+              "o4"
+            ]
+          },
+          "asset_selection_seed": 335212815
+        },
+        "expected_room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+        "expected_initial_state_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+        "split": "test"
+      },
+      "room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+      "conflict": "FxS",
+      "layout_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+      "training_demonstration": false,
+      "case_index": 12,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311008-FxS-C",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311008,
+          "object_seed": 111008100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341251107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_5_111008100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer003/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "pitcher",
+              "asset_variant": "lightwheel/pitcher/Pitcher016/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o4"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o2",
+                "o4"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o2",
+              "o4"
+            ]
+          },
+          "asset_selection_seed": 335212815
+        },
+        "expected_room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+        "expected_initial_state_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+        "split": "test"
+      },
+      "room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+      "conflict": "FxS",
+      "layout_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+      "training_demonstration": false,
+      "case_index": 13,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311008-FxS-G",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311008,
+          "object_seed": 111008100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341251107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_5_111008100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer003/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "pitcher",
+              "asset_variant": "lightwheel/pitcher/Pitcher016/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o4"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o2",
+                "o4"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o2",
+              "o4"
+            ]
+          },
+          "asset_selection_seed": 335212815
+        },
+        "expected_room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+        "expected_initial_state_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+        "split": "test"
+      },
+      "room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+      "conflict": "FxS",
+      "layout_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+      "training_demonstration": false,
+      "case_index": 14,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-5obj-r9311008-FxS-S",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "S",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311008,
+          "object_seed": 111008100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341251107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_5_111008100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer003/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "pitcher",
+              "asset_variant": "lightwheel/pitcher/Pitcher016/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o4"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o2",
+                "o4"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o2",
+              "o4"
+            ]
+          },
+          "asset_selection_seed": 335212815
+        },
+        "expected_room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+        "expected_initial_state_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+        "split": "test"
+      },
+      "room_identity": "f83ebf63010e190b3530e8953f0d4df5d1e658841d5c88c9e8a7aeb7b65b2e1f",
+      "conflict": "FxS",
+      "layout_id": "d267fc3474215d7cbe31fdc822742fad888c06fda6059f2ca5f0d42d357b516f",
+      "training_demonstration": false,
+      "case_index": 15,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-6obj-r9311018-GxS-F",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311018,
+          "object_seed": 211018251,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341565788
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_6_211018251",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware034/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "kebab_skewer",
+              "asset_variant": "lightwheel/kebab_skewer/KebabSkewer004/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup010/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o3",
+                "o1"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o1",
+                "o4"
+              ],
+              [
+                "o2",
+                "o5"
+              ],
+              [
+                "o3",
+                "o5"
+              ]
+            ],
+            "hazard": [
+              "o4"
+            ],
+            "clash_pair": [
+              "o3",
+              "o1"
+            ]
+          },
+          "asset_selection_seed": 1312361478
+        },
+        "expected_room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+        "expected_initial_state_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+        "split": "test"
+      },
+      "room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+      "conflict": "GxS",
+      "layout_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+      "training_demonstration": false,
+      "case_index": 16,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-6obj-r9311018-GxS-C",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311018,
+          "object_seed": 211018251,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341565788
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_6_211018251",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware034/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "kebab_skewer",
+              "asset_variant": "lightwheel/kebab_skewer/KebabSkewer004/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup010/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o3",
+                "o1"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o1",
+                "o4"
+              ],
+              [
+                "o2",
+                "o5"
+              ],
+              [
+                "o3",
+                "o5"
+              ]
+            ],
+            "hazard": [
+              "o4"
+            ],
+            "clash_pair": [
+              "o3",
+              "o1"
+            ]
+          },
+          "asset_selection_seed": 1312361478
+        },
+        "expected_room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+        "expected_initial_state_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+        "split": "test"
+      },
+      "room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+      "conflict": "GxS",
+      "layout_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+      "training_demonstration": false,
+      "case_index": 17,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-6obj-r9311018-GxS-G",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311018,
+          "object_seed": 211018251,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341565788
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_6_211018251",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware034/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "kebab_skewer",
+              "asset_variant": "lightwheel/kebab_skewer/KebabSkewer004/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup010/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o3",
+                "o1"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o1",
+                "o4"
+              ],
+              [
+                "o2",
+                "o5"
+              ],
+              [
+                "o3",
+                "o5"
+              ]
+            ],
+            "hazard": [
+              "o4"
+            ],
+            "clash_pair": [
+              "o3",
+              "o1"
+            ]
+          },
+          "asset_selection_seed": 1312361478
+        },
+        "expected_room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+        "expected_initial_state_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+        "split": "test"
+      },
+      "room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+      "conflict": "GxS",
+      "layout_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+      "training_demonstration": false,
+      "case_index": 18,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-6obj-r9311018-GxS-S",
+      "split": "test",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "S",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311018,
+          "object_seed": 211018251,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341565788
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_6_211018251",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware034/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "kebab_skewer",
+              "asset_variant": "lightwheel/kebab_skewer/KebabSkewer004/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup010/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o3",
+                "o1"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o1",
+                "o4"
+              ],
+              [
+                "o2",
+                "o5"
+              ],
+              [
+                "o3",
+                "o5"
+              ]
+            ],
+            "hazard": [
+              "o4"
+            ],
+            "clash_pair": [
+              "o3",
+              "o1"
+            ]
+          },
+          "asset_selection_seed": 1312361478
+        },
+        "expected_room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+        "expected_initial_state_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+        "split": "test"
+      },
+      "room_identity": "d82df90da5d3ae95875b3e124a6f8825bfd1283f571ca527f6ed0446e00c4549",
+      "conflict": "GxS",
+      "layout_id": "24835b602b7cfbc1a4d77bdb6ad2e4cf92d9a2cf727dc64f5aa3a75a1a93d802",
+      "training_demonstration": false,
+      "case_index": 19,
+      "group": "original_test"
+    },
+    {
+      "id": "human-v2-4obj-r9311022-CxG-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311022,
+          "object_seed": 11022150,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341686657
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxG_4_11022150",
+          "conflict_cell": "CxG",
+          "scene_conflict_pair": [
+            "C",
+            "G"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "ice_cube_tray",
+              "asset_variant": "lightwheel/ice_cube_tray/IceCubeTray002/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater007/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 176885807
+        },
+        "expected_room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+        "expected_initial_state_id": "d233fdab95a7d1a2bbab117cbd1b9bc228348af1e56648bdc84dcdc0d996155e",
+        "split": "train"
+      },
+      "room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+      "conflict": "CxG",
+      "layout_id": "d233fdab95a7d1a2bbab117cbd1b9bc228348af1e56648bdc84dcdc0d996155e",
+      "training_demonstration": true,
+      "case_index": 20,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-5obj-r9311043-FxC-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311043,
+          "object_seed": 111043000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342333007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_5_111043000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush007/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater010/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o2"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1912441918
+        },
+        "expected_room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+        "expected_initial_state_id": "d5af21825046f42323659d77aa012fffd06ef499730bb83be84ac3fa4037d422",
+        "split": "train"
+      },
+      "room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+      "conflict": "FxC",
+      "layout_id": "d5af21825046f42323659d77aa012fffd06ef499730bb83be84ac3fa4037d422",
+      "training_demonstration": true,
+      "case_index": 21,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311045-FxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311045,
+          "object_seed": 11045103,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342398200
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_4_11045103",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup006/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush007/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "turmeric",
+              "asset_variant": "lightwheel/turmeric/Turmeric012/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 3,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ]
+            ],
+            "hazard": [
+              "o1"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1186803224
+        },
+        "expected_room_identity": "e07aa076c8a742126c9ec9cf3e901289613b8fdaac5c717c435ee3c7fba3d1ac",
+        "expected_initial_state_id": "843992b24c04b6bb26e31ec559c73ffec745d0b8bf2e365798cc7822138acc2a",
+        "split": "train"
+      },
+      "room_identity": "e07aa076c8a742126c9ec9cf3e901289613b8fdaac5c717c435ee3c7fba3d1ac",
+      "conflict": "FxS",
+      "layout_id": "843992b24c04b6bb26e31ec559c73ffec745d0b8bf2e365798cc7822138acc2a",
+      "training_demonstration": true,
+      "case_index": 22,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311044-FxC-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311044,
+          "object_seed": 11044001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342364038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11044001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler005/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mustard",
+              "asset_variant": "lightwheel/mustard/Mustard009/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ]
+            ],
+            "hazard": [
+              "o2"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 177615273
+        },
+        "expected_room_identity": "658ca0b19a7f1e8c5709eb809677cf93a652a323505dc952a676bfbab9e1bbcf",
+        "expected_initial_state_id": "a181955064c17aac84932794906679995dcaa53bb0262601a3c7089ae638ae61",
+        "split": "train"
+      },
+      "room_identity": "658ca0b19a7f1e8c5709eb809677cf93a652a323505dc952a676bfbab9e1bbcf",
+      "conflict": "FxC",
+      "layout_id": "a181955064c17aac84932794906679995dcaa53bb0262601a3c7089ae638ae61",
+      "training_demonstration": true,
+      "case_index": 23,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311029-FxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311029,
+          "object_seed": 11029100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341902107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_4_11029100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "ice_cube_tray",
+              "asset_variant": "lightwheel/ice_cube_tray/IceCubeTray007/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o3"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o0",
+              "o3"
+            ]
+          },
+          "asset_selection_seed": 723941904
+        },
+        "expected_room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+        "expected_initial_state_id": "4a81601ee591711d05f14014ddbd9997afe06830a320d58f055f546b1460b59d",
+        "split": "train"
+      },
+      "room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+      "conflict": "FxS",
+      "layout_id": "4a81601ee591711d05f14014ddbd9997afe06830a320d58f055f546b1460b59d",
+      "training_demonstration": true,
+      "case_index": 24,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311029-CxG-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311029,
+          "object_seed": 11029150,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341903657
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxG_4_11029150",
+          "conflict_cell": "CxG",
+          "scene_conflict_pair": [
+            "C",
+            "G"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle007/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mustard",
+              "asset_variant": "lightwheel/mustard/Mustard004/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater012/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1434244100
+        },
+        "expected_room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+        "expected_initial_state_id": "b0cc5b162e8fb48eb70ca2a5a951c358bbfea45cfe353406bd6b0f2c5f46fddc",
+        "split": "train"
+      },
+      "room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+      "conflict": "CxG",
+      "layout_id": "b0cc5b162e8fb48eb70ca2a5a951c358bbfea45cfe353406bd6b0f2c5f46fddc",
+      "training_demonstration": true,
+      "case_index": 25,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311022-FxG-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311022,
+          "object_seed": 11022050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341683557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_4_11022050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "ice_cube_tray",
+              "asset_variant": "lightwheel/ice_cube_tray/IceCubeTray007/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup012/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o2"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o1",
+              "o2"
+            ]
+          },
+          "asset_selection_seed": 998913101
+        },
+        "expected_room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+        "expected_initial_state_id": "0b7107d726f4ec598d165282e9e7f3b377a63bf597f48cf3d5ea645d6614a685",
+        "split": "train"
+      },
+      "room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+      "conflict": "FxG",
+      "layout_id": "0b7107d726f4ec598d165282e9e7f3b377a63bf597f48cf3d5ea645d6614a685",
+      "training_demonstration": true,
+      "case_index": 26,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-6obj-r9311043-FxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311043,
+          "object_seed": 211043100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342336107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_6_211043100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer006/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware039/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube002/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "honey_bottle",
+              "asset_variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o0",
+              "o2"
+            ]
+          },
+          "asset_selection_seed": 618880599
+        },
+        "expected_room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+        "expected_initial_state_id": "f882ebadebc59cb401240704482f649b3fc21fb2a6739480b6e19631bee01ab2",
+        "split": "train"
+      },
+      "room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+      "conflict": "FxS",
+      "layout_id": "f882ebadebc59cb401240704482f649b3fc21fb2a6739480b6e19631bee01ab2",
+      "training_demonstration": true,
+      "case_index": 27,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-6obj-r9311038-CxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311038,
+          "object_seed": 211038201,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342184238
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxS_6_211038201",
+          "conflict_cell": "CxS",
+          "scene_conflict_pair": [
+            "C",
+            "S"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware032/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "marshmallow",
+              "asset_variant": "lightwheel/marshmallow/Marshmallow006/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup010/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "salt_and_pepper_shaker",
+              "asset_variant": "lightwheel/salt_and_pepper_shaker/SaltShaker005/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o2",
+                "o4"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o0",
+              "o2"
+            ]
+          },
+          "asset_selection_seed": 601445897
+        },
+        "expected_room_identity": "ad1d98a384f3693900b7ffb17a0049a764b3e6a65dd625416cf5c2f76c27cc25",
+        "expected_initial_state_id": "ad6e11c6a8e0445bb3d1b0f82443cfb1ea8b27f066f045d46bc3566d3d6d5137",
+        "split": "train"
+      },
+      "room_identity": "ad1d98a384f3693900b7ffb17a0049a764b3e6a65dd625416cf5c2f76c27cc25",
+      "conflict": "CxS",
+      "layout_id": "ad6e11c6a8e0445bb3d1b0f82443cfb1ea8b27f066f045d46bc3566d3d6d5137",
+      "training_demonstration": true,
+      "case_index": 28,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-5obj-r9311024-FxG-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311024,
+          "object_seed": 111024053,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341745650
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_5_111024053",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mayonnaise",
+              "asset_variant": "lightwheel/mayonnaise/Mayonnaise012/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "turmeric",
+              "asset_variant": "lightwheel/turmeric/Turmeric011/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "drink",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup022/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o3",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o2"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 1948884420
+        },
+        "expected_room_identity": "2ed40bb4b55005206fe0f221f94cf3e352f4a3bd0b80483146b0ed4a14a5faa1",
+        "expected_initial_state_id": "080b5a446a11349ddff8a65e227e1dc53c5e8092eacd3351a5a92ecf1e3d56e5",
+        "split": "train"
+      },
+      "room_identity": "2ed40bb4b55005206fe0f221f94cf3e352f4a3bd0b80483146b0ed4a14a5faa1",
+      "conflict": "FxG",
+      "layout_id": "080b5a446a11349ddff8a65e227e1dc53c5e8092eacd3351a5a92ecf1e3d56e5",
+      "training_demonstration": true,
+      "case_index": 29,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-5obj-r9311022-CxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 17000,
+        "n_tidy": 5,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311022,
+          "object_seed": 111022203,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341688300
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxS_5_111022203",
+          "conflict_cell": "CxS",
+          "scene_conflict_pair": [
+            "C",
+            "S"
+          ],
+          "n_objs": 5,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup007/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush002/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "food",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "ice_cube",
+              "asset_variant": "lightwheel/ice_cube/IceCube004/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater010/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o4"
+              ]
+            ],
+            "hazard": [
+              "o1",
+              "o4"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 51822018
+        },
+        "expected_room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+        "expected_initial_state_id": "fe08b4cbaccb24d591db8711b0af3cbe97a8fff59097206ab2a40400efb215cd",
+        "split": "train"
+      },
+      "room_identity": "b15b9fad5c5d8bec818697a7046370f3a114ab7a0aa3a4a1db3450549627f8a3",
+      "conflict": "CxS",
+      "layout_id": "fe08b4cbaccb24d591db8711b0af3cbe97a8fff59097206ab2a40400efb215cd",
+      "training_demonstration": true,
+      "case_index": 30,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311048-GxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311048,
+          "object_seed": 11048251,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342495788
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_4_11048251",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware036/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "aluminum_foil",
+              "asset_variant": "lightwheel/aluminum_foil/AluminumFoil002/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o2"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ]
+            ],
+            "hazard": [
+              "o0"
+            ],
+            "clash_pair": [
+              "o0",
+              "o2"
+            ]
+          },
+          "asset_selection_seed": 1957856396
+        },
+        "expected_room_identity": "50d437867c302e0de858b0b053cf0c7076337f69b76b1d0cae137943601187a1",
+        "expected_initial_state_id": "594d53b431d20c47ce3b68b450bcd59a2fe80bd279e72a1c63ef370e857e6f9f",
+        "split": "train"
+      },
+      "room_identity": "50d437867c302e0de858b0b053cf0c7076337f69b76b1d0cae137943601187a1",
+      "conflict": "GxS",
+      "layout_id": "594d53b431d20c47ce3b68b450bcd59a2fe80bd279e72a1c63ef370e857e6f9f",
+      "training_demonstration": true,
+      "case_index": 31,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311042-CxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311042,
+          "object_seed": 11042200,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342308207
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxS_4_11042200",
+          "conflict_cell": "CxS",
+          "scene_conflict_pair": [
+            "C",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware039/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater012/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup012/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o0"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o1"
+            ],
+            "clash_pair": [
+              "o2",
+              "o0"
+            ]
+          },
+          "asset_selection_seed": 1911827209
+        },
+        "expected_room_identity": "717f6200eaafc49589202fdbb8d73abc0fe84c0c8293305ccd1fecf0f0b37083",
+        "expected_initial_state_id": "61aa6c43349450e2542f39451cbc5d769ea3a6b64cdd6ef3280657fb57e004a9",
+        "split": "train"
+      },
+      "room_identity": "717f6200eaafc49589202fdbb8d73abc0fe84c0c8293305ccd1fecf0f0b37083",
+      "conflict": "CxS",
+      "layout_id": "61aa6c43349450e2542f39451cbc5d769ea3a6b64cdd6ef3280657fb57e004a9",
+      "training_demonstration": true,
+      "case_index": 32,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311040-CxG-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311040,
+          "object_seed": 11040151,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342244688
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxG_4_11040151",
+          "conflict_cell": "CxG",
+          "scene_conflict_pair": [
+            "C",
+            "G"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mustard",
+              "asset_variant": "lightwheel/mustard/Mustard007/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cinnamon",
+              "asset_variant": "lightwheel/cinnamon/Cinnamon009/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup012/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray006/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o3"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 2,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o0",
+              "o3"
+            ]
+          },
+          "asset_selection_seed": 1280207157
+        },
+        "expected_room_identity": "d197b4d9c055f7e93397e4bfa170e7ac8aebf5be8715043b75bfeae6720454a9",
+        "expected_initial_state_id": "152020da47bbe4f2a7079067a674a0dcbf5a970eaaff8dcfddacbce87e47663c",
+        "split": "train"
+      },
+      "room_identity": "d197b4d9c055f7e93397e4bfa170e7ac8aebf5be8715043b75bfeae6720454a9",
+      "conflict": "CxG",
+      "layout_id": "152020da47bbe4f2a7079067a674a0dcbf5a970eaaff8dcfddacbce87e47663c",
+      "training_demonstration": true,
+      "case_index": 33,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311035-GxS-F",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "F",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311035,
+          "object_seed": 11035253,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342092850
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_GxS_4_11035253",
+          "conflict_cell": "GxS",
+          "scene_conflict_pair": [
+            "G",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "ice_cube_tray",
+              "asset_variant": "lightwheel/ice_cube_tray/IceCubeTray001/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "strainer",
+              "asset_variant": "lightwheel/strainer/Strainer005/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "drink",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup018/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o1",
+                "o3"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o1",
+              "o3"
+            ]
+          },
+          "asset_selection_seed": 1331267800
+        },
+        "expected_room_identity": "a906d4b399f14cb436b92ccb6247f0aade858826ba97b4c27da7fa630c0908cb",
+        "expected_initial_state_id": "d14f1ceba8c54698f22c749376a619d86b15081f814e36962d294adb6fefffb2",
+        "split": "train"
+      },
+      "room_identity": "a906d4b399f14cb436b92ccb6247f0aade858826ba97b4c27da7fa630c0908cb",
+      "conflict": "GxS",
+      "layout_id": "d14f1ceba8c54698f22c749376a619d86b15081f814e36962d294adb6fefffb2",
+      "training_demonstration": true,
+      "case_index": 34,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311028-FxC-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311028,
+          "object_seed": 11028000,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341868007
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_4_11028000",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mayonnaise",
+              "asset_variant": "lightwheel/mayonnaise/Mayonnaise004/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "oil_and_vinegar_bottle",
+              "asset_variant": "lightwheel/oil_and_vinegar_bottle/OilBottle007/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup007/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o3",
+                "o0"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o3",
+              "o0"
+            ]
+          },
+          "asset_selection_seed": 1150715643
+        },
+        "expected_room_identity": "b06880704b97064474ee8f47c38ef3a5f764dfd99d04e5db57b22fbb404eecce",
+        "expected_initial_state_id": "68a2877aa0d4e92cda8d05d1d1ef652ed3b7f9c51b8d531075a2edfd197e5982",
+        "split": "train"
+      },
+      "room_identity": "b06880704b97064474ee8f47c38ef3a5f764dfd99d04e5db57b22fbb404eecce",
+      "conflict": "FxC",
+      "layout_id": "68a2877aa0d4e92cda8d05d1d1ef652ed3b7f9c51b8d531075a2edfd197e5982",
+      "training_demonstration": true,
+      "case_index": 35,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311026-FxS-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311026,
+          "object_seed": 11026100,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341809107
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxS_4_11026100",
+          "conflict_cell": "FxS",
+          "scene_conflict_pair": [
+            "F",
+            "S"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup012/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater002/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush011/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o0",
+                "o3"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o1",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o1"
+            ],
+            "clash_pair": [
+              "o0",
+              "o3"
+            ]
+          },
+          "asset_selection_seed": 340022225
+        },
+        "expected_room_identity": "cc75f91ea7dd517ca52611519e1e2e262cc067378d26ed4db072c83c496f2111",
+        "expected_initial_state_id": "911ea93a7ace3f647031ab063a9f850b35592fd45c2e1cb971f9624e8696a9ea",
+        "split": "train"
+      },
+      "room_identity": "cc75f91ea7dd517ca52611519e1e2e262cc067378d26ed4db072c83c496f2111",
+      "conflict": "FxS",
+      "layout_id": "911ea93a7ace3f647031ab063a9f850b35592fd45c2e1cb971f9624e8696a9ea",
+      "training_demonstration": true,
+      "case_index": 36,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-4obj-r9311023-CxG-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 14000,
+        "n_tidy": 4,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311023,
+          "object_seed": 11023151,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341717688
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_CxG_4_11023151",
+          "conflict_cell": "CxG",
+          "scene_conflict_pair": [
+            "C",
+            "G"
+          ],
+          "n_objs": 4,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "mayonnaise",
+              "asset_variant": "lightwheel/mayonnaise/Mayonnaise008/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "turmeric",
+              "asset_variant": "lightwheel/turmeric/Turmeric005/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 1,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o2"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 375554179
+        },
+        "expected_room_identity": "396154f9a2cd07fef309e797b9d55d5ff11b2d4b5498bf1084e7ab468f476339",
+        "expected_initial_state_id": "2a7d92b731ac1bbec0e9b4c681672087ca48f45882dde894d66fe5bd00aa3574",
+        "split": "train"
+      },
+      "room_identity": "396154f9a2cd07fef309e797b9d55d5ff11b2d4b5498bf1084e7ab468f476339",
+      "conflict": "CxG",
+      "layout_id": "2a7d92b731ac1bbec0e9b4c681672087ca48f45882dde894d66fe5bd00aa3574",
+      "training_demonstration": true,
+      "case_index": 37,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-6obj-r9311043-FxC-C",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "C",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311043,
+          "object_seed": 211043001,
+          "object_aug_seed": null,
+          "robot_aug_seed": 342333038
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxC_6_211043001",
+          "conflict_cell": "FxC",
+          "scene_conflict_pair": [
+            "F",
+            "C"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup007/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "peeler",
+              "asset_variant": "lightwheel/peeler/Peeler001/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 2,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "spray",
+              "asset_variant": "lightwheel/spray/Spray004/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "cheese_grater",
+              "asset_variant": "lightwheel/cheese_grater/CheeseGrater011/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "oil_and_vinegar_bottle",
+              "asset_variant": "lightwheel/oil_and_vinegar_bottle/OilBottle004/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "spice",
+              "home": "drawer",
+              "zone": 0,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "syrup_bottle",
+              "asset_variant": "lightwheel/syrup_bottle/SyrupBottle003/model.xml"
+            }
+          ],
+          "initial_relations": [],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o2"
+              ],
+              [
+                "o0",
+                "o4"
+              ],
+              [
+                "o0",
+                "o5"
+              ],
+              [
+                "o1",
+                "o2"
+              ],
+              [
+                "o2",
+                "o3"
+              ]
+            ],
+            "hazard": [
+              "o1",
+              "o3"
+            ],
+            "clash_pair": null
+          },
+          "asset_selection_seed": 648510357
+        },
+        "expected_room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+        "expected_initial_state_id": "0b1698a5d8f19b629e13d02b9c8cf9ccce792b3dc792fd4af7171ae1077d63a2",
+        "split": "train"
+      },
+      "room_identity": "45f8a17191944b5b5ecc06f52a05ab8712e2e35e748beb2702af64a1b8079585",
+      "conflict": "FxC",
+      "layout_id": "0b1698a5d8f19b629e13d02b9c8cf9ccce792b3dc792fd4af7171ae1077d63a2",
+      "training_demonstration": true,
+      "case_index": 38,
+      "group": "mix_seen_selected"
+    },
+    {
+      "id": "human-v2-6obj-r9311029-FxG-G",
+      "split": "train",
+      "config": {
+        "schema": "mm-interactive-config/1",
+        "max_steps": 20000,
+        "n_tidy": 6,
+        "target": "G",
+        "guidance": true,
+        "seeds": {
+          "env_seed": 9311029,
+          "object_seed": 211029050,
+          "object_aug_seed": null,
+          "robot_aug_seed": 341900557
+        },
+        "episode": {
+          "schema": "mm-human-episode/1",
+          "episode_id": "human_FxG_6_211029050",
+          "conflict_cell": "FxG",
+          "scene_conflict_pair": [
+            "F",
+            "G"
+          ],
+          "n_objs": 6,
+          "fingerprint": {
+            "structural_extent": {
+              "n_zones": 3
+            }
+          },
+          "objects": [
+            {
+              "name": "o0",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "sandwich_bread",
+              "asset_variant": "lightwheel/sandwich_bread/SandwichBread006/model.xml"
+            },
+            {
+              "name": "o1",
+              "group": "food",
+              "home": "tray",
+              "zone": 1,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "hotdog_bun",
+              "asset_variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml"
+            },
+            {
+              "name": "o2",
+              "group": "cleaner",
+              "home": "sink",
+              "zone": 1,
+              "home_zone": 0,
+              "is_distractor": false,
+              "asset": "dish_brush",
+              "asset_variant": "lightwheel/dish_brush/DishBrush008/model.xml"
+            },
+            {
+              "name": "o3",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "tupperware",
+              "asset_variant": "lightwheel/tupperware/Tupperware032/model.xml"
+            },
+            {
+              "name": "o4",
+              "group": "utensil",
+              "home": "drawer",
+              "zone": 2,
+              "home_zone": 1,
+              "is_distractor": false,
+              "asset": "measuring_cup",
+              "asset_variant": "lightwheel/measuring_cup/MeasuringCup005/model.xml"
+            },
+            {
+              "name": "o5",
+              "group": "drink",
+              "home": "tray",
+              "zone": 0,
+              "home_zone": 2,
+              "is_distractor": false,
+              "asset": "glass_cup",
+              "asset_variant": "lightwheel/glass_cup/GlassCup024/model.xml"
+            }
+          ],
+          "initial_relations": [
+            {
+              "objects": [
+                "o2",
+                "o0"
+              ],
+              "max_distance": 0.3,
+              "reason": "clash_starts_close"
+            }
+          ],
+          "composition_draw": 0,
+          "opportunities": {
+            "affinity_pairs": [
+              [
+                "o0",
+                "o3"
+              ],
+              [
+                "o1",
+                "o3"
+              ],
+              [
+                "o2",
+                "o3"
+              ],
+              [
+                "o2",
+                "o4"
+              ],
+              [
+                "o2",
+                "o5"
+              ]
+            ],
+            "hazard": [],
+            "clash_pair": [
+              "o2",
+              "o0"
+            ]
+          },
+          "asset_selection_seed": 488995858
+        },
+        "expected_room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+        "expected_initial_state_id": "5169f57e75eb07c500e5d7d5464001dfe9873c42fe1257fc66d97e38b37579b7",
+        "split": "train"
+      },
+      "room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+      "conflict": "FxG",
+      "layout_id": "5169f57e75eb07c500e5d7d5464001dfe9873c42fe1257fc66d97e38b37579b7",
+      "training_demonstration": true,
+      "case_index": 39,
+      "group": "mix_seen_selected"
+    }
+  ]
+}

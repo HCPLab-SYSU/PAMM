@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>人工示范采集 · PreferenceTidy</title>
+<style>
+:root{color-scheme:dark;--bg:#0b121c;--panel:#141e2c;--raised:#1c2939;--line:#2a3a4f;--fg:#edf2fa;--dim:#97a9c0;--blue:#6fb0ff;--green:#6fd8a8;--orange:#f2b765;--red:#f88a91;--violet:#bd9dff;--F:#79b3ff;--C:#bd9dff;--G:#76d7af;--S:#efb86f}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI","Noto Sans CJK SC",sans-serif;overflow:hidden}
+h1,h2,h3,p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,input,select,textarea{border:1px solid var(--line);background:var(--raised);border-radius:8px}
+input,select,textarea{padding:8px 10px;min-width:0}
+textarea{width:100%;resize:vertical}
+input[type=range]{padding:0;accent-color:var(--blue)}
+input[type=checkbox],input[type=radio]{accent-color:var(--blue)}
+button{padding:8px 12px;cursor:pointer;font-weight:600;white-space:nowrap}
+button:hover:not(:disabled){border-color:var(--blue)}
+button:disabled{opacity:.38;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.btn-primary{background:#245592;border-color:#3f7bc4}
+.btn-go{background:#1f6b4b;border-color:#3aa577}
+.btn-danger{background:#46262e;border-color:#8a4f59}
+.btn-ghost{background:transparent}
+.btn-big{font-size:16px;padding:12px 16px;width:100%}
+kbd{display:inline-block;min-width:20px;padding:0 5px;border:1px solid #52627a;border-bottom-width:2px;border-radius:5px;background:#223148;font:12px/18px ui-monospace,SFMono-Regular,monospace;text-align:center;color:var(--fg)}
+.muted{color:var(--dim)}.small{font-size:12px}.hidden,[hidden]{display:none!important}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.grow{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:20px;border:1px solid var(--line);font-size:12px;color:var(--dim);white-space:nowrap}
+.pill::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.pill.ok{color:var(--green)}.pill.warn{color:var(--orange)}.pill.bad{color:var(--red)}.pill.info{color:var(--blue)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card>h2{font-size:12px;font-weight:600;color:var(--dim);letter-spacing:.06em;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.notice{padding:9px 12px;border-left:3px solid var(--blue);background:#172a40;border-radius:6px;font-size:13px}
+.notice.warn{border-color:var(--orange);background:#33291d}.notice.error{border-color:var(--red);background:#3a232a}.notice.good{border-color:var(--green);background:#1b3427}
+
+/* Top bar */
+#topbar{height:52px;display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid var(--line);background:#101a27}
+#topbar h1{font-size:16px;white-space:nowrap}
+#topbar .mark{width:30px;height:30px;border-radius:8px;background:#244570;color:#bfdbff;display:grid;place-items:center;font-weight:800}
+#session-chip{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#topbar .spacer{flex:1}
+#topbar button{padding:6px 10px;font-size:13px}
+
+/* Screens */
+.screen{height:calc(100dvh - 52px)}
+#start-screen{overflow:auto;padding:28px 20px}
+.start-wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.start-wrap>header h2{font-size:22px}
+.start-wrap>header p{color:var(--dim);margin-top:4px}
+.steps-hint{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.steps-hint div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#111b29;font-size:13px}
+.steps-hint b{display:block;color:var(--blue);font-size:12px;margin-bottom:2px}
+.field{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--dim)}
+.field input,.field select,.field textarea{color:var(--fg);width:100%}
+.identity{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}
+.lobby{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:start}
+.claim-count{font-size:13px;color:var(--dim);margin:8px 0 12px}
+.mode-pick{display:flex;gap:16px;margin-top:10px;font-size:13px;flex-wrap:wrap}
+.session-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.session-row:last-child{border-bottom:0}
+.session-row .grow{min-width:0}
+.session-row .title{font-weight:600}
+details.more>summary{cursor:pointer;color:var(--blue);font-size:13px;margin-top:10px}
+details.more[open]>summary{margin-bottom:8px}
+
+/* Workspace */
+#workspace{display:grid;grid-template-columns:310px minmax(0,1fr) 330px;gap:10px;padding:10px}
+.col{min-height:0;display:flex;flex-direction:column;gap:10px}
+.col-scroll{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:10px;scrollbar-gutter:stable}
+#task-col,#ctrl-col{overflow:hidden}
+
+/* Goal + objects */
+.goal-letter{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;font-weight:800;font-size:18px;color:#0b121c;background:var(--goal,#6fb0ff)}
+.goal-head{display:flex;gap:10px;align-items:center}
+.goal-head b{font-size:16px}
+#goal-text{font-size:13px;color:var(--dim);margin-top:6px}
+.progress-bar{height:8px;border-radius:5px;background:#0d1622;overflow:hidden;margin:6px 0 8px}
+.progress-bar div{height:100%;background:var(--green);width:0;transition:width .3s}
+.obj-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.obj-list li{display:grid;grid-template-columns:22px 1fr auto;gap:6px;align-items:center;padding:6px 8px;border-radius:8px;border:1px solid transparent;font-size:13px}
+.obj-list li.current{border-color:var(--orange);background:#2a2316}
+.obj-list li.muted{display:block}
+.obj-list li .ico{text-align:center;font-size:14px}
+.obj-list li .name small{color:var(--dim);display:block;font-size:11px;line-height:1.2}
+.obj-list li .state{font-size:11px;color:var(--dim);text-align:right}
+.obj-list li.home .state{color:var(--green)}.obj-list li.held .state{color:var(--orange)}
+
+/* Next step */
+#next-card{border-width:2px;border-color:var(--phase,#3f7bc4)}
+.phase-track{display:flex;gap:4px;margin-bottom:10px}
+.phase-track span{flex:1;text-align:center;font-size:11px;padding:3px 0;border-radius:5px;background:#0f1824;color:var(--dim)}
+.phase-track span.done{color:var(--green)}
+.phase-track span.now{background:var(--phase,#3f7bc4);color:#0b121c;font-weight:700}
+#next-title{font-size:19px;font-weight:700;line-height:1.35}
+#next-sub{font-size:13px;color:var(--dim);margin-top:4px}
+#recommend{margin-top:12px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px}
+#recommend-reason{font-size:12px;color:var(--dim);margin-top:6px}
+#done-banner{border:2px solid var(--green);background:#16301f}
+#done-banner b{font-size:17px;color:var(--green)}
+#alert-card.warn{border-color:var(--orange);background:#2c2418}
+#alert-card.stop{border-color:var(--red);background:#38202a}
+#alert-title{font-weight:700}
+#alert-advice{font-size:13px;margin-top:3px}
+#support-line{font-size:12px;color:var(--dim);margin-top:6px}
+
+/* Views */
+#view-col{position:relative;min-width:0;min-height:0;display:flex;flex-direction:column;gap:6px}
+#views{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px}
+.view{position:relative;background:#070d15;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-height:0;display:flex;flex-direction:column}
+.view .frame{position:relative;flex:1;min-height:0}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.view img:not([src]){visibility:hidden}
+.view-label{position:absolute;top:8px;left:8px;padding:3px 8px;border-radius:5px;background:#07121dd9;font-size:12px;z-index:2}
+.view-empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font-size:13px}
+.view.has-image .view-empty{display:none}
+.view-tools{display:flex;align-items:center;gap:8px;padding:4px 8px;font-size:12px;border-top:1px solid var(--line);flex-wrap:wrap}
+.view-tools select{padding:2px 6px;font-size:12px}.view-tools input[type=range]{width:70px}
+.view-tools .seg button{padding:2px 8px;font-size:12px}
+#minimap{position:absolute;inset:0;width:100%;height:100%}
+#map-note{position:absolute;bottom:6px;left:8px;right:8px;font-size:11px;color:var(--dim);pointer-events:none}
+#statusline{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--dim);padding:0 4px;height:22px;flex:none;overflow:hidden}
+#statusline b{color:var(--fg);font-variant-numeric:tabular-nums}
+#overlay{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:5;min-width:340px;max-width:70%;padding:18px 22px;border-radius:14px;background:#0d1828ee;border:1px solid #3f6a9c;box-shadow:0 12px 40px #000a;text-align:center}
+#overlay h3{font-size:20px}
+#overlay p{color:var(--dim);margin-top:6px;font-size:13px}
+#overlay .row{justify-content:center;margin-top:12px}
+#overlay-progress{margin-top:14px;text-align:left}
+#overlay-progress .track{height:8px;border-radius:5px;background:#ffffff1f;overflow:hidden}
+#overlay-progress .fill{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,#3f7bc4,#6fd8a8);transition:width .3s linear}
+#overlay-progress .meta{display:flex;justify-content:space-between;margin-top:6px;font-size:12.5px;color:var(--dim)}
+#transport{position:absolute;top:30px;left:50%;transform:translateX(-50%);z-index:6;max-width:80%}
+
+/* Controls */
+#run-card .run-state{font-size:15px;font-weight:700}
+#run-card .row button{flex:1}
+.assist-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.assist-grid button{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;padding:7px 9px}
+.assist-grid button.recommended{outline:2px solid var(--green)}
+.assist-grid button.armed{outline:2px solid var(--orange)}
+#assist-card.running{border-color:var(--green)}
+#assist-note{font-size:12px;color:var(--dim);margin-top:6px;min-height:18px}
+.chain-row{display:flex;gap:6px;align-items:center;font-size:12px;margin-top:8px;cursor:pointer}
+.chain-row + .chain-row{margin-top:4px}
+#handoff{width:100%;margin-bottom:6px}
+.progress-dots{display:inline-flex;gap:2px;vertical-align:-1px;margin-right:4px}
+.progress-dots i{width:9px;height:9px;border-radius:2px;background:var(--line);display:inline-block}
+.progress-dots i.on{background:var(--green)}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-radius:0;flex:1;background:transparent;padding:6px 8px;font-size:13px}
+.seg button.on{background:#2a4f7c;color:#fff}
+.keymap{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;align-items:center;font-size:12px;margin-top:8px}
+.keymap .k{white-space:nowrap}
+.keymap .k kbd.active{background:#3a6ea8;border-color:var(--blue)}
+.keymap .l{color:var(--dim)}
+.keymap .sep{grid-column:1/-1;border-top:1px solid var(--line);margin:3px 0}
+.timeline{flex:none;display:flex;align-items:center;gap:8px;padding:6px 10px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-size:12px}
+.timeline input[type=range]{flex:1;min-width:120px;height:22px}
+.timeline button{padding:2px 7px;font-size:12px}
+.timeline input[type=number]{width:72px;padding:2px 6px;font:12px ui-monospace,monospace}
+#seek-max{font:12px ui-monospace,monospace;color:var(--dim)}
+#keypoint-label{font-size:12px;color:var(--dim);min-height:18px}
+#finish-bar{flex:none;display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
+#finish.ready{animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #6fd8a866}50%{box-shadow:0 0 0 6px #6fd8a800}}
+
+/* Dialogs */
+dialog{color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;max-width:900px;width:min(900px,92vw);max-height:88vh}
+dialog::backdrop{background:#000a}
+dialog h2{font-size:18px;margin-bottom:10px}
+dialog p{margin:8px 0}
+dialog .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+#finish-dialog,#quit-dialog,#end-dialog{max-width:600px}
+.choice{display:block;width:100%;text-align:left;padding:12px 14px;margin-top:8px;font-weight:400;white-space:normal}
+.choice b{display:block;font-size:15px;margin-bottom:2px}
+.choice span{color:var(--dim);font-size:13px}
+.help-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.help-grid section{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.help-grid h3{font-size:14px;margin-bottom:6px}
+.help-grid ol,.help-grid ul{margin:0;padding-left:20px;font-size:13px}
+.help-grid li{margin-bottom:4px}
+.help-grid p{font-size:13px;margin:4px 0}
+.adv-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.adv-grid section{border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.adv-grid h3{font-size:14px;margin-bottom:6px}
+.adv-grid .wide{grid-column:1/-1}
+.action-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.action-cell{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:11px}
+.action-cell span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.action-cell input{width:62px;padding:3px 5px;font:12px ui-monospace,monospace}
+.quality-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.quality-cell{border:1px solid var(--line);border-radius:6px;padding:5px}
+.quality-cell canvas{display:block;width:100%;height:32px}
+.quality-cell strong{font:600 13px ui-monospace,monospace}
+.quality-cell small{font-size:11px;color:var(--dim);display:block}
+.log{max-height:180px;overflow:auto;font-size:12px}
+.log div{padding:4px 0;border-bottom:1px solid var(--line)}
+.log div.error{color:var(--red)}
+.log small{color:var(--dim);margin-right:6px}
+.code{font:11px/1.6 ui-monospace,monospace;color:var(--dim);overflow-wrap:anywhere;white-space:pre-wrap}
+#end-result{font-size:20px;font-weight:700}
+#toast{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);padding:10px 18px;background:#263e5b;border:1px solid #53749b;border-radius:9px;box-shadow:0 10px 40px #0008;max-width:80vw;z-index:30;opacity:0;pointer-events:none;transition:opacity .15s}
+#toast.visible{opacity:1}
+
+@media (max-width:1400px){#workspace{grid-template-columns:270px minmax(0,1fr) 300px;gap:8px;padding:8px}#next-title{font-size:17px}.map-legend{display:none}#side-object{max-width:92px}.view-tools input[type=range]{width:50px}.view-tools{gap:5px;padding:3px 6px}}
+@media (max-height:860px){.card{padding:9px 11px}.col,.col-scroll{gap:7px}#next-title{font-size:16px}.keymap{font-size:11px}.btn-big{padding:9px 12px;font-size:15px}.obj-list li{padding:4px 6px}}
+@media (max-width:900px){.lobby,.identity,.steps-hint,.help-grid,.adv-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header id="topbar">
+  <div class="mark">P</div><h1>人工示范采集</h1>
+  <span id="session-chip" class="muted">未进入会话</span>
+  <span id="run-pill" class="pill" hidden>未连接</span>
+  <span id="save-pill" class="pill" hidden title="录制数据写入存储的进度">已落盘</span>
+  <span class="spacer"></span>
+  <span id="role-pill" class="pill" hidden></span>
+  <button id="open-advanced" class="btn-ghost" hidden title="逐步执行、分支、速度、质量曲线、会话记录">高级工具</button>
+  <button id="open-help" class="btn-ghost" title="操作说明（快捷键 ?）">帮助 <kbd>?</kbd></button>
+  <button id="to-lobby" class="btn-ghost" hidden title="断开连接回到大厅；会话暂停并保留，可以随时回来继续">回到大厅</button>
+</header>
+
+<!-- ============ 大厅：身份 → 领取 / 继续 ============ -->
+<section id="start-screen" class="screen">
+<div class="start-wrap">
+  <header><h2>开始采集</h2><p>每一条数据：领取一个场景，按目标偏好把台面上的物品全部归位，然后保存。</p></header>
+  <div class="steps-hint">
+    <div><b>① 领取场景</b>系统分配一个房间和目标偏好（F/C/G/S）。</div>
+    <div><b>② 按「下一步」操作</b>左栏告诉您现在该做什么；按 <kbd>Enter</kbd> 可交给托管。</div>
+    <div><b>③ 出错就回退</b>在「回退重来」里选一个时间点重来，旧操作会保留。</div>
+    <div><b>④ 完成并保存</b>全部归位后点「完成并保存」，之后可以直接关闭页面。</div>
+  </div>
+  <section class="card">
+    <h2>第 1 步 · 身份</h2>
+    <div class="identity">
+      <label class="field">访问令牌（管理员提供，不会保存在浏览器）<input id="token" type="password" autocomplete="off" placeholder="粘贴令牌"/></label>
+      <label class="field">您的姓名 / 昵称（用于区分采集者）<input id="nickname" maxlength="64" autocomplete="nickname" placeholder="例如：张三"/></label>
+      <button id="enter-lobby" class="btn-primary">进入大厅</button>
+    </div>
+    <div id="lobby-status" class="small muted" style="margin-top:8px" role="status"></div>
+  </section>
+  <div class="lobby" id="lobby" hidden>
+    <section class="card">
+      <h2>第 2 步 · 领取场景</h2>
+      <div id="mine-warning" class="notice warn" hidden style="margin-bottom:10px"></div>
+      <button id="claim-next" class="btn-go btn-big">领取下一个场景</button>
+      <div id="claim-count" class="claim-count">—</div>
+      <p class="small muted">自动分配最接近完成的一个：先给后台做了一半、停下等人的场景（已归位越多越优先），没有时再给新场景。后台自己做成的已自动保存，不在待采集里。</p>
+      <div class="mode-pick">
+        <label><input type="radio" name="study-mode" value="guided" checked/> 引导采集（默认）</label>
+        <label title="研究用：隐藏规划、路线和推荐托管，只保留目标和物品"><input type="radio" name="study-mode" value="unguided"/> 无引导（研究用，管理员要求时才选）</label>
+      </div>
+      <details class="more"><summary>手动指定场景</summary>
+        <div class="row"><select id="request-select" class="grow"><option value="">先进入大厅</option></select><button id="claim-chosen">领取所选</button></div>
+        <p class="small muted" style="margin-top:6px">“可立即进入”的场景已预热；“选择后加载”需要等约 1 分钟物理初始化。</p>
+      </details>
+    </section>
+    <section class="card">
+      <h2>或者 · 继续我未结束的会话</h2>
+      <div id="my-sessions"><p class="muted small">没有未结束的会话。</p></div>
+      <details class="more"><summary>旁观其他会话（只看，不能操作）</summary><div id="other-sessions"></div></details>
+    </section>
+    <section class="card" id="takeover-card">
+      <h2>或者 · 接管后台做了一半的场景</h2>
+      <p class="small muted">后台托管会自动采闲置的场景，遇到需要人处理的地方就停在那里等人。接管后从停下的地方接着做；做好一件后也可以再交回后台。</p>
+      <div id="takeover-list"><p class="muted small">暂时没有需要接管的场景。</p></div>
+      <details class="more"><summary id="bg-summary">后台正在采集：0 条</summary><div id="bg-running"></div></details>
+    </section>
+  </div>
+</div>
+</section>
+
+<!-- ============ 采集工作台 ============ -->
+<main id="workspace" class="screen" hidden>
+  <aside id="task-col" class="col"><div class="col-scroll">
+    <section class="card" id="goal-card">
+      <h2>目标偏好<span id="mode-tag" class="small"></span></h2>
+      <div class="goal-head"><span class="goal-letter" id="goal-letter">?</span><div><b id="goal-name">—</b><div class="small muted" id="goal-room">—</div></div></div>
+      <p id="goal-text">—</p>
+    </section>
+    <section class="card hidden" id="done-banner">
+      <b>✓ 全部归位</b>
+      <p class="small" style="margin-top:4px">本条已经成功。请点右下角 <b>「完成并保存」</b> 结束。想改进可以先回退重做。</p>
+    </section>
+    <section class="card" id="next-card">
+      <h2>下一步<span id="next-tag" class="pill">—</span></h2>
+      <div class="phase-track" id="phase-track"><span data-p="navigate">① 开过去</span><span data-p="grasp">② 抓起</span><span data-p="carry">③ 送过去</span><span data-p="place">④ 放下</span></div>
+      <p id="next-title">连接会话后显示</p>
+      <p id="next-sub"></p>
+      <button id="recommend" class="btn-big" disabled><span id="recommend-label">推荐托管：—</span><kbd>Enter</kbd></button>
+      <p id="recommend-reason"></p>
+    </section>
+    <section class="card hidden" id="alert-card" aria-live="polite">
+      <div id="alert-title"></div><div id="alert-advice"></div>
+      <div class="row" style="margin-top:6px"><button id="alert-rewind" hidden>回退到停止前一步</button></div>
+    </section>
+    <section class="card" id="objects-card">
+      <h2>物品<span id="completion" class="small">—</span></h2>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+      <ul class="obj-list" id="object-list"><li class="muted">尚未加载</li></ul>
+      <p id="support-line"></p>
+    </section>
+  </div></aside>
+
+  <section id="view-col">
+    <div id="statusline"><span>第 <b id="step">—</b> 步</span><span>仿真 <b id="sim-time">—</b> s</span><span id="frame-age">尚无图像</span><span id="timing"></span><span class="grow"></span><span id="branch-chip"></span></div>
+    <div id="views">
+      <div class="view" id="base-wrap"><div class="frame"><img id="camera-base" alt="主视角"/><span class="view-label">主视角 · 导航</span><span class="view-empty">等待画面</span></div></div>
+      <div class="view" id="wrist-wrap"><div class="frame"><img id="camera-wrist" alt="腕部视角"/><span class="view-label">腕部 · 抓取与放下</span><span class="view-empty">等待画面</span></div></div>
+      <div class="view" id="side-wrap"><div class="frame"><img id="camera-side" alt="侧视"/><span class="view-label">侧视 · 看高度和接触</span><span class="view-empty">等待画面</span></div>
+        <div class="view-tools"><label><input id="side-enabled" type="checkbox" checked/> 开启</label><select id="side-direction" aria-label="侧视方向"><option value="left">从左看</option><option value="right">从右看</option></select><select id="side-object" aria-label="侧视跟随"><option value="">自动跟随</option></select><label>缩放 <input id="side-zoom" type="range" min=".5" max="2" step=".1" value="1"/></label><label><input id="side-fixed" type="checkbox"/> 固定</label></div></div>
+      <div class="view" id="map-wrap"><div class="frame"><canvas id="minimap" aria-label="俯视地图"></canvas><span class="view-label">俯视地图 · 路线</span><span id="map-note"></span></div>
+        <div class="view-tools"><div class="seg"><button id="map-full" class="on">全景</button><button id="map-local">附近 3 米</button></div><span class="muted map-legend">▲ 机器人　○ 当前物品　□ 站位 / 落点　虚线 建议路线</span></div></div>
+    </div>
+    <div class="timeline" id="timeline-bar"><span class="muted">进度</span>
+      <input id="seek" type="range" min="0" max="0" value="0" step="1" list="timeline-marks" aria-label="选择要回到的步数"/><datalist id="timeline-marks"></datalist>
+      <button id="seek-m10" title="后退 10 步">−10</button><button id="seek-m1" title="后退 1 步">−1</button><button id="seek-p1" title="前进 1 步">+1</button><button id="seek-p10" title="前进 10 步">+10</button>
+      <label>第 <input id="seek-exact" type="number" min="0" step="1" value="0"/> 步</label><span id="seek-max">/ 0</span><output id="seek-value" hidden></output>
+      <label title="勾选后拖动只停在关键点上"><input id="seek-snap" type="checkbox"/> 吸附关键点</label></div>
+    <div id="overlay" hidden><h3 id="overlay-title"></h3><p id="overlay-text"></p>
+      <div id="overlay-progress" hidden><div class="track"><i class="fill" id="overlay-progress-fill"></i></div>
+        <div class="meta"><span id="overlay-progress-stage"></span><span id="overlay-progress-pct"></span></div></div>
+      <div class="row" id="overlay-actions"></div></div>
+    <div id="transport" class="notice warn" hidden></div>
+  </section>
+
+  <aside id="ctrl-col" class="col"><div class="col-scroll">
+    <section class="card" id="run-card">
+      <h2>运行<span class="small">暂停时按移动键也会继续<span id="speed-tag"></span></span></h2>
+      <div class="run-state" id="run-state">—</div>
+      <div class="row" style="margin-top:8px"><button id="resume" class="btn-go">▶ 继续 <kbd>空格</kbd></button><button id="pause" class="btn-danger">⏸ 暂停 <kbd>P</kbd></button></div>
+    </section>
+    <section class="card" id="assist-card">
+      <h2>托管（自动做一小段）<span id="assist-state" class="pill">空闲</span></h2>
+      <div class="assist-grid">
+        <button data-assist="tuck" title="导航前先做：手臂抬过台面、收近车身（行驶姿态），开车时物品不会撞到台面">收回行驶姿态 <kbd>U</kbd></button>
+        <button data-assist="nav" title="沿建议路线开到当前物品或落点前，并朝向目标">导航到站位 <kbd>N</kbd></button>
+        <button data-assist="grasp" title="抓起夹爪附近的物品：张爪、对准、下探、合爪、抬起">抓取物品 <kbd>B</kbd></button>
+        <button data-assist="place" data-align="home" title="持物对准归宿里的空位后放下">放进归宿 <kbd>H</kbd></button>
+        <button data-assist="place" data-align="stage" title="持物对准规划的暂存落点后放下">放到暂存点 <kbd>J</kbd></button>
+        <button data-assist="place" title="在当前位置竖直放下，接触支撑面后张爪撤离">原地放下 <kbd>K</kbd></button>
+        <button id="assist-cancel" class="btn-ghost" title="停止托管，保持当前姿态">停止托管 <kbd>Esc</kbd></button>
+      </div>
+      <label class="chain-row" title="托管成功后不再停下等 Enter，直接执行下一步推荐；托管失败或没有推荐时才停下"><input type="checkbox" id="auto-chain" checked/> 托管成功后自动接着做下一步（空格随时停）</label>
+      <label class="chain-row" title="每有一件物品归位就暂停，询问是否把剩下的交给后台继续"><input type="checkbox" id="home-pause" checked/> 每放好一件就停下，问要不要交给后台</label>
+      <p id="assist-note">托管中按任意移动键即可接管。与推荐不同的托管要按两次确认。</p>
+    </section>
+    <section class="card" id="rewind-card">
+      <h2>回退重来<span id="branch-label" class="small"></span></h2>
+      <div id="keypoint-label">在画面下方的进度条上拖动，选择要回到的时间点。</div>
+      <div class="row" style="margin-top:6px"><button id="key-prev" title="上一个关键点">◀</button><button id="key-next" title="下一个关键点">▶</button><button id="checkpoint" class="grow" title="把现在这一步记成关键点，之后可以一键回到这里">📌 保存关键点 <kbd>C</kbd></button></div>
+      <div class="row" style="margin-top:6px"><button id="seek-apply" class="btn-primary grow">从这里重来</button></div>
+      <p class="small muted" style="margin-top:6px">觉得“到这里都做对了”就按 C 存一个关键点。重来会开一条新分支，之前的操作都保留。</p>
+    </section>
+    <section class="card" id="keys-card">
+      <h2>手动控制<span id="keyboard-state" class="pill">未启用</span></h2>
+      <div class="row"><div class="seg grow" role="group" aria-label="控制对象"><button id="mode-arm" class="on">机械臂</button><button id="mode-base">底盘</button></div><kbd>Tab</kbd> 切换</div>
+      <div class="row" style="margin-top:6px"><div class="seg grow" role="group" aria-label="动作幅度"><button id="precision-fine" class="on">精细</button><button id="precision-coarse">常规</button></div><button id="gripper">夹爪 <kbd>G</kbd></button></div>
+      <div class="keymap" id="keymap"></div>
+      <p class="small muted" style="margin-top:6px">按住移动、松开即停；按住 <kbd>Shift</kbd> 临时精细。</p>
+    </section>
+  </div>
+  <section id="finish-bar">
+    <button id="handoff" class="btn-primary" title="把这一条交给后台托管继续做；您这里随即结束，可以领取下一个场景">🤖 交给后台继续</button>
+    <button id="finish" class="btn-go btn-big">✓ 完成并保存</button>
+    <button id="quit" class="btn-danger">放弃 / 布局有问题…</button>
+  </section>
+  </aside>
+</main>
+
+<!-- ============ 对话框 ============ -->
+<dialog id="finish-dialog">
+  <h2 id="finish-title">保存并结束本条？</h2>
+  <p id="finish-text"></p>
+  <p class="small muted">保存在服务器后台完成。点确认后就可以关闭页面，席位会立刻让给下一位。其他分支的动作和检查点自动保留。</p>
+  <div class="actions"><button id="finish-no">返回继续操作</button><button id="finish-yes" class="btn-go">确认保存并结束</button></div>
+</dialog>
+
+<dialog id="quit-dialog">
+  <h2>不想继续这一条？请选择原因</h2>
+  <button class="choice btn-danger" id="quit-abandon-close"><b>放弃并结束</b><span>这次没做好或不想做了。记录保留但不进入正式数据；场景退回，别人还能再领。会话结束、释放席位。</span></button>
+  <button class="choice" id="quit-reject"><b>布局有问题：拒绝此布局</b><span>物品卡死、够不着、摆得离谱等，换谁都做不了。这个布局的 4 个目标都不再发放。需要写一句原因。会话结束。</span></button>
+  <div id="reject-box" hidden style="margin-top:10px">
+    <label class="field">拒绝原因（必填）<textarea id="reject-reason" rows="3" maxlength="300" placeholder="例如：物品卡在吊柜下抓不到；托盘被挡住放不进去"></textarea></label>
+    <div class="actions"><button id="reject-yes" class="btn-danger">确认拒绝并结束</button></div>
+  </div>
+  <button class="choice" id="quit-practice"><b>只放弃，留下来练习</b><span>标记为不进入正式数据，但会话不结束、继续占用席位，可以随便练。练完请再点“放弃并结束”。</span></button>
+  <div class="actions"><button id="quit-no">取消，继续操作</button></div>
+</dialog>
+
+<dialog id="handoff-dialog">
+  <h2>交给后台继续？</h2>
+  <p>后台托管会从现在的状态接着自动做：全部归位就自动保存（算正式数据）；遇到需要人处理的地方会停下，出现在大厅的「待接管」里，谁都可以接着做。</p>
+  <p class="small muted">您这一条到此结束，席位立刻释放，可以直接领取下一个场景。之后想接回来，也可以在「待接管」里找到它。</p>
+  <div class="actions"><button id="handoff-no">返回继续操作</button><button id="handoff-yes" class="btn-go">交给后台</button></div>
+</dialog>
+
+<dialog id="end-dialog">
+  <h2 id="end-title">本条已提交</h2>
+  <p id="end-result">—</p>
+  <p id="end-text" class="muted">保存在服务器后台进行，可以直接关闭页面。</p>
+  <p id="end-progress" class="small muted"></p>
+  <div class="actions"><button id="end-lobby">回到大厅</button><button id="end-next" class="btn-go">领取下一个场景</button></div>
+</dialog>
+
+<dialog id="help-dialog">
+  <div class="row"><h2 class="grow">操作说明</h2><button onclick="this.closest('dialog').close()">知道了 ×</button></div>
+  <div class="help-grid">
+    <section><h3>一条数据怎么做</h3><ol>
+      <li>在大厅点「领取下一个场景」。冷场景要等约 1 分钟加载。</li>
+      <li>看左栏的<b>目标偏好</b>和<b>物品</b>：每件物品都要放回它的归宿（托盘、水槽、抽屉）。</li>
+      <li>照<b>「下一步」</b>做。规划已经按目标偏好排好顺序；按 <kbd>Enter</kbd> 可以让托管自动做这一小段；托管成功后会<b>自动接着做下一步</b>，直到需要您处理为止：托管失败、暂存没有规划落点、同一步连续失败两次或重复没有进展时，会停下并写明“需要您手动完成这一步”。想自己来就按空格停下（右栏可关掉自动接续）。</li>
+      <li>做对一段后按 <kbd>C</kbd> 存个关键点；做错了就在「回退重来」里跳到关键点，点「从这里重来」。</li>
+      <li>全部归位后点<b>「完成并保存」</b>，然后可以关闭页面，或领取下一个。</li>
+      <li>也可以随时点<b>「🤖 交给后台继续」</b>（每放好一件也会提示）：后台托管接着自动做，成功就自动保存；卡住时停在大厅的<b>「待接管」</b>里，谁都可以从停下的地方接着做。</li>
+    </ol></section>
+    <section><h3>快捷键</h3>
+      <div class="keymap">
+        <span class="k"><kbd>空格</kbd></span><span class="l">暂停 / 继续（托管中按下则停止托管）</span>
+        <span class="k"><kbd>P</kbd></span><span class="l">暂停</span>
+        <span class="k"><kbd>Tab</kbd></span><span class="l">切换机械臂 / 底盘</span>
+        <span class="k"><kbd>G</kbd></span><span class="l">夹爪开 / 合</span>
+        <span class="k"><kbd>Shift</kbd></span><span class="l">按住时精细移动</span>
+        <span class="k"><kbd>Enter</kbd></span><span class="l">执行推荐托管</span>
+        <span class="k"><kbd>U</kbd> <kbd>N</kbd> <kbd>B</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd></span><span class="l">收回行驶姿态 / 导航到站位 / 抓取物品 / 放进归宿 / 放到暂存点 / 原地放下</span>
+        <span class="k"><kbd>Esc</kbd></span><span class="l">停止托管</span>
+        <span class="k"><kbd>C</kbd></span><span class="l">保存关键点（之后可一键回到这里）</span>
+        <span class="k"><kbd>?</kbd></span><span class="l">打开本说明</span>
+      </div>
+      <div class="keymap" id="help-keymap"></div>
+    </section>
+    <section><h3>目标偏好是什么意思</h3>
+      <p><b style="color:var(--F)">F · 功能亲和</b>：功能上常一起用的物品尽早放到一起。</p>
+      <p><b style="color:var(--C)">C · 类别聚拢</b>：同类物品尽早放到一起。</p>
+      <p><b style="color:var(--G)">G · 贪心</b>：优先处理就近可达的物品，减少走路和重复抓取。</p>
+      <p><b style="color:var(--S)">S · 风险降低</b>：先处理危险、易碎、相克的物品，搬运时远离相克物品。</p>
+      <p class="muted">引导模式下照「下一步」做就符合目标偏好；“暂存”是为了让物品先聚到一起，之后再归位。</p>
+    </section>
+    <section><h3>托管、接触提醒与结束方式</h3><ul>
+      <li>托管期间按任意移动键会立刻接管；托管结束后自动暂停，按空格或移动键继续。</li>
+      <li>托管被拒绝时，面板会说明原因（比如离得太远）；先手动靠近一点再试。</li>
+      <li>接触、掉落等提醒<b>只做标注，不会让本条作废</b>。卡住时松开按键、反向慢慢退开，或回退。</li>
+      <li><b>完成并保存</b>：结束本条，保存当前分支。<b>放弃并结束</b>：不计入正式数据。<b>拒绝此布局</b>：布局本身有问题。</li>
+      <li>窗口失焦或断线时机器人会自动暂停；回来后先看画面再继续。</li>
+    </ul></section>
+  </div>
+</dialog>
+
+<dialog id="advanced-dialog">
+  <div class="row"><h2 class="grow">高级工具</h2><button onclick="this.closest('dialog').close()">关闭 ×</button></div>
+  <div class="adv-grid">
+    <section class="wide"><h3>逐步执行（TAS）</h3>
+      <p class="small muted">需要先暂停。此窗口打开时按移动键不会自动继续，只更新下方的“键盘动作”；可以复制后逐步执行。</p>
+      <div class="row"><button id="tas-from-keys">复制键盘动作</button><button id="tas-neutral">清零运动、保留夹爪</button><span class="grow"></span><button id="tas-one" class="btn-primary">执行 1 步 <kbd>.</kbd></button><label class="small">步数 <input id="tas-count" type="number" min="1" max="200" step="1" value="5" style="width:70px"/></label><button id="tas-run">执行指定步数</button></div>
+      <div class="action-list" id="action-list" style="margin-top:8px"></div>
+      <div class="code" id="action-preview" style="margin-top:6px">—</div>
+    </section>
+    <section><h3>分支与精确回退</h3>
+      <label class="field">分支<select id="branch-select"><option value="">无分支</option></select></label>
+      <p class="small muted">选分支后，在画面下方的进度条上选步数，再用主界面的「从这里重来」生效。</p>
+      <div class="row" style="margin-top:6px"><button id="export" title="导出当前分支但不结束会话">仅保存当前分支（不结束）</button></div>
+    </section>
+    <section><h3>运行与连接</h3>
+      <label class="field">仿真速度<select id="speed"><option value="1">1×（20 步/秒）</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option><option value="0.1">0.1×</option></select></label>
+      <label class="field" style="margin-top:6px">预览帧率<select id="preview-fps"><option value="10">10 fps</option><option value="5">5 fps</option><option value="2">弱网 · 2 fps</option></select></label>
+      <div class="row" style="margin-top:8px"><button id="reconnect">重新连接 / 接管控制</button></div>
+    </section>
+    <section class="wide" id="quality-section"><h3>行为质量（只做标注） <span id="quality-status" class="pill">尚无判定</span></h3><div class="quality-grid" id="quality-grid"></div></section>
+    <section id="replan-section"><h3>重新规划</h3>
+      <p class="small muted">规划的落点不合理时使用（需先暂停）。</p>
+      <div class="row"><input id="replan-reason" class="grow" maxlength="500" placeholder="原因，如：落点被占用"/><button id="replan">重新规划</button></div>
+    </section>
+    <section><h3>会话记录</h3><div class="log" id="log"></div><pre class="code hidden" id="export-result"></pre><div class="code hidden" id="offline-scores"></div></section>
+  </div>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const UI = {socket:null, previewSocket:null, previewTimer:null, reconnectTimer:null, closePollTimer:null, statusRevision:-1,
+  autoReconnect:false, automaticConnection:false, seq:0, role:'watch', requestedRole:'watch', session:null, sessionRows:[],
+  sessionStates:new Map(), requests:[], status:null, meta:null, channels:[], metadataSignature:'', mode:'arm', precision:'fine',
+  down:new Set(), grip:new Map(), tas:[], history:new Map(), lastFrame:0, lastMessage:0, lastStatus:0, lastPong:0,
+  seekDirty:false, selectedBranch:null, creating:false, busy:false, map:null, frameMap:null, topImage:null, localMap:false,
+  studyMode:'guided', lastAction:null, seekTarget:null, closing:false, offlineScores:new Map(), recommend:null, armed:null,
+  lastAssistKey:'', timeoutPaused:false, sessionInfo:null, endShown:false, endKind:null, lastProgress:null};
+const PREFS = {
+  F:['功能亲和', '功能上常一起用的物品尽早放到一起。'],
+  C:['类别聚拢', '同类物品尽早放到一起。'],
+  G:['贪心', '优先处理就近可达的物品，减少走路和重复抓取。'],
+  S:['风险降低', '先处理危险、易碎、相克的物品，搬运时远离相克物品。']};
+const HOMES = {tray:'托盘', sink:'水槽', drawer:'抽屉', cabinet:'柜子', shelf:'架子'};
+const PHASES = ['navigate', 'grasp', 'carry', 'place'];
+const PHASE_COLORS = {navigate:'#6fb0ff', grasp:'#f2b765', carry:'#bd9dff', place:'#6fd8a8'};
+const QUALITY = [['collision_depth_m', '接触深度', 'm'], ['drops', '掉落次数', ''], ['joint_limit_margin', '关节限位余量', ''], ['jitter', '运动抖动', '']];
+const PAUSE_REASONS = {storage_backlog:'等待数据落盘', worker_busy_completed:'后台操作刚完成', transport_wait:'网络响应延迟',
+  browser_blur:'窗口失焦', tab_hidden:'切换了标签页', heartbeat_timeout:'连接心跳超时', controller_connected:'刚连接',
+  controller_disconnected:'控制连接断开', operator_pause:'手动暂停', keyboard_pause:'手动暂停', user:'手动暂停',
+  stale_motion_discarded:'操作指令过期', export:'正在保存', operator_abandon:'已放弃（练习中）', memory_reserve:'服务器内存不足',
+  event_backpressure:'状态队列拥堵', assist_done:'托管完成', chain_repeat:'自动接续已停下', assist_cancelled:'已停止托管', close_confirmation:'等待确认结束',
+  abandon_confirmation:'等待确认', reject_confirmation:'等待确认', branch_limit:'分支数已达上限', environment_terminated:'本条已结束',
+  disconnect:'连接断开', pagehide:'页面关闭', operator_close:'正在结束', object_home:'已放好一件',
+  background_parked:'后台停下等人接管', background_start:'交给后台', suspended:'已存盘', controller_handoff:'控制权交接',
+  background_handoff:'交给后台', handed_to_background:'交给后台'};
+const BUSY_REASONS = {seek:'回退', export:'保存', checkpoint:'保存检查点', replan:'重新规划', close:'结束会话'};
+const ASSIST_NAMES = {nav:'导航到站位', grasp:'抓取', place:'放下', tuck:'收回行驶姿态'};
+const ASSIST_OUTCOMES = {arrived:'已到站位', grasped:'已抓起', released:'已松手', tucked:'已收好，可以导航', missed:'没抓住，可调整后重试',
+  blocked:'被挡住，请手动调整', stuck:'底盘卡住，请手动驾驶', timeout:'超时停止', arm_limit:'手臂接近极限，请让底盘再靠近',
+  still_held:'物品仍在手里', dropped:'物品中途掉落', operator_takeover:'已由您接管', operator_cancel:'已停止',
+  replaced:'被新托管替换', rejected:'未执行', episode_end:'本条已结束'};
+const ASSIST_KEYS = {u:['tuck', {}, '收回行驶姿态'], n:['nav', {}, '导航到站位'], b:['grasp', {}, '抓取物品'], h:['place', {align:'home'}, '放进归宿'],
+  j:['place', {align:'stage'}, '放到暂存点'], k:['place', {}, '原地放下']};
+const READINESS = {ready:'可立即进入', warming:'正在预热', cold:'选择后加载', resource_wait:'等待服务器内存'};
+
+let toastTimer;
+const finite = v => typeof v === 'number' && Number.isFinite(v);
+const fmt = v => finite(v) ? (Math.abs(v) >= 1000 ? v.toFixed(0) : Number(v.toFixed(4)).toString()) : '未知';
+const normKey = key => key.length === 1 ? key.toLowerCase() : key;
+const keyLabel = key => ({ArrowUp:'↑', ArrowDown:'↓', ArrowLeft:'←', ArrowRight:'→', ' ':'空格', Shift:'Shift'}[key] || key.toUpperCase());
+function text(id, value){ $(id).textContent = value; }
+function pill(id, label, kind=''){ const el = $(id); el.textContent = label; el.className = 'pill' + (kind ? ' ' + kind : ''); }
+function toast(message){ text('toast', message); $('toast').classList.add('visible'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('toast').classList.remove('visible'), 3600); }
+function log(message, error=false){
+  const row = document.createElement('div'); if (error) row.className = 'error';
+  const time = document.createElement('small'); time.textContent = new Date().toLocaleTimeString('zh-CN', {hour12:false});
+  row.append(time, document.createTextNode(message)); $('log').prepend(row);
+  while ($('log').children.length > 80) $('log').lastElementChild.remove();
+}
+// "三明治面包 SandwichBread002" → "三明治面包" + "SandwichBread002"
+function shortName(name){ return String(name || '').replace(/\s+[A-Za-z][A-Za-z0-9_]*\d+$/, ''); }
+function variantOf(name){ const m = String(name || '').match(/\s+([A-Za-z][A-Za-z0-9_]*\d+)$/); return m ? m[1] : ''; }
+function parseRequest(id, label){
+  const m = String(id || '').match(/r(\d+)-([A-Z]x[A-Z])-([FCGS])$/);
+  return m ? {room:'房间 r' + m[1], pair:m[2], target:m[3]} : {room:(label || id || '').split(' · ')[0], pair:'', target:''};
+}
+
+/* ---------------- 大厅 ---------------- */
+function authHeaders(){ const token = $('token').value.trim(); return {'Content-Type':'application/json', ...(token ? {Authorization:'Bearer ' + token} : {})}; }
+async function api(path, options={}){
+  const result = await fetch(path, {...options, headers:{...authHeaders(), ...(options.headers || {})}});
+  const raw = await result.text(); let data;
+  try { data = JSON.parse(raw); } catch { if (!result.ok) throw new Error(raw || ('HTTP ' + result.status)); throw new Error('服务器未返回可识别的数据 (' + result.status + ')'); }
+  if (!result.ok) throw new Error(data.error || data.message || ('HTTP ' + result.status));
+  return data;
+}
+function showScreen(name){
+  $('start-screen').hidden = name !== 'start'; $('workspace').hidden = name !== 'work';
+  for (const id of ['open-advanced', 'to-lobby']) $(id).hidden = name !== 'work';
+  for (const id of ['run-pill', 'role-pill']) $(id).hidden = name !== 'work';
+  if (name === 'work') requestAnimationFrame(drawMap);
+}
+function sessionLabel(row){
+  const p = parseRequest(row.request_id);
+  return p.room + (p.pair ? ' · ' + p.pair : '') + (p.target ? ' · 目标 ' + p.target + ' ' + (PREFS[p.target]?.[0] || '') : '');
+}
+function sessionState(row){
+  const s = row.status || {};
+  if (s.closed) return '已结束'; if (s.closing) return '正在保存'; if (row.failure) return '出错';
+  if (!row.alive) return '进程已退出'; if (s.initializing) return '加载中';
+  return (s.paused ? '暂停' : '运行') + (s.control_connected ? ' · 有人在控制' : ' · 无人控制') + ' · 第 ' + (s.step ?? 0) + ' 步';
+}
+async function refreshLobby(){
+  if (!$('token').value.trim()){ text('lobby-status', '请先填写访问令牌。'); return; }
+  $('enter-lobby').disabled = true;
+  try {
+    const [r, s] = await Promise.all([api('/api/requests'), api('/api/sessions')]);
+    UI.requests = Array.isArray(r) ? r : (r.requests || []);
+    UI.sessionRows = Array.isArray(s) ? s : (s.sessions || []);
+    UI.sessionStates = new Map(UI.sessionRows.map(x => [x.id || x.session_id, {closed:!!x.status?.closed, closing:!!x.status?.closing, failure:!!x.failure, alive:!!x.alive}]));
+    $('lobby').hidden = false;
+    renderRequests(); renderSessions();
+    text('lobby-status', '已连接服务器。');
+  } catch (e) {
+    text('lobby-status', '读取失败：' + e.message);
+  } finally { $('enter-lobby').disabled = false; updateLobbyButtons(); }
+}
+function renderRequests(){
+  const select = $('request-select'), previous = select.value; select.replaceChildren();
+  const groups = new Map();
+  for (const x of UI.requests){
+    const p = parseRequest(x.id, x.label), key = (x.split === 'test' ? '测试 · ' : '训练 · ') + p.room;
+    if (!groups.has(key)) groups.set(key, []); groups.get(key).push(x);
+  }
+  for (const [name, rows] of [...groups].sort((a, b) => a[0].localeCompare(b[0], 'zh-CN', {numeric:true}))){
+    const group = document.createElement('optgroup'); group.label = name;
+    for (const x of rows.sort((a, b) => a.id.localeCompare(b.id))){
+      const p = parseRequest(x.id, x.label);
+      const state = x.can_claim === false ? '席位已满' : (READINESS[x.readiness] || '选择后加载');
+      const option = new Option(p.pair + ' · 目标 ' + p.target + ' ' + (PREFS[p.target]?.[0] || '') + ' · ' + state, x.id);
+      option.disabled = x.can_claim === false; group.append(option);
+    }
+    select.append(group);
+  }
+  if (!UI.requests.length) select.add(new Option('暂无可领取的场景', ''));
+  else if ([...select.options].some(o => o.value === previous && !o.disabled)) select.value = previous;
+  const claimable = UI.requests.filter(x => x.can_claim !== false);
+  const ready = claimable.filter(x => x.readiness === 'ready' || x.readiness === 'warming').length;
+  const parked = parkedRows().length, full = seatsFull();
+  text('claim-count', full ? '所有席位都在使用中，请稍后再试（每 10 秒自动刷新）。'
+    : !UI.requests.length && !parked ? '暂时没有可领取的场景。'
+    : '待采集：后台停下等人的 ' + parked + ' 个 + 新场景 ' + UI.requests.length + ' 个（' + groups.size + ' 个房间，' + ready + ' 个已预热）。');
+}
+function seatsFull(){ return UI.requests.length > 0 && UI.requests.every(x => x.can_claim === false); }
+function parkedRows(){ return (UI.sessionRows || []).filter(x => bgState(x) === 'parked' && !x.status?.closed && !x.status?.closing && !x.failure && !x.suspending && x.mode !== 'unguided'); }
+function bgState(row){ return row.background?.state || null; }
+function dots(n, total){
+  const span = document.createElement('span'); span.className = 'progress-dots';
+  for (let i = 0; i < (total || 4); i++){ const d = document.createElement('i'); if (i < (n || 0)) d.className = 'on'; span.append(d); }
+  return span;
+}
+async function resumeSession(id, takeover){
+  const nickname = $('nickname').value.trim();
+  if (!nickname){ toast('请先填写您的姓名 / 昵称'); $('nickname').focus(); return; }
+  text('lobby-status', takeover ? '正在加载要接管的场景（约 1 分钟）…' : '正在恢复会话（约 1 分钟）…');
+  try {
+    await api('/api/sessions/' + id + '/recover', {method:'POST', body:'{}'});
+  } catch (e) { toast((takeover ? '接管' : '继续') + '失败：' + e.message); text('lobby-status', '失败：' + e.message); refreshLobby(); return; }
+  UI.sessionStates.set(id, {alive:true});
+  connect(id, 'control');
+}
+function renderTakeover(me){
+  const parked = parkedRows();
+  parked.sort((a, b) => ((b.background.by === me) - (a.background.by === me)) || ((b.background.homed || 0) - (a.background.homed || 0))
+    || ((a.background.parked_at || 0) - (b.background.parked_at || 0)));
+  const target = $('takeover-list'); target.replaceChildren();
+  if (!parked.length){ const p = document.createElement('p'); p.className = 'muted small'; p.textContent = '暂时没有需要接管的场景。'; target.append(p); }
+  for (const row of parked){
+    const b = row.background, div = document.createElement('div'); div.className = 'session-row';
+    const info = document.createElement('div'); info.className = 'grow';
+    const title = document.createElement('div'); title.className = 'title'; title.textContent = sessionLabel(row) + (b.by === me ? ' · 您交给后台的' : '');
+    const sub = document.createElement('div'); sub.className = 'small muted';
+    sub.append(dots(b.homed, b.objects), document.createTextNode('已归位 ' + (b.homed ?? '?') + ' / ' + (b.objects ?? 4) + ' · 第 ' + (row.status?.step ?? b.parked_step ?? 0) + ' 步 · 停下：' + (b.reason || '需要人处理')));
+    info.append(title, sub);
+    const button = document.createElement('button'); button.className = 'btn-primary';
+    button.textContent = row.suspended ? '接管（加载约 1 分钟）' : '接管';
+    button.onclick = () => row.suspended ? resumeSession(row.id, true) : connect(row.id, 'control');
+    div.append(info, button); target.append(div);
+  }
+  const running = UI.sessionRows.filter(x => ['running', 'starting'].includes(bgState(x)) && x.alive && !x.status?.closing);
+  text('bg-summary', '后台正在采集：' + running.length + ' 条（可旁观）');
+  const box = $('bg-running'); box.replaceChildren();
+  for (const row of running){
+    const div = document.createElement('div'); div.className = 'session-row';
+    const info = document.createElement('div'); info.className = 'grow';
+    const title = document.createElement('div'); title.className = 'title'; title.textContent = sessionLabel(row);
+    const sub = document.createElement('div'); sub.className = 'small muted';
+    sub.append(dots(row.status?.homed, row.status?.objects), document.createTextNode(row.status?.initializing ? '加载中' : '第 ' + (row.status?.step ?? 0) + ' 步'));
+    info.append(title, sub);
+    const button = document.createElement('button'); button.textContent = '旁观'; button.onclick = () => connect(row.id, 'watch');
+    div.append(info, button); box.append(div);
+  }
+}
+function renderSessions(){
+  const me = $('nickname').value.trim();
+  renderTakeover(me);
+  const live = UI.sessionRows.filter(x => x.alive && !x.status?.closed && !x.status?.closing && !x.failure && !bgState(x) && !x.suspending);
+  const isMine = x => me && (x.nickname === me || x.status?.operator === me);
+  const mine = live.filter(isMine), others = live.filter(x => !isMine(x));
+  const saved = UI.sessionRows.filter(x => x.suspended && !bgState(x) && isMine(x));
+  const build = (target, rows, role, empty) => {
+    target.replaceChildren();
+    if (!rows.length){ const p = document.createElement('p'); p.className = 'muted small'; p.textContent = empty; target.append(p); return; }
+    for (const row of rows){
+      const div = document.createElement('div'); div.className = 'session-row';
+      const info = document.createElement('div'); info.className = 'grow';
+      const title = document.createElement('div'); title.className = 'title'; title.textContent = sessionLabel(row);
+      const sub = document.createElement('div'); sub.className = 'small muted';
+      sub.textContent = (role === 'watch' ? (row.nickname || '未署名') + ' · ' : '') + (row.mode === 'unguided' ? '无引导 · ' : '') + sessionState(row);
+      info.append(title, sub);
+      const button = document.createElement('button'); button.className = role === 'control' ? 'btn-primary' : '';
+      button.textContent = row.suspended ? '继续（加载约 1 分钟）' : role === 'control' ? '继续控制' : '旁观';
+      button.disabled = !!row.status?.closing;
+      button.onclick = () => row.suspended ? resumeSession(row.id, false) : connect(row.id || row.session_id, role);
+      if (row.suspended) sub.textContent = '已存盘 · 第 ' + (row.status?.step ?? 0) + ' 步 · 不占席位';
+      div.append(info, button); target.append(div);
+    }
+  };
+  build($('my-sessions'), [...mine, ...saved], 'control', me ? '没有未结束的会话。' : '填写昵称后显示您自己的会话。');
+  UI.mine = mine;
+  $('mine-warning').hidden = !mine.length;
+  text('mine-warning', mine.length ? '您还有 ' + mine.length + ' 个未结束的会话，每个都占着一个席位。请先在右边「继续控制」，做完后「完成并保存」或「放弃并结束」；不再需要的请结束掉，席位才会让给别人。' : '');
+  build($('other-sessions'), others, 'watch', '没有其他进行中的会话。');
+}
+function updateLobbyButtons(){
+  $('claim-next').disabled = UI.creating || seatsFull() || (!UI.requests.length && !parkedRows().length);
+  $('claim-chosen').disabled = UI.creating || !$('request-select').value || !!$('request-select').selectedOptions[0]?.disabled;
+}
+async function claimNext(){
+  // The server picks: the unfinished scene closest to completion (parked by the background, or fresh).
+  const nickname = $('nickname').value.trim();
+  if (!nickname){ toast('请先填写您的姓名 / 昵称'); $('nickname').focus(); return; }
+  if (UI.mine?.length && !confirm('您还有 ' + UI.mine.length + ' 个未结束的会话占着席位。确定再领取一个新场景吗？\n（建议先回去完成或结束旧会话）')) return;
+  localStorage.setItem('pamm_nickname', nickname);
+  UI.creating = true; updateLobbyButtons(); text('lobby-status', '正在领取场景…');
+  const mode = document.querySelector('input[name="study-mode"]:checked').value;
+  try {
+    const r = await api('/api/claim_next', {method:'POST', body:JSON.stringify({nickname, mode})});
+    if (!r.id) throw new Error('服务器未返回会话标识');
+    UI.sessionInfo = {request_id:r.request_id};
+    if (r.kind === 'scene') log('领取 ' + r.request_id + ' → 会话 ' + r.id);
+    else {
+      log('接管后台停下的场景（已归位 ' + r.homed + ' / ' + r.objects + '）→ 会话 ' + r.id);
+      toast('分到一个后台做了一半的场景：已归位 ' + r.homed + ' / ' + r.objects + (r.kind === 'resume' ? '，正在加载（约 1 分钟）' : ''));
+      UI.sessionStates.set(r.id, {alive:true});
+    }
+    connect(r.id, 'control');
+  } catch (e) {
+    text('lobby-status', '领取失败：' + e.message); toast('领取失败：' + e.message);
+    refreshLobby();
+  } finally { UI.creating = false; updateLobbyButtons(); }
+}
+async function claim(requestId){
+  const nickname = $('nickname').value.trim();
+  if (!nickname){ toast('请先填写您的姓名 / 昵称'); $('nickname').focus(); return; }
+  if (UI.mine?.length && !confirm('您还有 ' + UI.mine.length + ' 个未结束的会话占着席位。确定再领取一个新场景吗？\n（建议先回去完成或结束旧会话）')) return;
+  if (!requestId){ toast('暂时没有可领取的场景'); return; }
+  localStorage.setItem('pamm_nickname', nickname);
+  UI.creating = true; updateLobbyButtons(); text('lobby-status', '正在领取场景…');
+  const mode = document.querySelector('input[name="study-mode"]:checked').value;
+  try {
+    const session = await api('/api/sessions', {method:'POST', body:JSON.stringify({request_id:requestId, nickname, mode})});
+    const id = session.id || session.session_id; if (!id) throw new Error('服务器未返回会话标识');
+    UI.sessionInfo = {request_id:requestId};
+    log('领取 ' + requestId + ' → 会话 ' + id);
+    connect(id, 'control');
+  } catch (e) {
+    text('lobby-status', '领取失败：' + e.message); toast('领取失败：' + e.message);
+    refreshLobby();
+  } finally { UI.creating = false; updateLobbyButtons(); }
+}
+
+/* ---------------- 连接 ---------------- */
+function send(type, payload={}, needControl=true){
+  if (UI.closing && !['heartbeat', 'close'].includes(type)) return false;
+  if (type === 'heartbeat' && UI.role !== 'control') return false;
+  if (!UI.socket || UI.socket.readyState !== WebSocket.OPEN) return false;
+  if (needControl && UI.role !== 'control') return false;
+  const message = {type, ...payload}; if (needControl) message.seq = ++UI.seq;
+  UI.socket.send(JSON.stringify(message)); return true;
+}
+function closePreview(){ clearTimeout(UI.previewTimer); if (UI.previewSocket){ UI.previewSocket.onclose = null; UI.previewSocket.close(); UI.previewSocket = null; } }
+function disconnect(){
+  clearTimeout(UI.reconnectTimer); UI.autoReconnect = false; closePreview();
+  releaseKeys(true, 'disconnect');
+  if (UI.socket){ UI.socket.onclose = null; UI.socket.close(); }
+  UI.socket = null; UI.role = 'watch'; UI.down.clear(); renderTop(); updateButtons();
+}
+function resetSessionView(id){
+  UI.statusRevision = -1; UI.session = id; UI.closing = false; UI.endShown = false; UI.endKind = null; clearTimeout(UI.closePollTimer);
+  UI.seekTarget = null; UI.seq = 0; UI.status = null; UI.meta = null; UI.metadataSignature = ''; UI.channels = [];
+  UI.lastAction = null; UI.history.clear(); UI.offlineScores.clear(); UI.seekDirty = false; UI.lastFrame = 0;
+  UI.map = null; UI.frameMap = null; UI.topImage = null; UI.role = 'watch'; UI.studyMode = 'guided'; UI.lastAssistKey = '';
+  UI.lastPong = UI.lastStatus = UI.lastMessage = Date.now(); UI.timeoutPaused = false; UI.lastProgress = null; UI.recommend = null;
+  $('offline-scores').replaceChildren(); $('offline-scores').classList.add('hidden');
+  $('export-result').textContent = ''; $('export-result').classList.add('hidden');
+  for (const k of ['base', 'wrist', 'side']){ $('camera-' + k).removeAttribute('src'); $(k + '-wrap').classList.remove('has-image'); }
+  const row = UI.sessionRows.find(r => (r.id || r.session_id) === id);
+  UI.sessionInfo = {request_id:row?.request_id || UI.sessionInfo?.request_id};
+  const p = parseRequest(UI.sessionInfo.request_id);
+  const chip = $('session-chip'); chip.replaceChildren(); chip.className = '';
+  const b = document.createElement('b'); b.textContent = p.room + (p.pair ? ' · ' + p.pair : '');
+  chip.append(b, document.createTextNode(p.target ? ' · 目标 ' + p.target + ' ' + (PREFS[p.target]?.[0] || '') : ''));
+  text('goal-room', p.room + (p.pair ? ' · 冲突对 ' + p.pair : ''));
+  showOverlay('正在连接会话…', '请稍候。', []);
+}
+function connect(id, role, automatic=false){
+  if (!id) return;
+  const known = UI.sessionStates.get(id);
+  if (known?.closing){ UI.session = id; waitForClose(); return; }
+  if (known?.closed || known?.failure || known?.alive === false){ UI.autoReconnect = false; toast('这个会话已经结束或出错，不能再进入。'); return; }
+  if (role === 'control' && !$('nickname').value.trim()){ toast('接管控制前请先填写姓名 / 昵称'); showScreen('start'); return; }
+  disconnect();
+  UI.automaticConnection = automatic;
+  if (!automatic || UI.session !== id) resetSessionView(id);
+  UI.autoReconnect = true; UI.requestedRole = role; UI.session = id;
+  showScreen('work');
+  const url = new URL('/ws', location.href); url.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  url.searchParams.set('session', id); url.searchParams.set('role', role); url.searchParams.set('stream', 'state');
+  const ws = new WebSocket(url); UI.socket = ws;
+  ws.onopen = () => {
+    const nickname = $('nickname').value.trim();
+    ws.send(JSON.stringify({type:'auth', token:$('token').value.trim(), nickname, operator:nickname, takeover:role === 'control' && !automatic}));
+    connectPreview(id);
+  };
+  ws.onmessage = event => {
+    if (UI.socket !== ws) return; UI.lastMessage = Date.now();
+    let message; try { message = JSON.parse(event.data); } catch { log('无法解析服务器消息', true); return; }
+    handleMessage(message);
+  };
+  ws.onerror = () => toast('连接出错，请检查令牌和服务器状态。');
+  ws.onclose = () => {
+    if (UI.socket !== ws) return;
+    UI.down.clear(); UI.busy = false; UI.role = 'watch'; UI.socket = null; closePreview(); UI.lastAction = null;
+    if (UI.closing && !UI.status?.closed){ waitForClose(); return; }
+    if (UI.status?.closed){ UI.autoReconnect = false; showEnd(); }
+    else { log('连接断开，自动重连后保持暂停。', true); scheduleReconnect(); }
+    renderTop(); updateButtons();
+  };
+  renderTop(); updateButtons();
+}
+async function renderFrame(m){
+  const stamp = UI.decodeStamp = (UI.decodeStamp || 0) + 1, session = UI.session;
+  try {
+    const images = await Promise.all(['base', 'wrist', 'side', 'top'].map(async key => {
+      const src = m[key] || m.frames?.[key]; if (!src) return [key, null];
+      const img = new Image(); img.src = src.startsWith('data:') ? src : 'data:image/jpeg;base64,' + src; await img.decode(); return [key, img];
+    }));
+    if (stamp !== UI.decodeStamp || session !== UI.session) return;
+    for (const [key, img] of images){
+      if (!img) continue;
+      if (key === 'top'){ UI.topImage = img; continue; }
+      if (key === 'side' && UI.status?.view?.enabled === false) continue;
+      $('camera-' + key).src = img.src; $(key + '-wrap').classList.add('has-image');
+    }
+    const g = m.status?.guidance;
+    if (g?.map){
+      // Positions from the instant this image was rendered (the status map can be 0.5 s older).
+      const live = m.live, objects = live?.objects ? (g.map.objects || []).map(o => live.objects[o.name] ? {...o, position:live.objects[o.name]} : o) : g.map.objects;
+      UI.frameMap = {...g.map, robot:live?.robot || g.map.robot, objects, stage_target:g.requested_action?.stage_target, target_object:g.requested_action?.obj, requested_action:g.requested_action};
+    }
+    UI.lastFrame = Date.now(); drawMap();
+  } catch { text('frame-age', '图像解码失败，等待下一帧'); }
+}
+function connectPreview(id){
+  closePreview();
+  const url = new URL('/ws', location.href); url.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  url.searchParams.set('session', id); url.searchParams.set('role', 'watch'); url.searchParams.set('stream', 'frames'); url.searchParams.set('fps', $('preview-fps').value);
+  const ws = new WebSocket(url); UI.previewSocket = ws;
+  ws.onopen = () => ws.send(JSON.stringify({type:'auth', token:$('token').value.trim()}));
+  ws.onmessage = event => { if (UI.previewSocket !== ws || UI.session !== id) return; let m; try { m = JSON.parse(event.data); } catch { return; } if (m.type === 'frame') renderFrame(m); };
+  ws.onclose = () => {
+    if (UI.previewSocket !== ws) return; UI.previewSocket = null;
+    if (UI.socket?.readyState === WebSocket.OPEN && !UI.status?.closed && !UI.closing){ text('frame-age', '画面断开，正在重连（网络差可在高级工具里改成 2 fps）'); UI.previewTimer = setTimeout(() => connectPreview(id), 3000); }
+  };
+}
+function scheduleReconnect(){
+  const known = UI.sessionStates.get(UI.session);
+  if (!UI.autoReconnect || UI.closing || UI.status?.closed || known?.closed || known?.failure || known?.alive === false) return;
+  clearTimeout(UI.reconnectTimer);
+  showTransport('连接中断，正在重连；恢复后机器人保持暂停。');
+  UI.reconnectTimer = setTimeout(async () => {
+    const id = UI.session;
+    try {
+      const rows = await api('/api/sessions'); if (id !== UI.session || !UI.autoReconnect) return;
+      const row = rows.find(r => r.id === id);
+      if (!row || !row.alive || row.status?.closed){ handleMessage({type:'closed', slot_released:!row || !row.alive}); return; }
+      if (row.status?.closing){ handleMessage({type:'closing'}); return; }
+      connect(id, UI.requestedRole || 'watch', true);
+    } catch { scheduleReconnect(); }
+  }, 2500);
+}
+function waitForClose(){
+  clearTimeout(UI.reconnectTimer); clearTimeout(UI.closePollTimer); UI.autoReconnect = false; UI.closing = true; UI.down.clear();
+  showEnd(); renderTop(); updateButtons();
+  const id = UI.session;
+  UI.closePollTimer = setTimeout(async () => {
+    try {
+      const rows = await api('/api/sessions'); if (id !== UI.session) return;
+      const row = rows.find(r => r.id === id);
+      if (!row || !row.alive){ handleMessage({type:row?.failure ? 'failed' : 'closed', message:row?.failure, slot_released:true}); return; }
+      // Close was never accepted (e.g. a validation error): let the operator retry.
+      if (!row.status?.closing){ UI.closing = false; UI.busy = false; UI.endShown = false; $('end-dialog').close(); toast('结束请求未被确认，请重新接管后再试。'); connect(id, 'control', true); return; }
+    } catch { text('end-progress', '暂时查询不到保存状态，正在重试；后台保存不受影响。'); }
+    if (id === UI.session) waitForClose();
+  }, 1500);
+}
+function showEnd(failure){
+  const objects = UI.status?.guidance?.objects || [], home = objects.filter(o => o.is_home === true).length;
+  const abandoned = UI.status?.abandoned || UI.endKind === 'abandon';
+  text('end-title', UI.endKind === 'background' ? '已交给后台' : UI.endKind === 'suspended' ? '已存盘' : '本条已提交');
+  if (UI.endKind === 'background' || UI.endKind === 'suspended'){
+    const handed = UI.endKind === 'background';
+    const done = UI.status?.homed ?? home;
+    text('end-result', handed ? '🤖 后台会接着做（目前已归位 ' + done + ' / ' + (UI.status?.objects || objects.length || 4) + '）' : '会话已存盘');
+    text('end-text', handed ? '后台会接着自动做：全部归位就自动保存；遇到需要人处理的地方会停下，出现在大厅的「待接管」里。'
+      : '这条会话已保存到磁盘（没有结束），不占席位。可以在大厅里继续或接管。');
+    text('end-progress', '');
+    if (!UI.endShown){ UI.endShown = true; for (const d of document.querySelectorAll('dialog[open]')) d.close(); $('end-dialog').showModal(); }
+    hideOverlay(); return;
+  }
+  text('end-result', failure ? '环境出错停止：' + failure : UI.endKind === 'reject' ? '已拒绝此布局，记录已保留'
+    : abandoned ? '已放弃，记录已保留（不进正式数据）'
+    : objects.length && home === objects.length ? '✓ 全部归位，成功' : objects.length ? '未全部归位（' + home + ' / ' + objects.length + '），不计入成功' : '已提交');
+  text('end-text', UI.status?.closed ? '保存完成，席位已释放。' : '保存在服务器后台进行，现在就可以关闭页面。');
+  text('end-progress', UI.status?.closed ? '' : '后台保存中…');
+  if (!UI.endShown){ UI.endShown = true; for (const d of document.querySelectorAll('dialog[open]')) d.close(); $('end-dialog').showModal(); }
+  hideOverlay();
+}
+
+/* ---------------- 消息与状态 ---------------- */
+function handleMessage(m){
+  if (m.type === 'closing' || m.status?.closing){ waitForClose(); return; }
+  if (UI.status?.closed && ['frame', 'status', 'lease'].includes(m.type)) return;
+  if (m.type === 'pong'){ UI.lastPong = Date.now(); return; }
+  if (m.status && typeof m.status === 'object' && Number.isFinite(m.status.status_revision)){
+    if (m.status.status_revision < UI.statusRevision) return; UI.statusRevision = m.status.status_revision;
+  }
+  const previousRole = UI.role;
+  if (m.type === 'score_status'){ offlineScore(m); return; }
+  if (m.role) UI.role = m.role === 'control' ? 'control' : 'watch';
+  if (m.session_id) UI.session = m.session_id;
+  // Heartbeats (and their pongs) only start once this page holds control; scene loading can take minutes.
+  if (previousRole !== 'control' && UI.role === 'control') UI.lastPong = Date.now();
+  if (previousRole === 'control' && UI.role === 'watch'){ UI.down.clear(); UI.lastAction = null; UI.busy = false; if (!UI.handoffPending) toast('控制权已转移到另一个连接（可能是您在别处打开了这个会话）。'); }
+  if (m.type === 'lease'){
+    if (m.granted){ log('已取得控制权。'); sendAutoChain(); sendHomePause(); }
+    else { if (UI.automaticConnection) scheduleReconnect(); toast(m.message || '未取得控制权，请核对姓名后重新接管。'); }
+  }
+  if (m.type === 'handed_off'){
+    UI.handoffPending = false; UI.endKind = 'background'; UI.autoReconnect = false;
+    log(m.message || '已交给后台。'); disconnect(); showEnd(); refreshLobby(); return;
+  }
+  if (m.type === 'suspended'){
+    UI.autoReconnect = false; UI.endKind = 'suspended';
+    UI.sessionStates.set(UI.session, {alive:false, suspended:true});
+    log(m.message || '会话已存盘。'); disconnect(); showEnd(); return;
+  }
+  if (m.type === 'error' && m.code === 'seats_full'){ UI.autoReconnect = false; toast(m.message); backToLobby(); return; }
+  if (m.type === 'failed' || m.type === 'closed'){
+    clearTimeout(UI.closePollTimer); clearTimeout(UI.reconnectTimer); UI.autoReconnect = false; UI.closing = false;
+    UI.sessionStates.set(UI.session, {closed:true, alive:false, failure:m.type === 'failed'});
+    UI.status = {...(UI.status || {}), closed:true, error:m.type === 'failed' ? (m.message || '环境退出') : null};
+    UI.busy = false; UI.role = 'watch';
+    log(m.message || '会话已结束', m.type === 'failed');
+    showEnd(m.type === 'failed' ? (m.message || '原因未知') : null);
+    renderTop(); updateButtons(); return;
+  }
+  if (m.type === 'error' || m.type === 'err'){
+    if (m.command === 'close'){ UI.closing = false; clearTimeout(UI.closePollTimer); UI.autoReconnect = true; }
+    if (m.command === 'seek') UI.seekTarget = null;
+    UI.busy = !!UI.seekTarget;
+    if (m.code === 'lease_lost'){ UI.role = 'watch'; UI.down.clear(); UI.lastAction = null; scheduleReconnect(); }
+    const message = m.message || m.error || m.msg || '未知服务器错误';
+    log(message, true); toast(message); updateButtons(); return;
+  }
+  if (m.type === 'exported'){
+    UI.busy = false; const manifest = m.manifest || m; const success = manifest.task_success ?? manifest.success;
+    const outcome = success === true ? '物理判定：全归位成功' : success === false ? '物理判定：未全归位' : '物理判定见保存清单';
+    log('已保存当前分支；' + outcome);
+    $('export-result').classList.remove('hidden');
+    $('export-result').textContent = ['任务：' + (manifest.job_id || '—'),
+      '分支：' + (manifest.edit_provenance?.branch_id || manifest.human_source?.branch_id || '—') + ' · ' + (manifest.frames ?? manifest.human_source?.exported_steps ?? '?') + ' 步',
+      outcome, '数据目录：' + (manifest.directory || '见服务器记录'), '归档：' + (manifest.archive?.status || manifest.archive_status || '待核验')].join('\n');
+    toast('当前分支已保存（' + outcome + '）');
+  }
+  if (['ready', 'status', 'frame', 'lease'].includes(m.type)){
+    if (m.status) updateStatus(m.status); else if (m.type === 'status') updateStatus(m);
+    if (m.type === 'frame') renderFrame(m);
+  }
+  if (m.type === 'ack'){ UI.busy = !!UI.seekTarget; if (m.message) log(m.message); }
+  updateButtons();
+}
+function updateStatus(status){
+  UI.lastStatus = Date.now(); UI.timeoutPaused = false;
+  const previous = UI.status; UI.status = status;
+  if (status.busy_reason === 'storage_backlog' && previous?.busy_reason !== 'storage_backlog'){ UI.down.clear(); UI.lastAction = null; }
+  UI.busy = !!UI.seekTarget || !!status.busy || Number(status.pending_steps || 0) > 0;
+  if (status.role){ const was = UI.role; UI.role = status.role === 'control' ? 'control' : 'watch'; if (was !== 'control' && UI.role === 'control') UI.lastPong = Date.now(); }
+  if (status.mode) UI.studyMode = status.mode;
+  if (status.action_metadata) setMetadata(status.action_metadata, status.action);
+  const restored = UI.seekTarget && status.branch_id === UI.seekTarget.branch_id && Number(status.step) === UI.seekTarget.step;
+  if (status.action && (UI.role === 'watch' || !previous || previous.branch_id !== status.branch_id || Number(status.step) < Number(previous.step) || restored)){
+    syncGrip(status.action);
+    if (restored){
+      UI.seekTarget = null; UI.seekDirty = false; UI.busy = !!status.busy || Number(status.pending_steps || 0) > 0;
+      const modeChannel = UI.channels.find(isControlMode);
+      if (modeChannel){ UI.mode = status.action[modeChannel.index] > 0 ? 'base' : 'arm'; renderMode(); }
+      UI.tas = motionNeutral(); renderTasValues(); toast('已回到所选时间点，接下来的操作记在新分支上。');
+    }
+    renderActionPreview();
+  }
+  if (status.speed && document.activeElement !== $('speed')) $('speed').value = String(status.speed);
+  if (previous && previous.branch_id !== status.branch_id){ UI.seekDirty = false; UI.selectedBranch = status.branch_id; log('切换到分支 ' + status.branch_id); }
+  updateBranches(status);
+  if (status.action && (status.assist || (status.last_assist && assistKey(status.last_assist) !== UI.lastAssistKey))) syncGrip(status.action);
+  const g = status.guidance || {};
+  renderAssist(status); renderTop(); renderGoal(g); renderObjects(g); renderNext(g, status); renderAlerts(status); syncView(status);
+  for (const job of status.score_jobs || []) offlineScore(job, false);
+  if (g.map){ const guided = UI.studyMode !== 'unguided'; UI.map = {...g.map, target_object:guided ? g.requested_action?.obj : null, requested_action:guided ? g.requested_action : null, stage_target:guided ? g.requested_action?.stage_target : null}; drawMap(); }
+  if (UI.studyMode === 'guided'){ recordScores(g, status); renderScores(g, status); } else UI.history.clear();
+  renderOverlay(status);
+  updateButtons();
+}
+function runState(){
+  const s = UI.status;
+  if (!UI.session) return ['未进入会话', ''];
+  if (UI.closing) return ['后台保存中 · 可以离开', 'ok'];
+  if (!s) return [UI.socket ? '正在连接' : '未连接', 'warn'];
+  if (s.closed) return ['会话已结束', ''];
+  if (s.error || s.state === 'error') return ['环境错误', 'bad'];
+  if (s.loading || s.initializing) return ['正在加载场景', 'warn'];
+  const success = s.operator_feedback?.end_reason === 'success';
+  if (s.finished) return [success ? '全部归位 · 请保存' : '本条已停止', success ? 'ok' : 'warn'];
+  if (s.assist) return ['托管中 · ' + (ASSIST_NAMES[s.assist.kind] || s.assist.kind), 'info'];
+  if (s.pending_steps) return ['逐步执行中 · 剩 ' + s.pending_steps + ' 步', 'info'];
+  if (s.busy) return ['正在' + (BUSY_REASONS[s.busy_reason] || '处理') + '，请稍候', 'warn'];
+  if (s.paused) return ['已暂停 · ' + (PAUSE_REASONS[s.pause_reason] || s.pause_reason || '等待继续'), 'warn'];
+  return ['运行中', 'ok'];
+}
+function renderTop(){
+  const [label, kind] = runState(); pill('run-pill', label, kind); text('run-state', label);
+  $('run-state').style.color = {ok:'var(--green)', warn:'var(--orange)', bad:'var(--red)', info:'var(--blue)'}[kind] || '';
+  const io = UI.status?.recording_io;
+  $('save-pill').hidden = !(io && UI.session && !UI.status?.closed);
+  if (io && UI.session && !UI.status?.closed){
+    if (io.error) pill('save-pill', '存储出错：' + io.error, 'bad');
+    else if (io.pending_writes) pill('save-pill', '待落盘 ' + io.pending_writes + ' 项', io.pending_writes > 30 ? 'warn' : 'info');
+    else pill('save-pill', '已落盘', 'ok');
+  }
+  const nickname = $('nickname').value.trim();
+  if (!UI.socket) pill('role-pill', '未连接', 'warn');
+  else if (UI.role === 'control') pill('role-pill', '控制者 · ' + (nickname || '已授权'), 'ok');
+  else if (UI.requestedRole === 'control') pill('role-pill', '等待控制权', 'warn');
+  else pill('role-pill', '只读旁观', '');
+  const s = UI.status;
+  text('step', s?.step ?? '—'); text('sim-time', fmt(s?.sim_time));
+  text('timing', s?.timing?.actual_hz ? '实测 ' + s.timing.actual_hz.toFixed(1) + ' 步/秒' : '');
+  text('speed-tag', s?.speed && s.speed !== 1 ? ' · ' + s.speed + '× 速度' : '');
+}
+function renderGoal(g){
+  const rawTarget = g.target_preference || UI.status?.target_preference || parseRequest(UI.sessionInfo?.request_id).target;
+  const target = rawTarget;
+  const pref = PREFS[target];
+  text('goal-letter', target || '?'); $('goal-letter').style.setProperty('--goal', target ? `var(--${target})` : '#6fb0ff');
+  text('goal-name', pref ? target + ' · ' + pref[0] : '目标偏好待加载'); text('goal-text', pref ? pref[1] : '—');
+  text('mode-tag', UI.studyMode === 'unguided' ? '无引导模式' : '引导模式');
+}
+function objectState(o){
+  if (o.is_home === true) return ['home', '✓', '已归位'];
+  if (o.held === true) return ['held', '✋', '在手里'];
+  if (o.released === false) return ['', '…', '未确认松手'];
+  return ['', '○', '待归位'];
+}
+function renderObjects(g){
+  const objects = g.objects || [], list = $('object-list'), current = UI.studyMode !== 'unguided' ? g.requested_action?.obj : null;
+  list.replaceChildren();
+  for (const o of objects){
+    const [cls, ico, state] = objectState(o), now = o.name === current && o.is_home !== true;
+    const li = document.createElement('li'); li.className = cls + (now ? ' current' : '');
+    const i = document.createElement('span'); i.className = 'ico'; i.textContent = ico;
+    const full = o.display_name || o.asset || o.name || '未命名';
+    const name = document.createElement('span'); name.className = 'name'; name.textContent = shortName(full);
+    const sub = document.createElement('small'); sub.textContent = '→ ' + (HOMES[o.home] || o.home || '—') + (variantOf(full) ? ' · ' + variantOf(full) : '');
+    name.append(sub);
+    const st = document.createElement('span'); st.className = 'state'; st.textContent = (now ? '当前 · ' : '') + state;
+    li.append(i, name, st); list.append(li);
+  }
+  if (!objects.length){ const li = document.createElement('li'); li.className = 'muted'; li.textContent = '等待场景物品信息'; list.append(li); }
+  const home = objects.filter(o => o.is_home === true).length, allHome = objects.length > 0 && home === objects.length;
+  text('completion', objects.length ? home + ' / ' + objects.length + ' 已归位' : '—');
+  $('progress-fill').style.width = objects.length ? (100 * home / objects.length) + '%' : '0';
+  $('done-banner').classList.toggle('hidden', !allHome || !!UI.status?.closed);
+  $('finish').classList.toggle('ready', allHome);
+  if (UI.lastProgress !== null && home > UI.lastProgress) toast(allHome ? '✓ 全部归位！请点「完成并保存」。' : '✓ 又归位一件（' + home + ' / ' + objects.length + '）');
+  UI.lastProgress = objects.length ? home : null;
+}
+function destinationText(a){
+  if (a.kind === 'stage') return a.stage_instruction || ('暂存到' + (a.stage_neighbor_name ? shortName(a.stage_neighbor_name) + '旁边' : '标记落点'));
+  return '放进' + (HOMES[a.home] || a.home || '归宿');
+}
+function renderNext(g, status){
+  const guided = UI.studyMode !== 'unguided';
+  $('next-card').hidden = !guided;
+  if (!guided) return;
+  const a = g.requested_action || {}, phase = a.phase, name = shortName(a.display_name || a.obj || '');
+  const objects = g.objects || [], allHome = objects.length > 0 && objects.every(o => o.is_home === true);
+  let title, sub = '', tag = null;
+  if (status.initializing || status.loading){ title = '正在加载场景…'; sub = '大约 1 分钟。'; }
+  else if (allHome){ title = '全部归位了'; sub = '点右下角「完成并保存」结束本条。'; }
+  else if (g.planner_error){ title = '规划暂时不可用'; sub = '可以手动继续，或在高级工具里请求重新规划。原因：' + g.planner_error; }
+  else if (!a.obj){ title = '等待规划…'; }
+  else {
+    const dest = destinationText(a), home = HOMES[a.home] || '归宿';
+    if (phase === 'navigate'){ title = '开到「' + name + '」前面'; sub = '然后抓起它，' + dest + '。'; }
+    else if (phase === 'grasp'){ title = '抓起「' + name + '」'; sub = '对准 → 慢慢下探 → 合爪（G）→ 抬起确认抓稳。之后' + dest + '。'; }
+    else if (phase === 'carry'){ title = '把「' + name + '」' + (a.kind === 'stage' ? '送到暂存点' : '送到' + home); sub = '先收回行驶姿态（U），再开过去。' + dest + '。地图上蓝色方框是站位（机器人该停的位置）。'; }
+    else if (phase === 'place'){ title = (a.kind === 'stage' ? '放到暂存点：' : '放进' + home + '：') + name; sub = '慢慢下降到接触支撑面，张爪（G），再把手臂撤开。' + (a.release_pending ? '（正在等待松手判定）' : ''); }
+    else { title = (a.task_label || '处理') + '：' + name; sub = dest; }
+    if (a.physical_instruction) sub += ' ' + a.physical_instruction;
+    tag = a.kind === 'stage' ? ['暂存（为了聚拢）', 'info'] : ['归位', 'ok'];
+  }
+  text('next-title', title); text('next-sub', sub);
+  if (tag) pill('next-tag', tag[0], tag[1]); else pill('next-tag', allHome ? '完成' : '—', allHome ? 'ok' : '');
+  const idx = allHome ? PHASES.length : PHASES.indexOf(phase);
+  for (const span of $('phase-track').children){
+    const i = PHASES.indexOf(span.dataset.p);
+    span.className = idx < 0 ? '' : i < idx ? 'done' : i === idx ? 'now' : '';
+  }
+  $('next-card').style.setProperty('--phase', allHome ? '#6fd8a8' : PHASE_COLORS[phase] || '#3f7bc4');
+}
+function renderAlerts(status){
+  const f = status.operator_feedback || {}, alerts = (f.alerts || []).filter(x => x.code !== 'success');
+  const card = $('alert-card');
+  if (status.error){ card.className = 'card stop'; text('alert-title', '服务异常：控制已暂停'); text('alert-advice', String(status.error) + '。请重新连接；重复出现请联系维护人员。'); }
+  else if (alerts.length){ card.className = 'card ' + (alerts.some(x => x.level === 'stop') ? 'stop' : alerts.some(x => x.level === 'warning') ? 'warn' : ''); text('alert-title', '⚠ ' + alerts.map(x => x.title).join('；')); text('alert-advice', alerts.map(x => x.advice).join(' ')); }
+  else card.className = 'card hidden';
+  $('alert-rewind').hidden = f.recovery_step == null;
+  text('support-line', f.support || '');
+}
+
+/* ---------------- 画面中央的提示层 ---------------- */
+function showOverlay(title, body, actions){
+  text('overlay-title', title); text('overlay-text', body);
+  const row = $('overlay-actions'); row.replaceChildren();
+  for (const [label, cls, fn] of actions){ const b = document.createElement('button'); b.className = cls; b.innerHTML = label; b.onclick = fn; row.append(b); }
+  $('overlay').hidden = false;
+}
+function hideOverlay(){ $('overlay').hidden = true; loadProgress(false); }
+/* 加载进度条：按时间估算（一次冷加载约 1 分钟），真正加载完时直接到 100%。
+   起点按会话存在 sessionStorage 里，刷新页面不会从 0 重新开始。 */
+const LOAD_SECONDS = 60;
+const LOAD_STAGES = [[0, '正在搭建厨房场景'], [.35, '正在摆放物品和家具'], [.6, '正在载入记录和状态'], [.85, '正在准备画面'], [.93, '马上就好']];
+function loadFraction(seconds){
+  // Fast at first, 92% at one minute, then creeps toward 99% until the server is ready.
+  const x = seconds / LOAD_SECONDS;
+  return x <= 1 ? .92 * (1 - (1 - x) ** 2) : .92 + .07 * (1 - Math.exp(-(x - 1) * 1.2));
+}
+function drawLoadProgress(){
+  const key = 'pamm_load_' + UI.session;
+  let start = Number(sessionStorage.getItem(key));
+  if (!start){ start = Date.now(); sessionStorage.setItem(key, String(start)); }
+  const f = loadFraction((Date.now() - start) / 1000);
+  $('overlay-progress-fill').style.width = (100 * f).toFixed(1) + '%';
+  text('overlay-progress-stage', LOAD_STAGES.filter(([at]) => f >= at).pop()[1] + '…');
+  text('overlay-progress-pct', Math.floor(100 * f) + '%');
+}
+function loadProgress(loading){
+  const box = $('overlay-progress');
+  if (loading){
+    box.hidden = false; drawLoadProgress();
+    UI.loadTimer ??= setInterval(drawLoadProgress, 250);
+    return;
+  }
+  if (UI.loadTimer == null) return;
+  clearInterval(UI.loadTimer); UI.loadTimer = null;
+  sessionStorage.removeItem('pamm_load_' + UI.session);
+  // Loaded: show 100% for a moment, then the bar goes away.
+  $('overlay-progress-fill').style.width = '100%'; text('overlay-progress-stage', '加载完成'); text('overlay-progress-pct', '100%');
+  setTimeout(() => { if (UI.loadTimer == null) box.hidden = true; }, 700);
+}
+function renderOverlay(s){
+  if (UI.closing || s.closed){ hideOverlay(); return; }
+  if (s.initializing || s.loading){ showOverlay('正在加载物理场景', '大约需要 1 分钟，请不要刷新页面。', []); loadProgress(true); return; }
+  loadProgress(false);
+  const bg = s.background, n = s.homed ?? 0, total = s.objects || 4;
+  if (UI.role !== 'control'){
+    if (bg?.state === 'running') showOverlay('🤖 后台正在自动采集', '已归位 ' + n + ' / ' + total + ' · 第 ' + s.step + ' 步。想现在由您来做，可以直接接管。', [['接管', 'btn-primary', () => connect(UI.session, 'control')]]);
+    else if (bg?.state === 'parked') showOverlay('后台停在这里，等人接管', (bg.reason || '需要人处理') + '（已归位 ' + n + ' / ' + total + '）', [['接管', 'btn-primary', () => connect(UI.session, 'control')]]);
+    else if (UI.requestedRole === 'control') showOverlay('这个页面没有控制权', '控制权可能在您另一个窗口里。要在这里操作，请点重新接管。', [['重新接管', 'btn-primary', () => connect(UI.session, 'control')]]);
+    else hideOverlay();
+    return;
+  }
+  const rec = UI.recommend, runRec = () => startAssist(rec.kind, rec.params || {});
+  if (s.finished){
+    if (s.operator_feedback?.end_reason === 'success') showOverlay('✓ 全部归位', '本条已经成功。点「完成并保存」结束；想改进可以先回退。', [['✓ 完成并保存', 'btn-go', openFinish]]);
+    else showOverlay('本条已停止', (s.operator_feedback?.alerts || []).map(x => x.title + '。' + x.advice).join(' ') || '请回退到之前的时间点，或保存结束。', []);
+    return;
+  }
+  if (s.busy || s.assist || s.pending_steps || !s.paused){ hideOverlay(); return; }
+  if (s.pause_reason === 'object_home'){
+    showOverlay('已放好一件（' + n + ' / ' + total + '）', '剩下的可以交给后台继续：全部归位会自动保存；遇到需要人处理的地方会停下，出现在大厅的「待接管」里。您这一条随即结束，可以领取下一个场景。也可以自己接着做。',
+      [['🤖 交给后台继续', 'btn-go', doHandoff]].concat(rec ? [['自己接着做：' + rec.label + ' <kbd>Enter</kbd>', 'btn-primary', runRec]] : []).concat([['手动继续 <kbd>空格</kbd>', '', resume]]));
+    return;
+  }
+  const lb = s.last_background;
+  if (lb?.taken_over_step === s.step && lb.taken_over_by && lb.state === 'parked'){
+    showOverlay('后台停在这里：请您接着做', (lb.reason || '需要人处理') + '。已归位 ' + n + ' / ' + total + '。可以直接处理，也可以先在下方进度条回退到更早的关键点。做好一件后，可以再交回后台。',
+      (rec ? [['执行推荐：' + rec.label + ' <kbd>Enter</kbd>', 'btn-primary', runRec]] : []).concat([['手动继续 <kbd>空格</kbd>', 'btn-go', resume]]));
+    return;
+  }
+  // A recommendation without an assist kind means the step is handed to the operator.
+  const manual = s.assist_recommendation && !s.assist_recommendation.kind ? s.assist_recommendation : null;
+  if (manual && (s.pause_reason === 'assist_done' || s.pause_reason === 'chain_repeat')){
+    showOverlay('需要您手动完成这一步', (manual.reason || '托管做不了这一步') + '。按空格或移动键开始手动操作。', [['手动继续 <kbd>空格</kbd>', 'btn-go', resume]]);
+    return;
+  }
+  if (s.pause_reason === 'chain_repeat'){
+    showOverlay('自动接续已停下', '同一步托管刚做过一次，但物品没有归位或算作暂存。请先看一下画面，手动调整或回退。',
+      [['手动继续 <kbd>空格</kbd>', 'btn-go', resume]]);
+    return;
+  }
+  if (s.pause_reason === 'assist_done'){
+    showOverlay('托管完成', rec ? '下一步推荐：' + rec.label + '。按 Enter 执行，或按空格 / 移动键手动继续。' : '按空格或移动键手动继续。',
+      rec ? [['执行推荐 <kbd>Enter</kbd>', 'btn-primary', runRec], ['手动继续 <kbd>空格</kbd>', '', resume]] : [['继续 <kbd>空格</kbd>', 'btn-go', resume]]);
+    return;
+  }
+  if (!s.step){
+    showOverlay('准备好了就开始', '先看一眼左栏的目标偏好和物品。按空格开始手动操作' + (rec ? '，或按 Enter 让托管先' + rec.label : '') + '。',
+      rec ? [['开始 <kbd>空格</kbd>', 'btn-go', resume], [rec.label + ' <kbd>Enter</kbd>', 'btn-primary', runRec]] : [['开始 <kbd>空格</kbd>', 'btn-go', resume]]);
+    return;
+  }
+  showOverlay('已暂停', (PAUSE_REASONS[s.pause_reason] || s.pause_reason || '等待继续') + '。按空格或任意移动键继续。', [['▶ 继续 <kbd>空格</kbd>', 'btn-go', resume]]);
+}
+function showTransport(message){ if (message){ text('transport', message); $('transport').hidden = false; } else $('transport').hidden = true; }
+
+/* ---------------- 键盘与动作 ---------------- */
+function channelGroup(c){ return c.group || c.mode || 'other'; }
+function isGrip(c){ return channelGroup(c) === 'gripper' || /gripper/.test(c.name || ''); }
+function isArmSelect(c){ return channelGroup(c) === 'arm_select'; }
+function isLatched(c){ return isGrip(c) || isArmSelect(c); }
+function isControlMode(c){ return channelGroup(c) === 'control_mode' || c.name === 'control_mode'; }
+function keys(c, sign){ const v = c[sign + '_keys'] ?? c[sign + '_key'] ?? []; return (Array.isArray(v) ? v : [v]).filter(x => typeof x === 'string').map(normKey); }
+function setMetadata(meta, action){
+  const sig = JSON.stringify(meta); if (sig === UI.metadataSignature) return;
+  UI.metadataSignature = sig; UI.meta = meta;
+  const channels = meta.channels;
+  if (!Array.isArray(channels) || !channels.length){ toast('服务器未提供动作定义，已禁用输入。'); UI.channels = []; return; }
+  const seen = new Set();
+  const valid = channels.every(c => Number.isInteger(c.index) && c.index >= 0 && !seen.has(c.index) && seen.add(c.index) && finite(c.min) && finite(c.max) && finite(c.neutral) && c.min <= c.neutral && c.neutral <= c.max);
+  const dim = meta.action_dim || meta.dimension || meta.dim || channels.length;
+  if (!valid || channels.length !== dim || Math.max(...channels.map(c => c.index)) !== dim - 1){ toast('动作定义不完整，已禁用输入。'); UI.channels = []; return; }
+  UI.channels = channels.slice().sort((a, b) => a.index - b.index);
+  UI.tas = UI.channels.map(c => c.neutral); UI.grip.clear();
+  for (const c of UI.channels) if (isLatched(c)) UI.grip.set(c.index, Array.isArray(action) && finite(action[c.index]) ? action[c.index] : c.neutral);
+  renderKeys(); renderTas(); renderActionPreview();
+}
+function syncGrip(action){ for (const c of UI.channels) if (isLatched(c) && finite(action[c.index])) UI.grip.set(c.index, action[c.index]); renderGrip(); }
+function gripClosed(){ const c = UI.channels.find(isGrip); if (!c) return null; const v = UI.grip.get(c.index) ?? c.neutral; return v > (c.min + c.max) / 2; }
+function armLeft(){ const c = UI.channels.find(isArmSelect); if (!c) return null; const v = UI.grip.get(c.index) ?? c.neutral; return v > (c.min + c.max) / 2; }
+function renderGrip(){ const closed = gripClosed(), left = armLeft(); $('gripper').innerHTML = (closed === null ? '夹爪' : closed ? '夹爪：合着' : '夹爪：张开') + ' <kbd>G</kbd>' + (left === null ? '' : ' · ' + (left ? '左臂' : '右臂') + ' <kbd>T</kbd>'); }
+function motionNeutral(){ return UI.channels.map(c => isLatched(c) ? (UI.grip.get(c.index) ?? c.neutral) : isControlMode(c) ? (UI.mode === 'base' ? c.max : c.min) : c.neutral); }
+function keyboardAction(){
+  const action = motionNeutral(), fine = UI.precision !== 'coarse' || UI.down.has('Shift');
+  for (const c of UI.channels){
+    if (isLatched(c) || isControlMode(c)) continue;
+    const group = channelGroup(c); if ((group === 'arm' || group === 'base') && group !== UI.mode) continue;
+    const sign = Number(keys(c, 'positive').some(k => UI.down.has(k))) - Number(keys(c, 'negative').some(k => UI.down.has(k)));
+    const range = sign > 0 ? c.max - c.neutral : c.neutral - c.min;
+    const magnitude = (finite(c.scale) ? c.scale : range * .5) * (fine ? .25 : 1);
+    action[c.index] = Math.max(c.min, Math.min(c.max, c.neutral + sign * magnitude));
+  }
+  return action;
+}
+function renderActionPreview(){
+  const action = keyboardAction();
+  text('action-preview', UI.channels.length ? '键盘动作：[' + action.map(x => Number(x.toFixed(3))).join(', ') + ']' : '—');
+  renderGrip();
+  for (const k of document.querySelectorAll('#keymap kbd[data-key]')) k.classList.toggle('active', UI.down.has(k.dataset.key));
+}
+function sendAction(force=false){
+  if (!UI.channels.length || UI.role !== 'control') return;
+  const action = keyboardAction(), serialized = JSON.stringify(action);
+  if (force || serialized !== UI.lastAction){ send('input', {action, control_profile:'keyboard_hold_v1'}); UI.lastAction = serialized; }
+  renderActionPreview();
+}
+function releaseKeys(pause=false, reason=''){ UI.down.clear(); sendAction(true); if (pause && UI.socket && UI.role === 'control') send('pause', {reason}); renderActionPreview(); }
+function resume(){ if (!controllable() || UI.status.finished) return; releaseKeys(false); send('resume', {speed:Number($('speed').value)}); }
+function renderMode(){ $('mode-arm').classList.toggle('on', UI.mode === 'arm'); $('mode-base').classList.toggle('on', UI.mode === 'base'); renderKeys(); }
+function setControlMode(mode){ UI.down.clear(); UI.mode = mode; UI.lastAction = null; renderMode(); sendAction(true); if (UI.status?.paused){ UI.tas = motionNeutral(); renderTasValues(); } }
+function toggleArm(){
+  if (!controllable()) return;
+  for (const c of UI.channels) if (isArmSelect(c)){ const v = UI.grip.get(c.index) ?? c.neutral; UI.grip.set(c.index, v > (c.min + c.max) / 2 ? c.min : c.max); UI.tas[c.index] = UI.grip.get(c.index); }
+  renderTasValues(); renderGrip(); sendAction(true);
+}
+function toggleGrip(){
+  if (!controllable()) return;
+  for (const c of UI.channels) if (isGrip(c)){ const v = UI.grip.get(c.index) ?? c.neutral; UI.grip.set(c.index, v > (c.min + c.max) / 2 ? c.min : c.max); UI.tas[c.index] = UI.grip.get(c.index); }
+  renderTasValues(); sendAction(true);
+}
+function renderKeys(){
+  const build = (target, all) => {
+    target.replaceChildren();
+    let lastGroup = null;
+    for (const c of UI.channels){
+      if (isLatched(c) || isControlMode(c)) continue;
+      const positive = keys(c, 'positive'), negative = keys(c, 'negative'); if (!positive.length && !negative.length) continue;
+      const group = channelGroup(c);
+      if (!all && (group === 'arm' || group === 'base') && group !== UI.mode) continue;
+      if (lastGroup && group !== lastGroup){ const sep = document.createElement('span'); sep.className = 'sep'; target.append(sep); }
+      lastGroup = group;
+      const k = document.createElement('span'); k.className = 'k';
+      for (const key of [...positive, ...negative]){ const el = document.createElement('kbd'); el.textContent = keyLabel(key); el.dataset.key = key; k.append(el, ' '); }
+      const l = document.createElement('span'); l.className = 'l'; l.textContent = (all ? ({arm:'机械臂 · ', base:'底盘 · '}[group] || '') : '') + (c.label || c.name);
+      target.append(k, l);
+    }
+    if (!target.children.length){ const p = document.createElement('span'); p.className = 'l'; p.style.gridColumn = '1/-1'; p.textContent = '连接会话后显示键位'; target.append(p); }
+  };
+  build($('keymap'), false); build($('help-keymap'), true); renderActionPreview();
+}
+function renderTas(){
+  const target = $('action-list'); target.replaceChildren();
+  for (const c of UI.channels){
+    const label = document.createElement('label'); label.className = 'action-cell';
+    const span = document.createElement('span'); span.textContent = c.index + ' · ' + (c.label || c.name); span.title = c.label || c.name;
+    const input = document.createElement('input'); input.type = 'number'; input.min = c.min; input.max = c.max; input.step = '0.01';
+    input.value = UI.tas[c.index]; input.dataset.index = c.index; input.addEventListener('input', () => { UI.tas[c.index] = Number(input.value); });
+    label.append(span, input); target.append(label);
+  }
+  updateButtons();
+}
+function renderTasValues(){ for (const input of $('action-list').querySelectorAll('input')) input.value = UI.tas[Number(input.dataset.index)]; }
+function performStep(count, useKeys=false){
+  if (!controllable() || !UI.status.paused){ toast('逐步执行需要先暂停'); return; }
+  const action = useKeys ? keyboardAction() : UI.tas.slice();
+  if (!Number.isInteger(count) || count < 1 || count > 200){ toast('步数必须是 1–200 的整数'); return; }
+  if (action.length !== UI.channels.length || action.some((v, i) => !finite(v) || v < UI.channels[i].min || v > UI.channels[i].max)){ toast('动作超出允许范围，请检查数值'); return; }
+  syncGrip(action);
+  const modeChannel = UI.channels.find(isControlMode);
+  if (modeChannel){ UI.mode = action[modeChannel.index] > 0 ? 'base' : 'arm'; renderMode(); }
+  UI.busy = true; send('step', {count, action, control_profile:useKeys ? 'keyboard_hold_v1' : 'native'}); updateButtons();
+}
+function controllable(){
+  return !!(UI.socket && UI.socket.readyState === WebSocket.OPEN && UI.role === 'control' && UI.status && !UI.status.loading && !UI.status.initializing && !UI.status.error && !UI.status.closed && UI.channels.length && !UI.busy && !UI.closing);
+}
+function updateButtons(){
+  const ctrl = controllable(), paused = ctrl && UI.status.paused, finished = !!UI.status?.finished;
+  $('resume').disabled = !ctrl || !UI.status.paused || finished;
+  $('pause').disabled = !(UI.socket?.readyState === WebSocket.OPEN && UI.role === 'control' && UI.status && !UI.status.closed) || !!UI.status?.paused;
+  for (const id of ['mode-arm', 'mode-base', 'gripper', 'precision-fine', 'precision-coarse']) $(id).disabled = !ctrl;
+  $('finish').disabled = !ctrl; $('quit').disabled = !ctrl; $('export').disabled = !ctrl;
+  $('handoff').disabled = !ctrl || finished || UI.studyMode === 'unguided'; $('handoff').hidden = UI.studyMode === 'unguided';
+  $('quit-practice').disabled = !!UI.status?.abandoned;
+  for (const id of ['tas-from-keys', 'tas-neutral', 'tas-one', 'tas-run']) $(id).disabled = !paused || finished;
+  for (const input of $('action-list').querySelectorAll('input')) input.disabled = !paused;
+  for (const id of ['seek', 'branch-select', 'key-prev', 'key-next', 'seek-exact', 'seek-m10', 'seek-m1', 'seek-p1', 'seek-p10']) $(id).disabled = !UI.status || !!UI.status.closed;
+  const here = UI.status && Number($('seek').value) === Number(UI.status.step) && $('branch-select').value === UI.status.branch_id;
+  $('seek-apply').disabled = !ctrl || !$('branch-select').value || here;
+  $('replan').disabled = !paused || UI.studyMode === 'unguided';
+  $('replan-section').hidden = UI.studyMode === 'unguided'; $('quality-section').hidden = UI.studyMode === 'unguided';
+  $('checkpoint').disabled = !ctrl || !!UI.status?.finished;
+  $('alert-rewind').disabled = !ctrl;
+  $('reconnect').disabled = !UI.session || UI.creating || UI.closing || !!UI.status?.closed;
+  for (const id of ['side-enabled', 'side-direction', 'side-object', 'side-zoom', 'side-fixed']) $(id).disabled = !ctrl;
+  const state = !UI.socket ? ['未连接', 'warn'] : UI.role !== 'control' ? ['只读', ''] : !ctrl ? ['请稍候', 'warn'] : UI.status.paused ? ['暂停中 · 按键会继续', 'warn'] : ['已启用', 'ok'];
+  pill('keyboard-state', state[0], state[1]);
+  updateLobbyButtons();
+}
+
+/* ---------------- 回退与分支 ---------------- */
+function updateBranches(status){
+  const branches = status.branches || [], selector = $('branch-select');
+  const chosen = UI.seekDirty ? (UI.selectedBranch || selector.value) : status.branch_id;
+  const sig = branches.map(b => [b.id, b.steps, b.parent, b.root_step].join(':')).join('|');
+  if (selector.dataset.signature !== sig){
+    selector.replaceChildren();
+    for (const b of branches){ const count = Number(b.steps ?? b.max_step ?? 0); selector.add(new Option(b.id + ' · ' + count + ' 步' + (b.parent ? ' ← ' + b.parent + ' 第 ' + b.root_step + ' 步' : ' · 最初'), b.id)); }
+    selector.dataset.signature = sig;
+  }
+  if ([...selector.options].some(o => o.value === chosen)) selector.value = chosen;
+  UI.selectedBranch = selector.value;
+  const branch = branches.find(b => b.id === selector.value);
+  const maximum = Number(branch?.steps ?? status.max_step ?? status.step ?? 0);
+  $('seek').max = Math.max(0, maximum);
+  if (!UI.seekDirty) $('seek').value = Math.min(maximum, Number(status.step || 0));
+  text('seek-value', $('seek').value + ' / ' + maximum); text('seek-max', '/ ' + maximum);
+  text('branch-label', branches.length > 1 ? branches.length + ' 条分支 · 当前 ' + status.branch_id : '');
+  text('branch-chip', branches.length > 1 ? '当前分支 ' + status.branch_id : '');
+  renderKeypoints();
+}
+function keypoints(){ return (UI.status?.branches?.find(b => b.id === $('branch-select').value)?.landmarks || []).slice().sort((a, b) => a.step - b.step); }
+function renderKeypoints(){
+  const points = keypoints(), marks = $('timeline-marks'); marks.replaceChildren();
+  for (const p of points){ const o = document.createElement('option'); o.value = p.step; o.label = p.label; marks.append(o); }
+  $('seek-exact').max = $('seek').max; if (document.activeElement !== $('seek-exact')) $('seek-exact').value = $('seek').value;
+  const at = points.filter(p => p.step === Number($('seek').value));
+  const here = UI.status && Number($('seek').value) === Number(UI.status.step) && $('branch-select').value === UI.status.branch_id;
+  text('keypoint-label', at.length ? '关键点：' + at.map(p => (p.kind === 'manual' ? '📌 您保存的关键点' : p.label) + (p.display_name ? ' · ' + shortName(p.display_name) : '')).join(' / ')
+    : here ? '这是当前位置。往左拖动选择要回到的时间点。' : '已选第 ' + $('seek').value + ' 步，点「从这里重来」生效。');
+}
+function selectStep(value, snap){
+  const maximum = Number($('seek').max); if (!Number.isInteger(value)) return;
+  value = Math.max(0, Math.min(maximum, value));
+  const points = keypoints();
+  if (snap && points.length) value = points.reduce((best, p) => Math.abs(p.step - value) < Math.abs(best.step - value) ? p : best).step;
+  UI.seekDirty = true; $('seek').value = value; $('seek-exact').value = value;
+  text('seek-value', value + ' / ' + maximum); text('seek-max', '/ ' + maximum); renderKeypoints(); updateButtons();
+}
+function applySeek(){
+  if (!controllable()){ toast('当前不能回退，请稍候'); return; }
+  releaseKeys(!UI.status.paused, 'operator_pause');
+  UI.busy = true; UI.seekTarget = {step:Number($('seek').value), branch_id:$('branch-select').value};
+  send('seek', UI.seekTarget); UI.seekDirty = true;
+  log('回到 ' + UI.seekTarget.branch_id + ' 第 ' + UI.seekTarget.step + ' 步（旧分支保留）');
+  updateButtons();
+}
+
+/* ---------------- 托管 ---------------- */
+function assistOutcome(a){
+  if (!a) return ''; const o = String(a.outcome || '');
+  const base = o.startsWith('interrupted') ? '已中断（暂停或回退）' : (ASSIST_OUTCOMES[o] || o);
+  return (ASSIST_NAMES[a.kind] || a.kind || '托管') + '：' + base + (a.detail?.reason ? ' · ' + a.detail.reason : '') + (a.steps ? ' · ' + a.steps + ' 步' : '');
+}
+function startAssist(kind, params={}){ if (!controllable()){ toast('当前不能托管，请稍候'); return; } UI.down.clear(); UI.lastAction = null; send('assist', {kind, params}); }
+function cancelAssist(){ if (UI.role === 'control') send('assist_cancel'); }
+function autoChainWanted(){ return localStorage.getItem('pamm_auto_chain') !== '0'; }
+function sendAutoChain(){ if (UI.role === 'control' && UI.studyMode !== 'unguided') send('auto_chain', {enabled:autoChainWanted()}); }
+function homePauseWanted(){ return localStorage.getItem('pamm_home_pause') !== '0'; }
+function sendHomePause(){ if (UI.role === 'control' && UI.studyMode !== 'unguided') send('home_pause', {enabled:homePauseWanted()}); }
+function openHandoff(){ if (!controllable() || UI.studyMode === 'unguided') return; releaseKeys(true, 'background_handoff'); $('handoff-dialog').showModal(); }
+function doHandoff(){
+  if (!controllable()){ toast('现在不能交给后台，请稍候'); return; }
+  releaseKeys(false);
+  if (!send('background')){ toast('提交失败：连接已断开，请重新接管后再试。'); return; }
+  UI.handoffPending = true; log('请求交给后台继续。');
+}
+function assistKey(a){ return a ? JSON.stringify([a.kind, a.outcome, a.steps]) : ''; }
+function assistMatches(kind, align, rec){ return !!rec && rec.kind === kind && ((rec.params || {}).align || null) === (align || null); }
+function renderAssist(status){
+  const a = status.assist, last = status.last_assist, running = !!a;
+  $('assist-card').classList.toggle('running', running);
+  pill('assist-state', running ? (ASSIST_NAMES[a.kind] || a.kind) + ' · ' + a.steps + ' 步' : '空闲', running ? 'ok' : '');
+  const key = assistKey(last);
+  if (key && key !== UI.lastAssistKey){
+    const first = !UI.lastAssistKey; UI.lastAssistKey = key; const msg = assistOutcome(last); text('assist-note', msg);
+    const ok = ['arrived', 'grasped', 'released', 'tucked', 'episode_end', 'operator_takeover', 'operator_cancel'].includes(last.outcome) || String(last.outcome).startsWith('interrupted');
+    if (!first){ if (!ok) toast(msg); log(msg, !ok); }
+  } else if (running) text('assist-note', '托管中：按任意移动键立即接管，空格或 Esc 停止。' + (status.auto_chain ? '成功后会自动接着做下一步。' : ''));
+  $('auto-chain').checked = status.auto_chain ?? autoChainWanted();
+  $('home-pause').checked = status.pause_on_home ?? homePauseWanted();
+  $('home-pause').disabled = UI.role !== 'control' || status.mode === 'unguided';
+  $('auto-chain').disabled = UI.role !== 'control' || status.mode === 'unguided';
+  const ctrl = controllable();
+  for (const b of document.querySelectorAll('#assist-card [data-assist]')) b.disabled = !ctrl || running || !!status.finished;
+  $('assist-cancel').disabled = !running || UI.role !== 'control';
+  const raw = running ? null : status.assist_recommendation, rec = raw && raw.kind ? raw : null;
+  UI.recommend = rec;
+  const rb = $('recommend');
+  rb.disabled = !rec || !ctrl || !!status.finished;
+  rb.className = rec ? 'btn-primary btn-big' : 'btn-big';
+  rb.querySelector('kbd').hidden = !rec;
+  rb.hidden = !rec && !raw && !running;
+  text('recommend-label', rec ? '托管：' + rec.label : raw ? '建议：' + raw.label : running ? '托管运行中…' : '没有推荐，请手动操作');
+  text('recommend-reason', rec ? (rec.reason || '') + '。也可以自己用键盘做。' : raw ? (raw.reason || '') : '');
+  for (const b of document.querySelectorAll('#assist-card [data-assist]')) b.classList.toggle('recommended', !!rec && assistMatches(b.dataset.assist, b.dataset.align || null, rec));
+}
+function requestAssist(kind, params, label){
+  const rec = UI.recommend;
+  if (!rec || assistMatches(kind, params.align || null, rec)){ UI.armed = null; startAssist(kind, params); return; }
+  const sig = kind + ':' + (params.align || '');
+  if (UI.armed && UI.armed.sig === sig && Date.now() - UI.armed.at < 3000){ UI.armed = null; renderArmed(); startAssist(kind, params); return; }
+  UI.armed = {sig, at:Date.now()}; renderArmed();
+  toast('现在推荐的是「' + rec.label + '」。确定要' + label + '吗？3 秒内再按一次确认。');
+}
+function renderArmed(){ const live = UI.armed && Date.now() - UI.armed.at < 3000; for (const b of document.querySelectorAll('#assist-card [data-assist]')) b.classList.toggle('armed', !!live && UI.armed.sig === b.dataset.assist + ':' + (b.dataset.align || '')); }
+
+/* ---------------- 侧视与地图 ---------------- */
+function syncView(status){
+  const view = status.view || {}, objects = status.guidance?.objects || [], selector = $('side-object');
+  const sig = objects.map(o => o.name + ':' + o.display_name).join('|');
+  if (selector.dataset.signature !== sig){ selector.replaceChildren(new Option('自动跟随', '')); for (const o of objects) selector.add(new Option(shortName(o.display_name || o.asset || o.name), o.name)); selector.dataset.signature = sig; }
+  if (document.activeElement !== selector) selector.value = view.target || '';
+  if (document.activeElement !== $('side-zoom')) $('side-zoom').value = view.zoom || 1;
+  $('side-enabled').checked = view.enabled !== false; $('side-fixed').checked = !!view.frozen; $('side-direction').value = view.side || 'left';
+  const empty = $('side-wrap').querySelector('.view-empty');
+  if (view.enabled === false){ $('camera-side').removeAttribute('src'); $('side-wrap').classList.remove('has-image'); empty.textContent = '侧视已关闭'; }
+  else empty.textContent = '等待画面';
+}
+function sendView(){ send('view', {view:{enabled:$('side-enabled').checked, side:$('side-direction').value, zoom:Number($('side-zoom').value), frozen:$('side-fixed').checked, target:$('side-object').value || null}}); }
+function xy(v){ if (Array.isArray(v) && finite(v[0]) && finite(v[1])) return v.slice(0, 2); if (v && typeof v === 'object') return xy(v.xy || v.position || v.pos); return null; }
+function canvasCtx(canvas){
+  const rect = canvas.getBoundingClientRect(); const w = Math.max(1, rect.width), h = Math.max(1, rect.height), dpr = window.devicePixelRatio || 1;
+  if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)){ canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
+  const ctx = canvas.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h); return {ctx, w, h};
+}
+function drawMap(){
+  if ($('workspace').hidden) return;
+  const {ctx, w, h} = canvasCtx($('minimap')), map = UI.frameMap || UI.map; if (!map) return;
+  const objects = (map.objects || []).map(o => ({...o, point:xy(o)})).filter(o => o.point), robot = xy(map.robot);
+  const task = map.requested_action || {}, guided = UI.studyMode !== 'unguided';
+  const selected = guided ? objects.find(o => o.name === (map.target_object || task.obj)) : null;
+  const planned = guided ? (map.planned_path || []).map(xy).filter(Boolean) : [];
+  const full = map.bounds || [-5, -5, 5, 5]; let [minx, miny, maxx, maxy] = full;
+  if (UI.localMap && robot) [minx, miny, maxx, maxy] = [robot[0] - 1.5, robot[1] - 1.5, robot[0] + 1.5, robot[1] + 1.5];
+  const scale = Math.min(w / (maxx - minx), h / (maxy - miny)), ox = (w - (maxx - minx) * scale) / 2, oy = (h - (maxy - miny) * scale) / 2;
+  const p = v => [ox + (v[0] - minx) * scale, h - oy - (v[1] - miny) * scale];
+  ctx.save(); ctx.beginPath(); ctx.rect(ox, oy, (maxx - minx) * scale, (maxy - miny) * scale); ctx.clip();
+  if (UI.topImage){ const pos = p([full[0], full[3]]); ctx.drawImage(UI.topImage, pos[0], pos[1], (full[2] - full[0]) * scale, (full[3] - full[1]) * scale); }
+  ctx.font = '12px system-ui';
+  if (planned.length){ ctx.strokeStyle = '#72b9ff'; ctx.lineWidth = 3; ctx.setLineDash([7, 5]); ctx.beginPath(); if (robot) ctx.moveTo(...p(robot)); planned.forEach((v, i) => i || robot ? ctx.lineTo(...p(v)) : ctx.moveTo(...p(v))); ctx.stroke(); ctx.setLineDash([]); }
+  // Only current-task labels, with collision-free label placement.
+  const labels = [];
+  function marker(point, label, color, shape='circle'){
+    if (!point) return; const [x, y] = p(point); if (x < ox || x > w - ox || y < oy || y > h - oy) return;
+    ctx.strokeStyle = color; ctx.lineWidth = 3; ctx.beginPath(); if (shape === 'square') ctx.rect(x - 7, y - 7, 14, 14); else ctx.arc(x, y, 8, 0, Math.PI * 2); ctx.stroke();
+    const tw = Math.min(w - 12, ctx.measureText(label).width + 12), th = 22;
+    for (const [dx, dy] of [[12, -26], [12, 12], [-tw - 12, -26], [-tw - 12, 12], [12, -52], [12, 38]]){
+      const lx = Math.max(3, Math.min(w - tw - 3, x + dx)), ly = Math.max(3, Math.min(h - th - 3, y + dy));
+      if (labels.some(r => lx < r[0] + r[2] + 4 && lx + tw + 4 > r[0] && ly < r[1] + r[3] + 4 && ly + th + 4 > r[1])) continue;
+      labels.push([lx, ly, tw, th]); ctx.fillStyle = '#0b162beb'; ctx.fillRect(lx, ly, tw, th); ctx.fillStyle = color; ctx.fillText(label, lx + 6, ly + 15, tw - 12); break;
+    }
+  }
+  if (selected) marker(selected.point, shortName(selected.display_name || selected.name), '#ffd578');
+  if (guided && map.stage_target) marker(xy(map.stage_target), '暂存落点', '#d0a8ff', 'square');
+  if (guided && map.target) marker(xy(map.target), '站位（机器人停这里）', '#83c4ff', 'square');
+  const mate = objects.find(o => o.name === task.stage_neighbor); if (guided && mate) marker(mate.point, '靠近：' + shortName(mate.display_name || mate.name), '#b9f2b3');
+  if (robot){ const [x, y] = p(robot); ctx.save(); ctx.translate(x, y); ctx.rotate(-(map.robot.yaw || 0)); ctx.fillStyle = '#72b9ff'; ctx.beginPath(); ctx.moveTo(11, 0); ctx.lineTo(-7, -7); ctx.lineTo(-4, 0); ctx.lineTo(-7, 7); ctx.closePath(); ctx.fill(); ctx.restore(); }
+  ctx.restore();
+  text('map-note', UI.localMap ? '机器人附近 3 米；目标可能在画外。' : '');
+}
+
+/* ---------------- 质量曲线与离线评分（高级工具） ---------------- */
+function buildCharts(){
+  for (const [key, label, unit] of QUALITY){
+    const cell = document.createElement('div'); cell.className = 'quality-cell';
+    const title = document.createElement('small'); title.textContent = label + (unit ? ' (' + unit + ')' : '');
+    const value = document.createElement('strong'); value.id = 'quality-' + key; value.textContent = '未知';
+    const canvas = document.createElement('canvas'); canvas.id = 'qchart-' + key;
+    cell.append(title, value, canvas); $('quality-grid').append(cell);
+  }
+}
+function scalar(value){ if (finite(value)) return value; if (value && typeof value === 'object') for (const key of ['current', 'value', 'score', 'raw']) if (finite(value[key])) return value[key]; return null; }
+function recordScores(g, status){
+  const id = status.branch_id || 'root';
+  if (!UI.history.has(id)){ const branch = status.branches?.find(b => b.id === id); UI.history.set(id, (UI.history.get(branch?.parent) || []).filter(p => p.step <= Number(branch?.root_step || 0)).map(p => ({...p}))); }
+  const history = UI.history.get(id), q = g.quality || {};
+  const point = {step:Number(status.step || 0), ...Object.fromEntries(QUALITY.map(([key]) => ['q_' + key, scalar(q[key])]))};
+  const last = history[history.length - 1];
+  if (last && point.step < last.step) return;
+  if (last && point.step === last.step) history[history.length - 1] = point; else history.push(point);
+  if (history.length > 16000) history.splice(0, history.length - 16000);
+}
+function chart(canvas, history, key){
+  const {ctx, w, h} = canvasCtx(canvas); const points = history.filter(p => finite(p[key]));
+  ctx.font = '10px system-ui'; ctx.fillStyle = '#7e91a9'; if (!points.length){ ctx.fillText('尚无数据', 6, h / 2 + 3); return; }
+  const vals = points.map(p => p[key]), lo = Math.min(0, ...vals), hi = Math.max(...vals, lo + .01), start = points[0].step, end = Math.max(start + 1, points[points.length - 1].step);
+  ctx.strokeStyle = '#f2b765'; ctx.lineWidth = 1.5; ctx.beginPath();
+  points.forEach((pt, i) => { const x = (pt.step - start) / (end - start) * w, y = 2 + (hi - pt[key]) / (hi - lo) * (h - 4); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
+}
+function renderScores(g, status){
+  if (!$('advanced-dialog').open) return;
+  const q = g.quality || {}, history = (UI.history.get(status.branch_id || 'root') || []).filter(p => p.step <= Number(status.step || 0));
+  for (const [key] of QUALITY){ text('quality-' + key, fmt(scalar(q[key]))); chart($('qchart-' + key), history, 'q_' + key); }
+  pill('quality-status', q.normal_behavior === false ? '有异常（仅标注）' : q.automatic_pass === true ? '自动检查通过' : '待核验', q.normal_behavior === false ? 'warn' : q.automatic_pass === true ? 'ok' : '');
+}
+function offlineScore(job, announce=true){
+  const id = job.job_id || job.id; if (!id) return;
+  const prior = UI.offlineScores.get(id); UI.offlineScores.set(id, {...prior, ...job});
+  const names = {pending:'等待离线计算', running:'离线计算中', completed:'离线计算完成', partial:'部分可用', timeout:'计算超时', failed:'计算失败', disabled:'未启用', deferred:'已延期', ownership_unknown:'归属待核查'};
+  if (announce && prior?.status !== job.status) log('保存分支 ' + id + '：' + (names[job.status] || job.status));
+  const panel = $('offline-scores'); panel.replaceChildren(); panel.classList.remove('hidden');
+  for (const row of [...UI.offlineScores.values()].slice(-8)){ const line = document.createElement('div'); line.textContent = row.job_id + ' · ' + (names[row.status] || row.status || '等待'); panel.append(line); }
+}
+
+/* ---------------- 结束、放弃、拒绝 ---------------- */
+function openFinish(){
+  if (!controllable()) return;
+  releaseKeys(true, 'close_confirmation');
+  const objects = UI.status?.guidance?.objects || [], home = objects.filter(o => o.is_home === true).length;
+  const all = objects.length > 0 && home === objects.length;
+  text('finish-title', all ? '全部归位，保存并结束？' : '还有 ' + (objects.length - home) + ' 件没归位，确定结束？');
+  text('finish-text', all ? '将保存您当前所在的分支（' + UI.status.branch_id + '，' + UI.status.step + ' 步）作为本条数据。'
+    : '现在结束会保存当前分支，但它不算成功，场景会退回给别人。只是做错了的话，建议回退重来；布局本身有问题的话，请改用「放弃 / 布局有问题」。');
+  $('finish-yes').className = all ? 'btn-go' : 'btn-danger';
+  $('finish-dialog').showModal();
+}
+function submitClose(kind){
+  releaseKeys(true, 'operator_close');
+  if (!send('close')){ toast('提交失败：连接已断开，请重新接管后再试。'); return false; }
+  UI.endKind = kind; UI.closing = true; UI.busy = true;
+  log('请求结束会话：保存当前分支，其他分支保留动作与检查点。');
+  UI.closePollTimer = setTimeout(waitForClose, 2000); showEnd(); updateButtons(); return true;
+}
+function backToLobby(){
+  disconnect(); clearTimeout(UI.closePollTimer); UI.session = null; UI.status = null; UI.closing = false;
+  const chip = $('session-chip'); chip.textContent = '未进入会话'; chip.className = 'muted';
+  showScreen('start'); renderTop(); return refreshLobby();
+}
+
+/* ---------------- 事件绑定 ---------------- */
+function isTyping(target){ return !!target?.closest('textarea,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]),[contenteditable="true"]'); }
+// Pointer changes must hand keyboard control back; text entry keeps its focus.
+document.addEventListener('change', event => { if (event.target.matches('select,input[type=checkbox],input[type=radio],input[type=range]')) event.target.blur(); });
+document.addEventListener('pointerup', event => { if (event.target.matches('input[type=range]')) event.target.blur(); });
+// A clicked button must not keep focus, or Space/Enter would press it again instead of reaching the robot.
+document.addEventListener('click', event => { const b = event.target.closest('button'); if (b && !b.closest('dialog')) b.blur(); });
+function controlKeys(){ return new Set(UI.channels.flatMap(c => [...keys(c, 'positive'), ...keys(c, 'negative')]).concat(['Shift', 'Tab', 'g', '.'])); }
+function modalOpen(){ return [...document.querySelectorAll('dialog')].some(d => d.open && d.id !== 'advanced-dialog'); }
+document.addEventListener('keydown', event => {
+  if (isTyping(event.target) || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.key === '?' && !modalOpen()){ event.preventDefault(); $('help-dialog').showModal(); return; }
+  if ($('workspace').hidden || modalOpen()) return;
+  const key = normKey(event.key);
+  if (key === 'p' && UI.role === 'control' && UI.socket?.readyState === WebSocket.OPEN){ event.preventDefault(); releaseKeys(true, 'keyboard_pause'); return; }
+  if (key === ' ' && UI.role === 'control'){
+    event.preventDefault(); if (event.repeat) return;
+    if (UI.status?.assist) cancelAssist(); else if (UI.status?.paused) resume(); else releaseKeys(true, 'keyboard_pause');
+    return;
+  }
+  if (!controllable() || !controlKeys().has(key)) return;
+  event.preventDefault(); if (event.repeat) return;
+  if (key === 'Tab'){ setControlMode(UI.mode === 'arm' ? 'base' : 'arm'); return; }
+  if (key === '.'){ performStep(1, true); return; }
+  if (key !== 'Shift'){
+    if (UI.status.finished){ toast('本条已结束：请保存，或回退后再操作。'); return; }
+    // Motion and gripper keys continue a paused run, except while stepping in the TAS window.
+    if (UI.status.paused && !$('advanced-dialog').open) send('resume', {speed:Number($('speed').value)});
+  }
+  if (key === 'g'){ toggleGrip(); return; }
+  if (key === 't' && UI.channels.some(isArmSelect)){ toggleArm(); return; }
+  UI.down.add(key); sendAction();
+});
+document.addEventListener('keyup', event => { const key = normKey(event.key); if (UI.down.delete(key)){ if (!isTyping(event.target)) event.preventDefault(); sendAction(); } });
+document.addEventListener('focusin', event => { if (isTyping(event.target)) releaseKeys(false); });
+window.addEventListener('blur', () => releaseKeys(!UI.status?.assist, 'browser_blur'));
+document.addEventListener('visibilitychange', () => { if (document.hidden) releaseKeys(!UI.status?.assist, 'tab_hidden'); });
+window.addEventListener('pagehide', () => { releaseKeys(true, 'pagehide'); UI.socket?.close(); });
+document.addEventListener('keydown', event => {
+  if (isTyping(event.target) || event.ctrlKey || event.metaKey || event.altKey || event.repeat || $('workspace').hidden || modalOpen() || $('advanced-dialog').open) return;
+  const key = normKey(event.key);
+  if (key === 'Escape' && UI.status?.assist){ event.preventDefault(); cancelAssist(); return; }
+  if (key === 'Enter' && UI.recommend && !UI.status?.assist && controllable()){ event.preventDefault(); event.stopImmediatePropagation(); startAssist(UI.recommend.kind, UI.recommend.params || {}); return; }
+  if (key === 'c'){ event.preventDefault(); saveKeypoint(); return; }
+  const hit = ASSIST_KEYS[key]; if (!hit) return;
+  event.preventDefault(); event.stopImmediatePropagation(); if (UI.status?.assist) return; requestAssist(hit[0], hit[1], hit[2]);
+}, true);
+
+for (const b of document.querySelectorAll('#assist-card [data-assist]')) b.onclick = () => { const params = {}; if (b.dataset.align) params.align = b.dataset.align; requestAssist(b.dataset.assist, params, b.textContent.replace(/[A-Z]$/, '').trim()); };
+$('recommend').onclick = () => { const rec = UI.recommend; if (rec) startAssist(rec.kind, rec.params || {}); };
+$('assist-cancel').onclick = cancelAssist;
+$('auto-chain').onchange = () => { localStorage.setItem('pamm_auto_chain', $('auto-chain').checked ? '1' : '0'); sendAutoChain(); };
+$('home-pause').onchange = () => { localStorage.setItem('pamm_home_pause', $('home-pause').checked ? '1' : '0'); sendHomePause(); };
+$('enter-lobby').onclick = () => { localStorage.setItem('pamm_nickname', $('nickname').value.trim()); refreshLobby(); };
+for (const id of ['token', 'nickname']) $(id).addEventListener('keydown', e => { if (e.key === 'Enter') $('enter-lobby').click(); });
+$('nickname').addEventListener('change', renderSessions);
+$('claim-next').onclick = () => claimNext();
+$('claim-chosen').onclick = () => claim($('request-select').value);
+$('request-select').onchange = updateLobbyButtons;
+$('mode-arm').onclick = () => setControlMode('arm'); $('mode-base').onclick = () => setControlMode('base');
+for (const value of ['fine', 'coarse']) $('precision-' + value).onclick = () => { UI.precision = value; for (const other of ['fine', 'coarse']) $('precision-' + other).classList.toggle('on', other === value); sendAction(true); };
+$('gripper').onclick = () => { if (UI.status?.paused && !UI.status.finished) send('resume', {speed:Number($('speed').value)}); toggleGrip(); };
+$('pause').onclick = () => releaseKeys(true, 'operator_pause');
+$('resume').onclick = resume;
+$('speed').onchange = () => { if (controllable() && !UI.status.paused) send('resume', {speed:Number($('speed').value)}); };
+$('tas-from-keys').onclick = () => { UI.tas = keyboardAction(); renderTasValues(); };
+$('tas-neutral').onclick = () => { UI.tas = motionNeutral(); renderTasValues(); };
+$('tas-one').onclick = () => performStep(1); $('tas-run').onclick = () => performStep(Number($('tas-count').value));
+$('seek').oninput = () => selectStep(Number($('seek').value), $('seek-snap').checked);
+$('seek-exact').onchange = () => selectStep(Number($('seek-exact').value), false);
+for (const [id, delta] of [['seek-m10', -10], ['seek-m1', -1], ['seek-p1', 1], ['seek-p10', 10]]) $(id).onclick = () => selectStep(Number($('seek').value) + delta, false);
+$('branch-select').onchange = () => { UI.seekDirty = true; UI.selectedBranch = $('branch-select').value; updateBranches(UI.status); selectStep(Math.min(Number($('seek').value), Number($('seek').max)), false); };
+$('key-prev').onclick = () => { const pos = Number($('seek').value), points = keypoints().filter(p => p.step < pos); selectStep(points.length ? points[points.length - 1].step : 0, false); };
+$('key-next').onclick = () => { const next = keypoints().find(p => p.step > Number($('seek').value)); if (next) selectStep(next.step, false); };
+$('seek-apply').onclick = applySeek;
+function saveKeypoint(){
+  if (!controllable()){ toast('现在不能保存关键点，请稍候'); return; }
+  if (send('checkpoint')){ toast('📌 已保存关键点：第 ' + UI.status.step + ' 步。之后可在「回退重来」里用关键点按钮跳回这里。'); log('保存关键点：' + UI.status.branch_id + ' 第 ' + UI.status.step + ' 步'); }
+}
+$('checkpoint').onclick = saveKeypoint;
+$('alert-rewind').onclick = () => {
+  const n = UI.status?.operator_feedback?.recovery_step; if (n == null || !controllable()) return;
+  UI.selectedBranch = UI.status.branch_id; $('branch-select').value = UI.status.branch_id; selectStep(n, false); applySeek();
+};
+for (const id of ['side-enabled', 'side-direction', 'side-object', 'side-zoom', 'side-fixed']) $(id).onchange = sendView;
+for (const local of [false, true]) $(local ? 'map-local' : 'map-full').onclick = () => { UI.localMap = local; $('map-local').classList.toggle('on', local); $('map-full').classList.toggle('on', !local); drawMap(); };
+$('replan').onclick = () => { const reason = $('replan-reason').value.trim(); if (!reason){ toast('请写重新规划的原因'); $('replan-reason').focus(); return; } send('replan', {reason}); log('请求重新规划：' + reason); };
+$('export').onclick = () => { releaseKeys(true, 'export'); send('export', {branch_id:UI.status.branch_id}); UI.busy = true; text('export-result', '正在保存，请等待服务器确认…'); $('export-result').classList.remove('hidden'); updateButtons(); };
+$('finish').onclick = openFinish;
+$('handoff').onclick = openHandoff;
+$('handoff-no').onclick = () => $('handoff-dialog').close();
+$('handoff-yes').onclick = () => { $('handoff-dialog').close(); doHandoff(); };
+$('finish-no').onclick = () => $('finish-dialog').close();
+$('finish-yes').onclick = () => { if (!controllable()) return; $('finish-dialog').close(); submitClose('finish'); };
+$('quit').onclick = () => { releaseKeys(true, 'abandon_confirmation'); $('reject-box').hidden = true; $('quit-dialog').showModal(); };
+$('quit-no').onclick = () => $('quit-dialog').close();
+$('quit-practice').onclick = () => { if (!controllable()) return; send('abandon'); $('quit-dialog').close(); toast('已标记为不进入正式数据，可以继续练习。练完请点「放弃并结束」。'); };
+$('quit-abandon-close').onclick = () => { if (!controllable()) return; send('abandon'); $('quit-dialog').close(); submitClose('abandon'); };
+$('quit-reject').onclick = () => { $('reject-box').hidden = false; $('reject-reason').focus(); };
+$('reject-yes').onclick = () => {
+  const reason = $('reject-reason').value.trim(); if (!reason){ toast('请写明拒绝原因'); $('reject-reason').focus(); return; }
+  if (!controllable()) return;
+  if (!send('reject_layout', {reason})){ toast('提交失败：连接已断开，请重新接管后重试。'); return; }
+  $('quit-dialog').close(); UI.endKind = 'reject'; UI.closing = true; UI.busy = true;
+  UI.closePollTimer = setTimeout(waitForClose, 2000); showEnd(); updateButtons();
+};
+$('end-lobby').onclick = () => { $('end-dialog').close(); backToLobby(); };
+$('end-next').onclick = async () => { $('end-dialog').close(); await backToLobby(); claimNext(); };
+$('open-help').onclick = () => $('help-dialog').showModal();
+$('open-advanced').onclick = () => { releaseKeys(false); $('advanced-dialog').showModal(); if (UI.status) renderScores(UI.status.guidance || {}, UI.status); };
+$('to-lobby').onclick = () => { if (UI.role === 'control' && !UI.status?.closed && !confirm('回到大厅会暂停并断开当前会话。会话会保留并继续占着一个席位，可以在“我的会话”里继续。不做了请改用右下角「放弃 / 布局有问题…」→「放弃并结束」。确定回到大厅吗？')) return; backToLobby(); };
+$('reconnect').onclick = () => connect(UI.session, 'control');
+$('preview-fps').onchange = () => { if (UI.session && UI.socket?.readyState === WebSocket.OPEN) connectPreview(UI.session); };
+
+setInterval(() => {
+  const open = UI.socket?.readyState === WebSocket.OPEN, now = Date.now();
+  // Scene loading sends little traffic and no pongs (heartbeats need control): nothing to judge yet.
+  const loading = !UI.status || UI.status.initializing || UI.status.loading;
+  if (open) send('heartbeat', {}, false);
+  if (open && loading) showTransport('');
+  if (open && !loading){
+    const lag = (now - (UI.role === 'control' ? (UI.lastPong || UI.lastMessage) : UI.lastMessage)) / 1000, age = (now - (UI.lastStatus || UI.lastMessage)) / 1000;
+    if (lag > 4 || UI.status?.busy || UI.seekTarget || age > 3){
+      const io = UI.status?.recording_io;
+      const label = lag > 4 ? '网络响应延迟 ' + Math.floor(lag) + ' 秒，正在等待恢复。'
+        : UI.status?.busy_reason === 'storage_backlog' ? '正在等待数据写入存储，完成后自动恢复。'
+        : UI.seekTarget ? '正在回到所选时间点，请稍候。'
+        : UI.status?.busy ? '正在' + (BUSY_REASONS[UI.status.busy_reason] || '处理') + '，请稍候。' : '画面状态更新延迟，已暂停输入。';
+      showTransport(label + (io?.pending_writes ? '（待落盘 ' + io.pending_writes + ' 项）' : ''));
+      // A running assist does not depend on this page; the server's lease expiry stops it if the link is really gone.
+      if ((lag > 4 || age > 3) && UI.role === 'control' && !UI.timeoutPaused){ UI.timeoutPaused = true; releaseKeys(!UI.status?.assist, 'transport_wait'); }
+      if (lag > 15 && !UI.closing) UI.socket.close();
+    } else showTransport('');
+  }
+  if (UI.lastFrame){ const age = (now - UI.lastFrame) / 1000; text('frame-age', age < 2 ? '画面实时' : Math.floor(age) + ' 秒未更新画面'); }
+  renderArmed();
+}, 500);
+setInterval(() => { if (!$('start-screen').hidden && !$('lobby').hidden && $('token').value.trim() && !UI.creating) refreshLobby(); }, 10000);
+window.addEventListener('resize', drawMap);
+
+$('nickname').value = localStorage.getItem('pamm_nickname') || '';
+buildCharts(); renderKeys(); showScreen('start'); renderTop(); updateButtons();
+if (!localStorage.getItem('pamm_help_r25')){ localStorage.setItem('pamm_help_r25', '1'); $('help-dialog').showModal(); }
+</script>
+</body>
+</html>

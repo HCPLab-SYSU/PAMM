@@ -1,0 +1,56 @@
+name: pamm_smolvla_mix_harness40_spl_ne
+dataset:
+  name: pamm
+  split: test
+environment:
+  url: http://127.0.0.1:5976
+vla:
+  url: http://127.0.0.1:5975
+planner:
+  runtime: codex
+  model: gpt-6-astra
+  effort: high
+  max_turns: 1000
+  episode_timeout_s: 21600
+harness:
+  review_every: 16
+task:
+  instruction: ''
+  preference: ''
+evaluation:
+  planner_proxy_url: null
+  codex_bin: codex
+  catalog_selection: all
+  catalogs:
+    - ../benchmark/suites/agent40.json
+  metrics: true
+  spl: true
+  ne: true
+  export: true
+  spl_cache: .cache/spl
+  eval_root: ../benchmark
+  sim_python: python
+  sim_env: ''
+  policy_env: ''
+  policy_python: python
+  checkpoint: models/smolvla
+  policy_config: smolvla
+  chunk: 10
+  seed: 42
+  gpu: 0
+  min_free_gpu_mib: 16384
+  max_gpu_utilization: 100
+  video: true
+  max_attempts: 3
+  excluded_gpus_file: null
+output:
+  dir: outputs/pamm_smolvla_harness40
+action_review:
+  enabled: false
+  base_url: ''
+  model: ''
+  api_key_env: PAMM_REVIEW_API_KEY
+  proxy_url: null
+  timeout_s: 30
+  max_delta: 0.15
+  max_rotation_delta: 0.50

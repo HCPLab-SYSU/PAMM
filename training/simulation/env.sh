@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+PI05_CODE_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export PI05_RUN_ROOT="${PI05_RUN_ROOT:-$PI05_CODE_ROOT}"
+export PI05_OPENPI_ROOT="${PI05_OPENPI_ROOT:-$PI05_CODE_ROOT/../vendor/openpi}"
+export PI05_STORAGE_ROOT="${PI05_STORAGE_ROOT:-$PI05_RUN_ROOT/storage}"
+export PI05_DATA_ROOT="${PI05_DATA_ROOT:-$PI05_RUN_ROOT/data}"
+export PI05_INITIAL_PARAMS="${PI05_INITIAL_PARAMS:-$PI05_RUN_ROOT/weights/pi05_base/params}"
+export PYTHONPATH="$PI05_CODE_ROOT/..:$PI05_CODE_ROOT/tools:$PI05_OPENPI_ROOT/src:$PI05_OPENPI_ROOT/scripts:$PI05_OPENPI_ROOT/packages/openpi-client/src${PYTHONPATH:+:$PYTHONPATH}"
+export HF_LEROBOT_HOME="$PI05_DATA_ROOT"
+export HF_HOME="${HF_HOME:-$PI05_RUN_ROOT/cache/huggingface}"
+export HF_DATASETS_CACHE="${HF_DATASETS_CACHE:-$PI05_RUN_ROOT/cache/datasets}"
+export OPENPI_DATA_HOME="${OPENPI_DATA_HOME:-$PI05_RUN_ROOT/cache/openpi}"
+export XLA_PYTHON_CLIENT_PREALLOCATE=false
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-4}"
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-4}"
+export WANDB_MODE=disabled

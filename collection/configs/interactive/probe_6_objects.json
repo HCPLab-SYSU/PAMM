@@ -1,0 +1,106 @@
+{
+  "seeds": {
+    "env_seed": 365814,
+    "object_seed": 200004200,
+    "object_aug_seed": null,
+    "robot_aug_seed": null
+  },
+  "episode": {
+    "conflict_cell": "FxC",
+    "episode_id": "interactive_difficulty_6_interface_probe",
+    "fingerprint": {
+      "structural_extent": {
+        "n_zones": 3
+      }
+    },
+    "n_objs": 6,
+    "objects": [
+      {
+        "asset": "reamer",
+        "asset_variant": "lightwheel/reamer/Reamer004/model.xml",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "name": "o0",
+        "zone": 0
+      },
+      {
+        "asset": "peeler",
+        "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "name": "o1",
+        "zone": 2
+      },
+      {
+        "asset": "lemon_wedge",
+        "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+        "group": "food",
+        "home": "tray",
+        "home_zone": 1,
+        "name": "o2",
+        "zone": 2
+      },
+      {
+        "asset": "juice",
+        "asset_variant": "lightwheel/juice/Juice007/model.xml",
+        "group": "drink",
+        "home": "tray",
+        "home_zone": 1,
+        "name": "o3",
+        "zone": 2
+      },
+      {
+        "asset": "peeler",
+        "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "name": "o4",
+        "zone": 0
+      },
+      {
+        "asset": "peeler",
+        "asset_variant": "lightwheel/peeler/Peeler002/model.xml",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "name": "o5",
+        "zone": 2
+      }
+    ],
+    "scene_conflict_pair": [
+      "F",
+      "C"
+    ],
+    "initial_relations": [
+      {
+        "objects": [
+          "o2",
+          "o3"
+        ],
+        "max_distance": 0.245
+      },
+      {
+        "objects": [
+          "o0",
+          "o2"
+        ],
+        "min_distance": 0.6
+      },
+      {
+        "objects": [
+          "o0",
+          "o1"
+        ],
+        "min_distance": 0.6
+      }
+    ]
+  },
+  "n_tidy": 6,
+  "target": "F",
+  "schema": "mm-interactive-config/1",
+  "max_steps": 14000,
+  "guidance": true
+}

@@ -1,0 +1,81 @@
+{
+  "seeds": {
+    "env_seed": 704004,
+    "object_seed": 5201,
+    "object_aug_seed": null,
+    "robot_aug_seed": null
+  },
+  "episode": {
+    "conflict_cell": "FxS",
+    "episode_id": "interactive_no_assist_room_b",
+    "fingerprint": {
+      "structural_extent": {
+        "n_zones": 3
+      }
+    },
+    "n_objs": 4,
+    "objects": [
+      {
+        "name": "o0",
+        "asset": "lemon_wedge",
+        "group": "food",
+        "home": "tray",
+        "home_zone": 1,
+        "zone": 0,
+        "asset_variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml"
+      },
+      {
+        "name": "o1",
+        "asset": "reamer",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "zone": 2,
+        "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+      },
+      {
+        "name": "o2",
+        "asset": "reamer",
+        "group": "utensil",
+        "home": "drawer",
+        "home_zone": 1,
+        "zone": 0,
+        "asset_variant": "lightwheel/reamer/Reamer004/model.xml"
+      },
+      {
+        "name": "o3",
+        "asset": "soap_dispenser",
+        "group": "cleaner",
+        "home": "sink",
+        "home_zone": 1,
+        "zone": 2,
+        "asset_variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml"
+      }
+    ],
+    "scene_conflict_pair": [
+      "F",
+      "S"
+    ],
+    "initial_relations": [
+      {
+        "objects": [
+          "o1",
+          "o3"
+        ],
+        "max_distance": 0.32
+      },
+      {
+        "objects": [
+          "o1",
+          "o2"
+        ],
+        "min_distance": 0.6
+      }
+    ]
+  },
+  "n_tidy": 4,
+  "target": "F",
+  "schema": "mm-interactive-config/1",
+  "max_steps": 14000,
+  "guidance": true
+}

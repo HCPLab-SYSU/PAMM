@@ -1,0 +1,8 @@
+{
+  "schema": "mm-task-asset-exclusions/1",
+  "variants": {
+    "lightwheel/reamer/Reamer010/model.xml": {
+      "reason": "Open fingers remain hooked in collision meshes after attachment release"
+    }
+  }
+}
