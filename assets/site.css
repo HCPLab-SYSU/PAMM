@@ -991,6 +991,14 @@ h3 {
   gap: 12px;
 }
 
+.metric-cards.stacked {
+  grid-template-columns: 1fr;
+}
+
+.metric-cards.stacked .metric-card {
+  padding: 16px 18px;
+}
+
 .metric-card {
   padding: 18px;
   border-radius: var(--radius-md);
@@ -999,7 +1007,9 @@ h3 {
 }
 
 .metric-card code {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font: 600 0.78rem/1 var(--mono);
   padding: 4px 8px;
   border-radius: 6px;
@@ -1535,8 +1545,9 @@ h3 {
 }
 
 sup { font-size: 0.68em; line-height: 0; }
+sub { font-size: 0.72em; line-height: 0; vertical-align: -0.22em; }
 
-.affiliations, .author-note, .release {
+.affiliations, .author-note {
   color: var(--muted);
   font-size: 0.92rem;
 }
@@ -1586,8 +1597,6 @@ sup { font-size: 0.68em; line-height: 0; }
 .res-text small { color: var(--muted); font: 400 0.8rem/1.3 var(--mono); margin-top: 2px; }
 .res-arrow { margin-left: auto; opacity: 0.45; transition: transform 0.18s ease, opacity 0.18s ease; }
 .resource-links a:hover .res-arrow { opacity: 1; transform: translate(2px, -2px); }
-
-.release { margin-top: 14px; font-size: 0.88rem; }
 
 .citation-card {
   margin-top: 30px;
