@@ -1,0 +1,46 @@
+name: pamm_pi05_mix_v2
+dataset:
+  name: pamm
+  split: test
+environment:
+  url: http://127.0.0.1:5976
+vla:
+  url: http://127.0.0.1:5975
+planner:
+  runtime: codex
+  model: gpt-6-astra
+  effort: high
+  max_turns: 1000
+  episode_timeout_s: 21600
+harness:
+  review_every: 16
+task:
+  instruction: ''
+  preference: ''
+evaluation:
+  planner_proxy_url: null
+  codex_bin: codex
+  eval_root: ../benchmark
+  sim_python: python
+  sim_env: ''
+  policy_env: ''
+  policy_python: python
+  checkpoint: models/pi05
+  policy_config: pi05_pamm_MIX
+  chunk: 10
+  seed: 42
+  gpu: 0
+  video: true
+  max_attempts: 3
+  excluded_gpus_file: null
+output:
+  dir: outputs/pamm
+action_review:
+  enabled: false
+  base_url: ''
+  model: ''
+  api_key_env: PAMM_REVIEW_API_KEY
+  proxy_url: null
+  timeout_s: 30
+  max_delta: 0.15
+  max_rotation_delta: 0.50

@@ -1,0 +1,47 @@
+name: PAMM checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e . pytest pyarrow
+      - run: python -m pytest -q benchmark/tests training/tests training/simulation/tools
+      - run: pamm-list --suite agent40
+  collection:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: collection
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y libegl1 libhidapi-dev
+      - run: bash deploy/prepare_sim.sh "$PWD/.deps"
+      - run: bash deploy/install_sim.sh "$PWD/.deps" "$PWD/.venv"
+      - run: .venv/bin/python -m pytest -q tests
+        env:
+          MUJOCO_GL: egl
+          PYOPENGL_PLATFORM: egl
+          PYNPUT_BACKEND: dummy
+          OMP_NUM_THREADS: "1"
+  harness:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: harness
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements-pamm.lock
+      - run: pip install -e . --no-deps
+      - run: python -m pytest -q tests

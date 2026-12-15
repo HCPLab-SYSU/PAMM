@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pamm-benchmark"
+version = "0.1.0"
+description = "Preference-aligned mobile manipulation in RoboCasa"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "gymnasium==0.29.1", "PyYAML", "imageio", "imageio-ffmpeg", "Pillow", "h5py", "mujoco==3.3.1"]
+
+[project.scripts]
+pamm-list = "pamm.suite:main"
+pamm-eval = "benchmark.scripts.eval_policy:main"
+pamm-score = "benchmark.scripts.score_eval_metrics:main"
+
+[tool.setuptools.package-dir]
+pamm = "collection/pamm"
+
+[tool.setuptools]
+packages = ["pamm", "pamm.robots", "pamm.envs", "collection", "collection.scripts", "collection.configs", "benchmark", "benchmark.scripts", "benchmark.suites"]
+
+[tool.setuptools.package-data]
+"collection.configs" = ["*.json", "interactive/*.json"]
+"benchmark.suites" = ["*.json"]
+"collection.scripts" = ["*.html"]

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pamm-harness"
+version = "0.3.0"
+description = "PAMM preference-guided policy evaluation"
+readme = "README.md"
+license = "Apache-2.0 AND MIT"
+license-files = ["LICENSE", "NOTICE", "pamm_harness/vla/LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.29.0,<2.0.0",
+    "openai-codex==0.147.0",
+    "tomli>=2; python_version < '3.11'",
+    "pillow>=10.0.0",
+    "numpy>=1.26,<3",
+    "pyyaml>=6.0",
+    "requests>=2.28.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pamm_harness*"]
+
+[tool.setuptools.package-data]
+"pamm_harness.vla" = ["LICENSE"]
+
+[project.scripts]
+pamm-harness = "pamm_harness.pamm:main"

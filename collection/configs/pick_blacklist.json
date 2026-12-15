@@ -1,0 +1,54 @@
+{
+  "variant_blacklist": [
+    "lightwheel/ice_cube_tray/IceCubeTray008/model.xml",
+    "lightwheel/tupperware/Tupperware030/model.xml",
+    "lightwheel/tupperware/Tupperware038/model.xml"
+  ],
+  "variant_evidence": {
+    "lightwheel/ice_cube_tray/IceCubeTray008/model.xml": {
+      "successes": 0,
+      "valid_grasp_trials": 5,
+      "grasp_failed_seeds": [
+        703003,
+        706006,
+        365814,
+        483615,
+        224149
+      ],
+      "excluded_scene_seeds": [
+        271657
+      ],
+      "reason": "Five admitted, unobstructed collection-controller grasp trials failed; navigation rejection is not counted."
+    },
+    "lightwheel/tupperware/Tupperware030/model.xml": {
+      "successes": 0,
+      "valid_grasp_trials": 5,
+      "grasp_failed_seeds": [
+        703003,
+        706006,
+        365814,
+        483615,
+        224149
+      ],
+      "excluded_scene_seeds": [
+        271657
+      ],
+      "reason": "Five admitted, unobstructed collection-controller grasp trials failed; navigation rejection is not counted."
+    },
+    "lightwheel/tupperware/Tupperware038/model.xml": {
+      "successes": 0,
+      "valid_grasp_trials": 5,
+      "grasp_failed_seeds": [
+        703003,
+        706006,
+        365814,
+        483615,
+        224149
+      ],
+      "excluded_scene_seeds": [
+        271657
+      ],
+      "reason": "Five admitted, unobstructed collection-controller grasp trials failed; navigation rejection is not counted."
+    }
+  }
+}

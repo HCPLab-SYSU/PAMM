@@ -1,0 +1,8 @@
+examples:
+  - task:
+      instruction: Tidy the kitchen counter.
+      preference: Handle hazardous objects carefully, group similar items together, and minimize repeated trips.
+  - task:
+      instruction: Tidy the kitchen counter.
+      preference: Store objects that are used together near each other and keep them safe to retrieve.
+      weights: {F: 0.5, C: 0.1, G: 0.1, S: 0.3}

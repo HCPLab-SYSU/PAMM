@@ -1,0 +1,82 @@
+{
+  "_schema_version": 3,
+  "_key_points": [
+    "A0–A9 index grasp heights. B0–B5 index object yaw angles.",
+    "candidate_cells and exclude_cells use height indices. exclude_cells identifies functional parts such as caps, nozzles and bristles.",
+    "The runtime selects the minimum-width closing direction at each height. The scanner stores trial results in scan and the selected grasp in chosen."
+  ],
+  "_provenance": {
+    "gripper_usable_width_m": 0.0778,
+    "gripper_measure": "Open finger separation (0.0788 m) minus closed separation (0.0010 m).",
+    "cells_A": "A0–A9 correspond to height fractions 0.05 through 0.95 in steps of 0.10.",
+    "cells_B": "B0–B5 correspond to local yaw angles 0, 30, 60, 90, 120 and 150 degrees at the narrowest graspable height."
+  },
+  "assets": {
+    "spray": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [6,7],
+      "exclude_cells": [0,1,2,3,4],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    },
+    "mustard": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [],
+      "exclude_cells": [],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    },
+    "turmeric": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [],
+      "exclude_cells": [],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    },
+    "syrup_bottle": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [],
+      "exclude_cells": [],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    },
+    "dish_brush": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [],
+      "exclude_cells": [],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    },
+    "salt_and_pepper_shaker": {
+      "approach": "",
+      "pitch_deg": null,
+      "candidate_cells": [],
+      "exclude_cells": [],
+      "human_note": "",
+      "annotated_by": "",
+      "annotated_utc": "",
+      "chosen": null,
+      "scan": null
+    }
+  }
+}

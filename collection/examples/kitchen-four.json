@@ -1,0 +1,19 @@
+{
+  "schema": "mm-interactive-config/1", "max_steps": 14000, "n_tidy": 4,
+  "target": "F", "guidance": true, "split": "train",
+  "seeds": {"env_seed": 9311029, "object_seed": 11029200, "object_aug_seed": null, "robot_aug_seed": 341905207},
+  "episode": {
+    "schema": "mm-human-episode/1", "episode_id": "human_CxS_4_11029200", "conflict_cell": "CxS", "scene_conflict_pair": ["C", "S"], "n_objs": 4,
+    "fingerprint": {"structural_extent": {"n_zones": 3}},
+    "objects": [
+      {"name":"o0","group":"utensil","home":"drawer","zone":2,"home_zone":1,"is_distractor":false,"asset":"tupperware","asset_variant":"lightwheel/tupperware/Tupperware040/model.xml"},
+      {"name":"o1","group":"utensil","home":"drawer","zone":2,"home_zone":1,"is_distractor":false,"asset":"peeler","asset_variant":"lightwheel/peeler/Peeler003/model.xml"},
+      {"name":"o2","group":"cleaner","home":"sink","zone":2,"home_zone":0,"is_distractor":false,"asset":"spray","asset_variant":"lightwheel/spray/Spray006/model.xml"},
+      {"name":"o3","group":"food","home":"tray","zone":0,"home_zone":2,"is_distractor":false,"asset":"kebab_skewer","asset_variant":"lightwheel/kebab_skewer/KebabSkewer005/model.xml"}
+    ],
+    "initial_relations": [{"objects":["o0","o2"],"max_distance":0.3,"reason":"clash_starts_close"}],
+    "composition_draw": 2, "opportunities": {"affinity_pairs":[["o0","o2"],["o0","o3"],["o1","o2"]],"hazard":["o1","o3"],"clash_pair":["o0","o2"]}
+  },
+  "expected_room_identity": "3f156d038734c45fd72b4e65bc1f774dff6c938851861fa2f8321f1c4e6e63ad",
+  "expected_initial_state_id": "42f0cba52eb32c9746e0ac46bedfc8d394923b5dc1413de746d9b039ae66c036"
+}

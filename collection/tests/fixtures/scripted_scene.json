@@ -1,0 +1,42 @@
+{
+  "episode_id": "FxC_shallow_0005",
+  "objects": [
+    {
+      "name": "o0",
+      "group": "utensil",
+      "home": "drawer",
+      "zone": 2,
+      "home_zone": 1,
+      "is_distractor": false
+    },
+    {
+      "name": "o1",
+      "group": "utensil",
+      "home": "drawer",
+      "zone": 0,
+      "home_zone": 1,
+      "is_distractor": false
+    },
+    {
+      "name": "o2",
+      "group": "spice",
+      "home": "drawer",
+      "zone": 0,
+      "home_zone": 1,
+      "is_distractor": false
+    },
+    {
+      "name": "o3",
+      "group": "utensil",
+      "home": "drawer",
+      "zone": 0,
+      "home_zone": 1,
+      "is_distractor": false
+    }
+  ],
+  "conflict_cell": "FxC",
+  "active_primitives": [
+    "C",
+    "F"
+  ]
+}

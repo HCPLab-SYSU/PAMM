@@ -1,0 +1,237 @@
+{
+  "schema": "mm-human-room-registry/v2",
+  "n_tidy": 6,
+  "goals": {
+    "train": 5,
+    "test": 5
+  },
+  "conflicts": [
+    "FxC",
+    "FxG",
+    "FxS",
+    "CxG",
+    "CxS",
+    "GxS"
+  ],
+  "tries_per_layout": 6,
+  "room_probe_budget": 6,
+  "spawn": "random",
+  "base_template": "configs/interactive/room_a.json",
+  "candidate_rooms": [
+    {
+      "id": "r9311004",
+      "env_seed": 9311004,
+      "split": "test"
+    },
+    {
+      "id": "r9311005",
+      "env_seed": 9311005,
+      "split": "test"
+    },
+    {
+      "id": "r9311003",
+      "env_seed": 9311003,
+      "split": "test"
+    },
+    {
+      "id": "r9311000",
+      "env_seed": 9311000,
+      "split": "test"
+    },
+    {
+      "id": "r9311007",
+      "env_seed": 9311007,
+      "split": "test"
+    },
+    {
+      "id": "r9311008",
+      "env_seed": 9311008,
+      "split": "test"
+    },
+    {
+      "id": "r9311009",
+      "env_seed": 9311009,
+      "split": "test"
+    },
+    {
+      "id": "r9311010",
+      "env_seed": 9311010,
+      "split": "test"
+    },
+    {
+      "id": "r9311011",
+      "env_seed": 9311011,
+      "split": "test"
+    },
+    {
+      "id": "r9311012",
+      "env_seed": 9311012,
+      "split": "test"
+    },
+    {
+      "id": "r9311013",
+      "env_seed": 9311013,
+      "split": "test"
+    },
+    {
+      "id": "r9311014",
+      "env_seed": 9311014,
+      "split": "test"
+    },
+    {
+      "id": "r9311015",
+      "env_seed": 9311015,
+      "split": "test"
+    },
+    {
+      "id": "r9311016",
+      "env_seed": 9311016,
+      "split": "test"
+    },
+    {
+      "id": "r9311017",
+      "env_seed": 9311017,
+      "split": "test"
+    },
+    {
+      "id": "r9311018",
+      "env_seed": 9311018,
+      "split": "test"
+    },
+    {
+      "id": "r9311019",
+      "env_seed": 9311019,
+      "split": "test"
+    },
+    {
+      "id": "r9311024",
+      "env_seed": 9311024,
+      "split": "train"
+    },
+    {
+      "id": "r9311026",
+      "env_seed": 9311026,
+      "split": "train"
+    },
+    {
+      "id": "r9311028",
+      "env_seed": 9311028,
+      "split": "train"
+    },
+    {
+      "id": "r9311048",
+      "env_seed": 9311048,
+      "split": "train"
+    },
+    {
+      "id": "r9311042",
+      "env_seed": 9311042,
+      "split": "train"
+    },
+    {
+      "id": "r9311023",
+      "env_seed": 9311023,
+      "split": "train"
+    },
+    {
+      "id": "r9311029",
+      "env_seed": 9311029,
+      "split": "train"
+    },
+    {
+      "id": "r9311043",
+      "env_seed": 9311043,
+      "split": "train"
+    },
+    {
+      "id": "r9311038",
+      "env_seed": 9311038,
+      "split": "train"
+    },
+    {
+      "id": "r9311031",
+      "env_seed": 9311031,
+      "split": "train"
+    },
+    {
+      "id": "r9311034",
+      "env_seed": 9311034,
+      "split": "train"
+    },
+    {
+      "id": "r9311022",
+      "env_seed": 9311022,
+      "split": "train"
+    },
+    {
+      "id": "r9311040",
+      "env_seed": 9311040,
+      "split": "train"
+    },
+    {
+      "id": "r9311030",
+      "env_seed": 9311030,
+      "split": "train"
+    },
+    {
+      "id": "r9311035",
+      "env_seed": 9311035,
+      "split": "train"
+    },
+    {
+      "id": "r9311045",
+      "env_seed": 9311045,
+      "split": "train"
+    },
+    {
+      "id": "r9311050",
+      "env_seed": 9311050,
+      "split": "train"
+    },
+    {
+      "id": "r9311041",
+      "env_seed": 9311041,
+      "split": "train"
+    },
+    {
+      "id": "r9311044",
+      "env_seed": 9311044,
+      "split": "train"
+    },
+    {
+      "id": "r9311032",
+      "env_seed": 9311032,
+      "split": "train"
+    }
+  ],
+  "test_exclusions": [
+    "18810da4014377fd4de1b462dfbf25a72c2ac2c9f7b3f93f25e4c805e6b62107",
+    "1feabb59c861f0304786074df029cd81b8fb307a6929ba0a318dbb076600064b",
+    "24d091809c816301ce811b01d32ce990f74fb9b228813e19dbefac0847636508",
+    "3e2762c0ff74505a14f191dbc177cb57aabc14c6890acc632db4673f99966de9",
+    "3e5c06a68bcb3b44ba3d0e50bd94f2dd61adb10e27a34740fe44cd86977a7d82",
+    "3f0fc9c914721a448cf9d6f9435dbc49301d4f2381d6bd8cac97ddd056af0ef9",
+    "407f14cf8e7a83471a806982b4b81f2f002a44b3e943ea02e063f317143156d8",
+    "469da83c689ed34738acf026a44dc696525a06575b487c59cdfa0ad3b8dbb220",
+    "4cece991721221bb5437aa2c72b3c6298d5a3dba7d81b64f2f2dfee299ca7e3b",
+    "4fe3f44e585a62543080c05ebdd9b39b02939be6fd3c375c737ebcf14476857b",
+    "5825578db2bcb4cd80cb0f742b5c56a91340b47c6a5dff526f3ce60ec709c065",
+    "6cf39aad7e18a5cea9c86615549b90bdfcd75b1ccee392e8c4dc486cdec35e40",
+    "76df8f629bf5c8368fd5e9d73eaabccb2a69f457f0b25f4c0917fbb4774fce52",
+    "7dbbd9c86f6e5f37035814b34b17d2c65d396e4baa2f74795c6a22e7f104f3d0",
+    "8457fb7086619170b7f992cc93d90d1c7c23e376c06388ef3a17606870fd0b2a",
+    "88b9229bad33c79e36a65857632a04e029154c51ae0733981b7894b865081d05",
+    "9ccca96b3177f442bd063f03eead54dad4693c344badd071181173a51083f0c2",
+    "a2f190e64d0715735ff3b1585cdd76a9eccee03f8c270791b6a00176ed490d69",
+    "b10e2d6058d561ee46bf936e100324facc5cd1f62e808369ba80b680633123ee",
+    "b3a8dbdf1caf5ec0ad5669aa475bd0d57d799119ee20ae4c26725339d6936e91",
+    "b5b988563e06a5450a9fe6aae9e7b0c31cb72aad0a220921378dd6218893b084",
+    "c08dce1331fea8d12442b536c28348c72f65c9219b550f946d295b2dd1f676cf",
+    "c11e6b9dbb77bb86c761f166311ee8d5222c6face50a875351e10ec304a0596a",
+    "d10f858649d90e102ecba2daf4631bd73963f63cb73cc995a842e86cc3067190",
+    "d26e194bfad7c78be4d41381786641499a27b45443997280fc493e83652f574d",
+    "d8fae69584cf3bd3cf56d1da812a0fdbaa3fd25c650170782813fab9ed6e7496",
+    "d97602153f0cf79a7ca9ada3f41751e0efb34010bec8a7fb1b2f125744c7f6fd"
+  ],
+  "test_exclusions_note": "The test split excludes pilot and calibration rooms."
+}

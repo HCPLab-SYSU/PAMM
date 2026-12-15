@@ -1,0 +1,6450 @@
+{
+  "grasp_mode": "assisted",
+  "criteria": "At least 3 admitted, unobstructed grasp trials; exclude only when success <= 1/3.",
+  "decisions": {
+    "keep": 326,
+    "pending": 33,
+    "exclude": 9,
+    "review": 3
+  },
+  "variants": [
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/aluminum_foil/AluminumFoil006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater008/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater009/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater011/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cheese_grater/CheeseGrater012/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick013/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/chicken_drumstick/ChickenDrumstick014/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/cinnamon/Cinnamon012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/dish_brush/DishBrush011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag005/model.xml",
+      "outcomes": {
+        "pick_failed": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag008/model.xml",
+      "outcomes": {
+        "pick_failed": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag009/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag011/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/flour_bag/FlourBag012/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 1,
+        "held": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 1,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup013/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup014/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup015/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup016/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup017/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup018/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup019/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup020/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup021/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup022/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup023/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup024/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/glass_cup/GlassCup025/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/honey_bottle/HoneyBottle009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/hotdog_bun/HotdogBun012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube/IceCube006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray001/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray002/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray004/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray005/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 1,
+        "held": 3
+      },
+      "valid_grasp_trials": 5,
+      "successes": 3,
+      "decision": "review",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray007/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/ice_cube_tray/IceCubeTray008/model.xml",
+      "outcomes": {
+        "pick_failed": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice008/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice011/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/juice/Juice012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/kebab_skewer/KebabSkewer006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lemon_wedge/LemonWedge012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/lettuce/Lettuce010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/marshmallow/Marshmallow006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mayonnaise/Mayonnaise012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/measuring_cup/MeasuringCup012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/mustard/Mustard012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle005/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle013/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle014/model.xml",
+      "outcomes": {
+        "admission_rejected": 3,
+        "held": 1
+      },
+      "valid_grasp_trials": 1,
+      "successes": 1,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle015/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle016/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/OilBottle017/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle005/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle013/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle014/model.xml",
+      "outcomes": {
+        "admission_rejected": 3,
+        "held": 1
+      },
+      "valid_grasp_trials": 1,
+      "successes": 1,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle015/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle016/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/oil_and_vinegar_bottle/VinegarBottle017/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika011/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/paprika/Paprika012/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/peeler/Peeler006/model.xml",
+      "outcomes": {
+        "pick_failed": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher004/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 1,
+        "environment_obstructed": 1
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher008/model.xml",
+      "outcomes": {
+        "pick_failed": 1,
+        "admission_rejected": 1,
+        "held": 2
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher009/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher013/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 1,
+        "environment_obstructed": 1
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher014/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "environment_obstructed": 1
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher015/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/pitcher/Pitcher016/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer001/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "held": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 2,
+      "successes": 1,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer008/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/reamer/Reamer012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/PepperShaker012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/salt_and_pepper_shaker/SaltShaker012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread002/model.xml",
+      "outcomes": {
+        "pick_failed": 1,
+        "admission_rejected": 1,
+        "held": 2
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread008/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/sandwich_bread/SandwichBread012/model.xml",
+      "outcomes": {
+        "pick_failed": 2,
+        "admission_rejected": 1,
+        "held": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 1,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser009/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser010/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser011/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/soap_dispenser/SoapDispenser012/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/spray/Spray008/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer001/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "held": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 2,
+      "successes": 1,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer004/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "pick_failed": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer007/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "pick_failed": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 0,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer008/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "held": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer010/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "held": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/strainer/Strainer012/model.xml",
+      "outcomes": {
+        "admission_rejected": 2,
+        "held": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle002/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle003/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle004/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle005/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle006/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 2
+      },
+      "valid_grasp_trials": 2,
+      "successes": 2,
+      "decision": "pending",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/syrup_bottle/SyrupBottle007/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware028/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware029/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1,
+        "pick_failed": 2
+      },
+      "valid_grasp_trials": 5,
+      "successes": 3,
+      "decision": "review",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware030/model.xml",
+      "outcomes": {
+        "pick_failed": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware031/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1,
+        "pick_failed": 2
+      },
+      "valid_grasp_trials": 5,
+      "successes": 3,
+      "decision": "review",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware032/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware033/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware034/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware036/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware037/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware038/model.xml",
+      "outcomes": {
+        "pick_failed": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware039/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/tupperware/Tupperware040/model.xml",
+      "outcomes": {
+        "held": 5,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 5,
+      "successes": 5,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814,
+        483615,
+        224149
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric001/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "contactless_or_unstable_lift": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric009/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric011/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/turmeric/Turmeric012/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/whisk/Whisk006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon001/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon002/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon003/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon004/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon005/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon006/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon007/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon008/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon009/model.xml",
+      "outcomes": {
+        "held": 2,
+        "admission_rejected": 1,
+        "pick_failed": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon010/model.xml",
+      "outcomes": {
+        "held": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 3,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon011/model.xml",
+      "outcomes": {
+        "pick_failed": 1,
+        "admission_rejected": 1,
+        "held": 2
+      },
+      "valid_grasp_trials": 3,
+      "successes": 2,
+      "decision": "keep",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    },
+    {
+      "variant": "lightwheel/wooden_spoon/WoodenSpoon012/model.xml",
+      "outcomes": {
+        "pick_failed": 3,
+        "admission_rejected": 1
+      },
+      "valid_grasp_trials": 3,
+      "successes": 0,
+      "decision": "exclude",
+      "seeds": [
+        703003,
+        271657,
+        706006,
+        365814
+      ]
+    }
+  ],
+  "variant_blacklist": [
+    "lightwheel/flour_bag/FlourBag005/model.xml",
+    "lightwheel/flour_bag/FlourBag008/model.xml",
+    "lightwheel/flour_bag/FlourBag012/model.xml",
+    "lightwheel/ice_cube_tray/IceCubeTray008/model.xml",
+    "lightwheel/peeler/Peeler006/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread012/model.xml",
+    "lightwheel/tupperware/Tupperware030/model.xml",
+    "lightwheel/tupperware/Tupperware038/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon012/model.xml"
+  ],
+  "schema_version": "asset-policy/1",
+  "variant_whitelist": [
+    "lightwheel/aluminum_foil/AluminumFoil001/model.xml",
+    "lightwheel/aluminum_foil/AluminumFoil002/model.xml",
+    "lightwheel/aluminum_foil/AluminumFoil003/model.xml",
+    "lightwheel/aluminum_foil/AluminumFoil004/model.xml",
+    "lightwheel/aluminum_foil/AluminumFoil005/model.xml",
+    "lightwheel/aluminum_foil/AluminumFoil006/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater001/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater002/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater003/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater004/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater005/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater006/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater007/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater008/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater009/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater010/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater011/model.xml",
+    "lightwheel/cheese_grater/CheeseGrater012/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick001/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick002/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick003/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick004/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick005/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick007/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick009/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick010/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick011/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick012/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick013/model.xml",
+    "lightwheel/chicken_drumstick/ChickenDrumstick014/model.xml",
+    "lightwheel/cinnamon/Cinnamon001/model.xml",
+    "lightwheel/cinnamon/Cinnamon002/model.xml",
+    "lightwheel/cinnamon/Cinnamon003/model.xml",
+    "lightwheel/cinnamon/Cinnamon004/model.xml",
+    "lightwheel/cinnamon/Cinnamon005/model.xml",
+    "lightwheel/cinnamon/Cinnamon006/model.xml",
+    "lightwheel/cinnamon/Cinnamon007/model.xml",
+    "lightwheel/cinnamon/Cinnamon008/model.xml",
+    "lightwheel/cinnamon/Cinnamon009/model.xml",
+    "lightwheel/cinnamon/Cinnamon010/model.xml",
+    "lightwheel/cinnamon/Cinnamon011/model.xml",
+    "lightwheel/cinnamon/Cinnamon012/model.xml",
+    "lightwheel/dish_brush/DishBrush002/model.xml",
+    "lightwheel/dish_brush/DishBrush004/model.xml",
+    "lightwheel/dish_brush/DishBrush007/model.xml",
+    "lightwheel/dish_brush/DishBrush008/model.xml",
+    "lightwheel/dish_brush/DishBrush011/model.xml",
+    "lightwheel/flour_bag/FlourBag001/model.xml",
+    "lightwheel/flour_bag/FlourBag002/model.xml",
+    "lightwheel/flour_bag/FlourBag003/model.xml",
+    "lightwheel/flour_bag/FlourBag004/model.xml",
+    "lightwheel/flour_bag/FlourBag006/model.xml",
+    "lightwheel/flour_bag/FlourBag007/model.xml",
+    "lightwheel/flour_bag/FlourBag009/model.xml",
+    "lightwheel/flour_bag/FlourBag010/model.xml",
+    "lightwheel/flour_bag/FlourBag011/model.xml",
+    "lightwheel/glass_cup/GlassCup002/model.xml",
+    "lightwheel/glass_cup/GlassCup003/model.xml",
+    "lightwheel/glass_cup/GlassCup004/model.xml",
+    "lightwheel/glass_cup/GlassCup005/model.xml",
+    "lightwheel/glass_cup/GlassCup006/model.xml",
+    "lightwheel/glass_cup/GlassCup007/model.xml",
+    "lightwheel/glass_cup/GlassCup008/model.xml",
+    "lightwheel/glass_cup/GlassCup009/model.xml",
+    "lightwheel/glass_cup/GlassCup010/model.xml",
+    "lightwheel/glass_cup/GlassCup011/model.xml",
+    "lightwheel/glass_cup/GlassCup012/model.xml",
+    "lightwheel/glass_cup/GlassCup013/model.xml",
+    "lightwheel/glass_cup/GlassCup014/model.xml",
+    "lightwheel/glass_cup/GlassCup015/model.xml",
+    "lightwheel/glass_cup/GlassCup016/model.xml",
+    "lightwheel/glass_cup/GlassCup017/model.xml",
+    "lightwheel/glass_cup/GlassCup018/model.xml",
+    "lightwheel/glass_cup/GlassCup019/model.xml",
+    "lightwheel/glass_cup/GlassCup020/model.xml",
+    "lightwheel/glass_cup/GlassCup021/model.xml",
+    "lightwheel/glass_cup/GlassCup022/model.xml",
+    "lightwheel/glass_cup/GlassCup023/model.xml",
+    "lightwheel/glass_cup/GlassCup024/model.xml",
+    "lightwheel/glass_cup/GlassCup025/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle001/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle002/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle003/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle007/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle008/model.xml",
+    "lightwheel/honey_bottle/HoneyBottle009/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun001/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun002/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun003/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun004/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun005/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun006/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun007/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun008/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun009/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun010/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun011/model.xml",
+    "lightwheel/hotdog_bun/HotdogBun012/model.xml",
+    "lightwheel/ice_cube/IceCube001/model.xml",
+    "lightwheel/ice_cube/IceCube002/model.xml",
+    "lightwheel/ice_cube/IceCube003/model.xml",
+    "lightwheel/ice_cube/IceCube004/model.xml",
+    "lightwheel/ice_cube/IceCube005/model.xml",
+    "lightwheel/ice_cube/IceCube006/model.xml",
+    "lightwheel/ice_cube_tray/IceCubeTray001/model.xml",
+    "lightwheel/ice_cube_tray/IceCubeTray002/model.xml",
+    "lightwheel/ice_cube_tray/IceCubeTray004/model.xml",
+    "lightwheel/ice_cube_tray/IceCubeTray007/model.xml",
+    "lightwheel/juice/Juice002/model.xml",
+    "lightwheel/juice/Juice003/model.xml",
+    "lightwheel/juice/Juice004/model.xml",
+    "lightwheel/juice/Juice005/model.xml",
+    "lightwheel/juice/Juice006/model.xml",
+    "lightwheel/juice/Juice007/model.xml",
+    "lightwheel/juice/Juice008/model.xml",
+    "lightwheel/juice/Juice009/model.xml",
+    "lightwheel/juice/Juice011/model.xml",
+    "lightwheel/juice/Juice012/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer001/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer002/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer003/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer004/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer005/model.xml",
+    "lightwheel/kebab_skewer/KebabSkewer006/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge001/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge002/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge003/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge004/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge005/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge006/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge007/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge008/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge009/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge010/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge011/model.xml",
+    "lightwheel/lemon_wedge/LemonWedge012/model.xml",
+    "lightwheel/lettuce/Lettuce004/model.xml",
+    "lightwheel/lettuce/Lettuce005/model.xml",
+    "lightwheel/lettuce/Lettuce007/model.xml",
+    "lightwheel/lettuce/Lettuce008/model.xml",
+    "lightwheel/lettuce/Lettuce009/model.xml",
+    "lightwheel/lettuce/Lettuce010/model.xml",
+    "lightwheel/marshmallow/Marshmallow001/model.xml",
+    "lightwheel/marshmallow/Marshmallow002/model.xml",
+    "lightwheel/marshmallow/Marshmallow003/model.xml",
+    "lightwheel/marshmallow/Marshmallow004/model.xml",
+    "lightwheel/marshmallow/Marshmallow005/model.xml",
+    "lightwheel/marshmallow/Marshmallow006/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise001/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise002/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise003/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise004/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise005/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise006/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise007/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise008/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise009/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise010/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise011/model.xml",
+    "lightwheel/mayonnaise/Mayonnaise012/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup001/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup002/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup003/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup004/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup005/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup006/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup007/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup008/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup009/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup010/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup011/model.xml",
+    "lightwheel/measuring_cup/MeasuringCup012/model.xml",
+    "lightwheel/mustard/Mustard001/model.xml",
+    "lightwheel/mustard/Mustard002/model.xml",
+    "lightwheel/mustard/Mustard003/model.xml",
+    "lightwheel/mustard/Mustard004/model.xml",
+    "lightwheel/mustard/Mustard005/model.xml",
+    "lightwheel/mustard/Mustard006/model.xml",
+    "lightwheel/mustard/Mustard007/model.xml",
+    "lightwheel/mustard/Mustard008/model.xml",
+    "lightwheel/mustard/Mustard009/model.xml",
+    "lightwheel/mustard/Mustard010/model.xml",
+    "lightwheel/mustard/Mustard011/model.xml",
+    "lightwheel/mustard/Mustard012/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle001/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle003/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle004/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle006/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle007/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/OilBottle013/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle001/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle003/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle004/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle006/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle007/model.xml",
+    "lightwheel/oil_and_vinegar_bottle/VinegarBottle013/model.xml",
+    "lightwheel/paprika/Paprika001/model.xml",
+    "lightwheel/paprika/Paprika002/model.xml",
+    "lightwheel/paprika/Paprika003/model.xml",
+    "lightwheel/paprika/Paprika004/model.xml",
+    "lightwheel/paprika/Paprika005/model.xml",
+    "lightwheel/paprika/Paprika006/model.xml",
+    "lightwheel/paprika/Paprika007/model.xml",
+    "lightwheel/paprika/Paprika008/model.xml",
+    "lightwheel/paprika/Paprika009/model.xml",
+    "lightwheel/paprika/Paprika010/model.xml",
+    "lightwheel/paprika/Paprika011/model.xml",
+    "lightwheel/paprika/Paprika012/model.xml",
+    "lightwheel/peeler/Peeler001/model.xml",
+    "lightwheel/peeler/Peeler002/model.xml",
+    "lightwheel/peeler/Peeler003/model.xml",
+    "lightwheel/peeler/Peeler004/model.xml",
+    "lightwheel/peeler/Peeler005/model.xml",
+    "lightwheel/pitcher/Pitcher001/model.xml",
+    "lightwheel/pitcher/Pitcher003/model.xml",
+    "lightwheel/pitcher/Pitcher005/model.xml",
+    "lightwheel/pitcher/Pitcher006/model.xml",
+    "lightwheel/pitcher/Pitcher008/model.xml",
+    "lightwheel/pitcher/Pitcher009/model.xml",
+    "lightwheel/pitcher/Pitcher015/model.xml",
+    "lightwheel/pitcher/Pitcher016/model.xml",
+    "lightwheel/reamer/Reamer002/model.xml",
+    "lightwheel/reamer/Reamer003/model.xml",
+    "lightwheel/reamer/Reamer004/model.xml",
+    "lightwheel/reamer/Reamer005/model.xml",
+    "lightwheel/reamer/Reamer006/model.xml",
+    "lightwheel/reamer/Reamer007/model.xml",
+    "lightwheel/reamer/Reamer008/model.xml",
+    "lightwheel/reamer/Reamer009/model.xml",
+    "lightwheel/reamer/Reamer010/model.xml",
+    "lightwheel/reamer/Reamer011/model.xml",
+    "lightwheel/reamer/Reamer012/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker001/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker002/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker003/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker004/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker005/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker006/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker007/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker008/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker009/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker010/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker011/model.xml",
+    "lightwheel/salt_and_pepper_shaker/PepperShaker012/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker001/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker002/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker003/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker004/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker005/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker006/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker007/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker008/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker009/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker010/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker011/model.xml",
+    "lightwheel/salt_and_pepper_shaker/SaltShaker012/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread002/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread003/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread004/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread005/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread006/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread007/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread008/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread009/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread010/model.xml",
+    "lightwheel/sandwich_bread/SandwichBread011/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser001/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser002/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser003/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser004/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser005/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser006/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser007/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser008/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser009/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser010/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser011/model.xml",
+    "lightwheel/soap_dispenser/SoapDispenser012/model.xml",
+    "lightwheel/spray/Spray004/model.xml",
+    "lightwheel/spray/Spray006/model.xml",
+    "lightwheel/strainer/Strainer002/model.xml",
+    "lightwheel/strainer/Strainer003/model.xml",
+    "lightwheel/strainer/Strainer005/model.xml",
+    "lightwheel/strainer/Strainer006/model.xml",
+    "lightwheel/strainer/Strainer009/model.xml",
+    "lightwheel/strainer/Strainer011/model.xml",
+    "lightwheel/syrup_bottle/SyrupBottle003/model.xml",
+    "lightwheel/syrup_bottle/SyrupBottle004/model.xml",
+    "lightwheel/syrup_bottle/SyrupBottle007/model.xml",
+    "lightwheel/tupperware/Tupperware028/model.xml",
+    "lightwheel/tupperware/Tupperware032/model.xml",
+    "lightwheel/tupperware/Tupperware033/model.xml",
+    "lightwheel/tupperware/Tupperware034/model.xml",
+    "lightwheel/tupperware/Tupperware036/model.xml",
+    "lightwheel/tupperware/Tupperware037/model.xml",
+    "lightwheel/tupperware/Tupperware039/model.xml",
+    "lightwheel/tupperware/Tupperware040/model.xml",
+    "lightwheel/turmeric/Turmeric001/model.xml",
+    "lightwheel/turmeric/Turmeric002/model.xml",
+    "lightwheel/turmeric/Turmeric003/model.xml",
+    "lightwheel/turmeric/Turmeric004/model.xml",
+    "lightwheel/turmeric/Turmeric005/model.xml",
+    "lightwheel/turmeric/Turmeric006/model.xml",
+    "lightwheel/turmeric/Turmeric007/model.xml",
+    "lightwheel/turmeric/Turmeric008/model.xml",
+    "lightwheel/turmeric/Turmeric009/model.xml",
+    "lightwheel/turmeric/Turmeric010/model.xml",
+    "lightwheel/turmeric/Turmeric011/model.xml",
+    "lightwheel/turmeric/Turmeric012/model.xml",
+    "lightwheel/whisk/Whisk001/model.xml",
+    "lightwheel/whisk/Whisk002/model.xml",
+    "lightwheel/whisk/Whisk003/model.xml",
+    "lightwheel/whisk/Whisk004/model.xml",
+    "lightwheel/whisk/Whisk005/model.xml",
+    "lightwheel/whisk/Whisk006/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon001/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon002/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon003/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon004/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon005/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon006/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon007/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon008/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon009/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon010/model.xml",
+    "lightwheel/wooden_spoon/WoodenSpoon011/model.xml"
+  ],
+  "category_counts": {
+    "aluminum_foil": 6,
+    "cheese_grater": 12,
+    "chicken_drumstick": 12,
+    "cinnamon": 12,
+    "dish_brush": 5,
+    "flour_bag": 9,
+    "glass_cup": 24,
+    "honey_bottle": 6,
+    "hotdog_bun": 12,
+    "ice_cube": 6,
+    "ice_cube_tray": 4,
+    "juice": 10,
+    "kebab_skewer": 6,
+    "lemon_wedge": 12,
+    "lettuce": 6,
+    "marshmallow": 6,
+    "mayonnaise": 12,
+    "measuring_cup": 12,
+    "mustard": 12,
+    "oil_and_vinegar_bottle": 12,
+    "paprika": 12,
+    "peeler": 5,
+    "pitcher": 8,
+    "reamer": 11,
+    "salt_and_pepper_shaker": 24,
+    "sandwich_bread": 10,
+    "soap_dispenser": 12,
+    "spray": 2,
+    "strainer": 6,
+    "syrup_bottle": 3,
+    "tupperware": 8,
+    "turmeric": 12,
+    "whisk": 6,
+    "wooden_spoon": 11
+  }
+}

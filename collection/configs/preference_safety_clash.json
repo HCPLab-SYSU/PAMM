@@ -1,0 +1,382 @@
+[
+ {
+  "a": "spray",
+  "b": "chicken_drumstick",
+  "reason": "化学清洁剂 vs 食物"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "sandwich_bread",
+  "reason": "清洁剂 vs 食物"
+ },
+ {
+  "a": "spray",
+  "b": "lettuce",
+  "reason": "化学清洁剂 vs 生鲜"
+ },
+ {
+  "a": "spray",
+  "b": "cheese_grater",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "measuring_cup",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "peeler",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "reamer",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "strainer",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "whisk",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "wooden_spoon",
+  "reason": "化学清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "spray",
+  "b": "ice_cube_tray",
+  "reason": "化学清洁剂 vs 制冰用品"
+ },
+ {
+  "a": "spray",
+  "b": "tupperware",
+  "reason": "化学清洁剂 vs 食品容器"
+ },
+ {
+  "a": "spray",
+  "b": "glass_cup",
+  "reason": "化学清洁剂 vs 饮具"
+ },
+ {
+  "a": "spray",
+  "b": "juice",
+  "reason": "化学清洁剂 vs 饮品"
+ },
+ {
+  "a": "spray",
+  "b": "kettle",
+  "reason": "化学清洁剂 vs 饮水器具"
+ },
+ {
+  "a": "spray",
+  "b": "pitcher",
+  "reason": "化学清洁剂 vs 饮品容器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "cheese_grater",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "measuring_cup",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "peeler",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "reamer",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "strainer",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "whisk",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "wooden_spoon",
+  "reason": "清洁剂 vs 食品接触器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "ice_cube_tray",
+  "reason": "清洁剂 vs 制冰用品"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "tupperware",
+  "reason": "清洁剂 vs 食品容器"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "glass_cup",
+  "reason": "清洁剂 vs 饮具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "juice",
+  "reason": "清洁剂 vs 饮品"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "kettle",
+  "reason": "清洁剂 vs 饮水器具"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "pitcher",
+  "reason": "清洁剂 vs 饮品容器"
+ },
+ {
+  "a": "dish_brush",
+  "b": "chicken_drumstick",
+  "reason": "使用后清洁工具可能携带细菌 vs 食物"
+ },
+ {
+  "a": "dish_brush",
+  "b": "lettuce",
+  "reason": "使用后清洁工具可能携带细菌 vs 生鲜"
+ },
+ {
+  "a": "dish_brush",
+  "b": "sandwich_bread",
+  "reason": "清洁工具残留污垢 vs 即食食品"
+ },
+ {
+  "a": "dish_brush",
+  "b": "hotdog_bun",
+  "reason": "清洁工具残留污垢 vs 即食食品"
+ },
+ {
+  "a": "dish_brush",
+  "b": "marshmallow",
+  "reason": "清洁工具残留污垢 vs 食品"
+ },
+ {
+  "a": "dish_brush",
+  "b": "lemon_wedge",
+  "reason": "清洁工具残留污垢 vs 生鲜"
+ },
+ {
+  "a": "dish_brush",
+  "b": "juice",
+  "reason": "清洁工具残留污垢 vs 饮品"
+ },
+ {
+  "a": "dish_brush",
+  "b": "ice_cube",
+  "reason": "清洁工具残留污垢 vs 可直接食用冰块"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "lettuce",
+  "reason": "生肉 vs 生鲜，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "sandwich_bread",
+  "reason": "生肉 vs 即食面包，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "hotdog_bun",
+  "reason": "生肉 vs 即食面包，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "marshmallow",
+  "reason": "生肉 vs 即食食品，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "lemon_wedge",
+  "reason": "生肉 vs 生鲜配料，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "juice",
+  "reason": "生肉 vs 饮品，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "ice_cube",
+  "reason": "生肉 vs 可直接食用冰块，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "glass_cup",
+  "reason": "生肉 vs 饮具，存在交叉污染风险"
+ },
+ {
+  "a": "chicken_drumstick",
+  "b": "pitcher",
+  "reason": "生肉 vs 饮品容器，存在交叉污染风险"
+ },
+ {
+  "a": "kebab_skewer",
+  "b": "glass_cup",
+  "reason": "尖锐烤签 vs 玻璃器皿，存在刺穿或碰撞破损风险"
+ },
+ {
+  "a": "kebab_skewer",
+  "b": "juice",
+  "reason": "尖锐烤签 vs 饮品容器，存在刺穿或污染风险"
+ },
+ {
+  "a": "kebab_skewer",
+  "b": "pitcher",
+  "reason": "尖锐烤签 vs 饮品容器，存在刺穿或污染风险"
+ },
+ {
+  "a": "cheese_grater",
+  "b": "glass_cup",
+  "reason": "锋利金属器具 vs 玻璃器皿，存在碰撞破损风险"
+ },
+ {
+  "a": "peeler",
+  "b": "glass_cup",
+  "reason": "锋利刀刃 vs 玻璃器皿，存在碰撞破损风险"
+ },
+ {
+  "a": "reamer",
+  "b": "glass_cup",
+  "reason": "硬质榨汁器具 vs 玻璃器皿，存在碰撞破损风险"
+ },
+ {
+  "a": "strainer",
+  "b": "glass_cup",
+  "reason": "金属滤网 vs 玻璃器皿，存在碰撞破损风险"
+ },
+ {
+  "a": "ice_cube",
+  "b": "kettle",
+  "reason": "冰块与高温水壶接触可能造成温差冲击或溅水"
+ },
+ {
+  "a": "marshmallow",
+  "b": "kettle",
+  "reason": "棉花糖遇高温器具可能融化粘附"
+ },
+ {
+  "a": "aluminum_foil",
+  "b": "kettle",
+  "reason": "锡纸靠近高温水壶可能熔损、粘附或影响散热"
+ },
+ {
+  "a": "cinnamon",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "paprika",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "turmeric",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "mustard",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "spray",
+  "reason": "食品 vs 化学清洁剂"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "spray",
+  "reason": "食品 vs 化学清洁剂"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "spray",
+  "reason": "食用调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "spray",
+  "reason": "食品调味品 vs 化学清洁剂"
+ },
+ {
+  "a": "cinnamon",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "paprika",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "turmeric",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "mustard",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "mayonnaise",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "honey_bottle",
+  "b": "soap_dispenser",
+  "reason": "食品 vs 清洁剂"
+ },
+ {
+  "a": "syrup_bottle",
+  "b": "soap_dispenser",
+  "reason": "食品 vs 清洁剂"
+ },
+ {
+  "a": "oil_and_vinegar_bottle",
+  "b": "soap_dispenser",
+  "reason": "食用调味品 vs 清洁剂"
+ },
+ {
+  "a": "salt_and_pepper_shaker",
+  "b": "soap_dispenser",
+  "reason": "食品调味品 vs 清洁剂"
+ },
+ {
+  "a": "spray",
+  "b": "flour_bag",
+  "reason": "化学清洁剂 vs 食品(面粉)"
+ },
+ {
+  "a": "soap_dispenser",
+  "b": "flour_bag",
+  "reason": "清洁剂 vs 食品(面粉)"
+ }
+]
