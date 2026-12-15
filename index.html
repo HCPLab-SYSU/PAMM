@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=4">
+  <link rel="stylesheet" href="assets/site.css?v=5">
   <script src="assets/site.js?v=5" defer></script>
 </head>
 <body>
@@ -304,7 +304,7 @@
       <div class="wrap">
         <div class="section-intro reveal">
           <div>
-            <p class="eyebrow">— 03 · Metrics, data &amp; harness</p>
+            <p class="eyebrow">— 03 · Metrics, rewards, data &amp; harness</p>
             <h2 id="method-title">Measuring how, <br>not just whether.</h2>
           </div>
           <p>Terminal-state checks cannot distinguish a careful staging sequence from a shortcut that finishes in the same layout. PAMM turns process preferences into continuous trajectory scores, dense RL rewards, and a language-guided control harness.</p>
@@ -312,9 +312,10 @@
 
         <div class="method-shell reveal" data-method-tabs>
           <div class="method-tabs" role="tablist" aria-label="Method components">
-            <button type="button" role="tab" data-mtab="metrics" aria-selected="true"><span class="tab-idx">01</span>History-Aware Metrics &amp; RL Reward</button>
-            <button type="button" role="tab" data-mtab="pipeline" aria-selected="false"><span class="tab-idx">02</span>Preference-Aware Data Pipeline</button>
-            <button type="button" role="tab" data-mtab="harness" aria-selected="false"><span class="tab-idx">03</span>Language-Guided Control Harness</button>
+            <button type="button" role="tab" data-mtab="metrics" aria-selected="true"><span class="tab-idx">01</span>History-Aware Metrics</button>
+            <button type="button" role="tab" data-mtab="rewards" aria-selected="false"><span class="tab-idx">02</span>Preference RL Rewards</button>
+            <button type="button" role="tab" data-mtab="pipeline" aria-selected="false"><span class="tab-idx">03</span>Preference-Aware Data Pipeline</button>
+            <button type="button" role="tab" data-mtab="harness" aria-selected="false"><span class="tab-idx">04</span>Language-Guided Control Harness</button>
           </div>
 
           <!-- Panel 1: Metrics -->
@@ -335,7 +336,7 @@
                 </div>
                 <p class="method-footnote">Validated via blind VLM visual judging: GPT-6.2 Astra rating raw overhead videos agrees with PAMM’s analytical PC scores on <strong>87.4%–97.4%</strong> of same-layout pairs.</p>
               </div>
-              <div class="metric-cards">
+              <div class="metric-cards stacked">
                 <div class="metric-card">
                   <code>SR / SPL</code>
                   <h4>Task Competence</h4>
@@ -351,10 +352,39 @@
                   <h4>Trajectory Compliance vs. Terminal</h4>
                   <p>PS evaluates weighted scores at termination; PC integrates normalized step scores across the active execution horizon.</p>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Four-Preference RL Rewards -->
+          <div class="method-panel" id="mpanel-rewards" role="tabpanel" hidden>
+            <div class="method-split">
+              <div class="method-prose">
+                <h3>Dense RL supervision per preference</h3>
+                <p>PAMM converts each process preference into a verifiable state potential <strong>Φ<sub>k,t</sub></strong> evaluated after every action chunk. Rather than relying on sparse terminal checks, online <strong>Flow-SDE PPO</strong> combines per-preference progress with object-return progress, a <strong>+10</strong> terminal completion bonus, and a mild time decay to discourage post-achievement stalling.</p>
+                <p>Crucially, the four rewards reflect distinct structural credit assignment: <strong>Functional</strong> and <strong>Categorical</strong> retain historical grouping maxima so staging credit survives final stowing, <strong>Greedy</strong> scores each completed object cycle jointly on grasp count and efficiency, and <strong>Safety</strong> evaluates current-state risk directly with zero-preserving normalization.</p>
+                <p class="method-footnote">Adapting mixed-preference <strong>π<sub>0.5</sub>/M</strong> with these process rewards lifts Safety PC by <strong>+67.42 pts</strong> (8.62% → 76.04%) and raises ISR to <strong>48.33%–56.50%</strong> across all four preferences.</p>
+              </div>
+              <div class="metric-cards">
                 <div class="metric-card">
-                  <code>r<sub>t</sub> = Δψ<sub>k,t</sub></code>
-                  <h4>Time-Discounted RL Reward</h4>
-                  <p>Potential-difference progress scaled by (1 − αt/T<sub>max</sub>) rewards early preference realization without incentivizing stalling.</p>
+                  <code><span class="pref-dot functional"></span><span>Φ<sub>F</sub> · Functional</span></code>
+                  <h4>Connected Functional Grouping</h4>
+                  <p>Credits stable co-placement of complementary objects (54 pairs) within 0.35 m via each group’s peak connected-cluster size, plus an RL proximity bonus for stable temporary staging.</p>
+                </div>
+                <div class="metric-card">
+                  <code><span class="pref-dot categorical"></span><span>Φ<sub>C</sub> · Categorical</span></code>
+                  <h4>Pairwise Category Cohesion</h4>
+                  <p>Scores same-category pairs at 1 when grouped within 0.35 m or co-stowed at their home, and exp(−d/δ) when awaiting return apart; retains each group’s best historical average.</p>
+                </div>
+                <div class="metric-card">
+                  <code><span class="pref-dot greedy"></span><span>Φ<sub>G</sub> · Greedy</span></code>
+                  <h4>Single-Grasp &amp; Path Efficiency</h4>
+                  <p>Couples single-pickup efficiency (1/n<sub>j</sub>, penalizing staging re-grasps or drops) with shortest-route ratio per object cycle, referenced to matched expert decision length in RL.</p>
+                </div>
+                <div class="metric-card">
+                  <code><span class="pref-dot safety"></span><span>Φ<sub>S</sub> · Safety</span></code>
+                  <h4>Real-Time Hazard Control</h4>
+                  <p>Evaluated strictly on the current state (+1 safe stowage, −exp(−d/δ) unsafe staging, minus active 26-pair risk groups), using zero-preserving normalization to decouple mitigation gains from ongoing risk penalties.</p>
                 </div>
               </div>
             </div>
@@ -638,7 +668,6 @@
               <svg class="icon res-arrow"><use href="#i-arrow-up-right"/></svg>
             </a>
           </div>
-          <p class="release">Simulation datasets, fine-tuned checkpoints, real-world evaluation recordings, and the public leaderboard are live on Hugging Face; remaining code and real-world training data will be released before December 15, 2026.</p>
 
           <div class="citation-card">
             <div class="citation-head">
