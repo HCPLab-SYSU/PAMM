@@ -86,7 +86,7 @@ pamm-eval --suite agent40 --limit 1 --steps 2 \
 
 Check `runs/first/summary.json` for the result. The case directory contains the trajectory and scoring report. See the [benchmark guide](benchmark/README.md#evaluate-a-policy) for full-length evaluations on `agent40` and `seen161`.
 
-## Run PAMM with PhyAgentOS
+## 🤖 Run PAMM with PhyAgentOS
 
 Use the `pamm` skill in [PhyAgentOS](https://github.com/PhyAgentOS/PhyAgentOS-core) to evaluate Franka π₀.₅ policies in RoboCasa. The `agent40` suite covers 40 requests. The `seen161` suite tests all four preferences on each of 161 kitchen layouts.
 
