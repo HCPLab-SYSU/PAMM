@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=6">
-  <script src="assets/site.js?v=5" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=7">
+  <script src="assets/site.js?v=6" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -148,12 +148,16 @@
         <h2 id="news-heading">News</h2>
         <div>
           <div class="news-entry">
-            <time datetime="2026-12-15">2026/12/15</time>
-            <p>Released the PAMM codebase, including <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/collection/README.md" target="_blank" rel="noopener">simulation data collection</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/training/README.md" target="_blank" rel="noopener">π₀.₅ behavior cloning and inference</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/benchmark/README.md" target="_blank" rel="noopener">the evaluation benchmark</a>, and <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/harness/README.md" target="_blank" rel="noopener">the Agent Harness</a>.</p>
+            <time datetime="2026-12-18">2026/12/18</time>
+            <p>The PAMM benchmark is now live on <a href="https://github.com/PhyAgentOS/PhyAgentOS-core" target="_blank" rel="noopener">PhyAgentOS</a>. Use the <code>pamm</code> skill to run evaluations.</p>
           </div>
           <details>
             <summary>Earlier updates</summary>
             <ol>
+              <li class="news-entry">
+                <time datetime="2026-12-15">2026/12/15</time>
+                <p>Released the PAMM codebase, including <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/collection/README.md" target="_blank" rel="noopener">simulation data collection</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/training/README.md" target="_blank" rel="noopener">π₀.₅ behavior cloning and inference</a>, <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/benchmark/README.md" target="_blank" rel="noopener">the evaluation benchmark</a>, and <a href="https://github.com/HCPLab-SYSU/PAMM/blob/main/harness/README.md" target="_blank" rel="noopener">the Agent Harness</a>.</p>
+              </li>
               <li class="news-entry">
                 <time datetime="2026-12-09">2026/12/09</time>
                 <p>Released the <a href="https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld" target="_blank" rel="noopener">Unitree G1D training dataset</a> with 402 VR demonstrations and 1.09M frames in LeRobot v3.0 format.</p>
@@ -289,6 +293,36 @@
             <p class="pref-example"><strong>Example:</strong> Close a hazardous open drawer or secure fragile glassware and chemical cleaners first.</p>
           </article>
         </div>
+
+        <article id="phyagentos" class="skill-demo reveal" aria-labelledby="skill-title">
+          <div>
+            <p class="eyebrow">Benchmark demo</p>
+            <h3 id="skill-title">Run PAMM on PhyAgentOS</h3>
+            <p id="skill-description">Use the <code>pamm</code> skill to evaluate π₀.₅ policies in RoboCasa. Compare task success and preference compliance across four preferences on the same kitchen layouts.</p>
+          </div>
+          <div class="media-shell" data-player="phyagentos">
+            <div class="media-viewport">
+              <video id="skill-video" controls playsinline preload="metadata" width="1280" height="800" poster="assets/media/pamm_os.jpg" aria-label="PAMM evaluation in PhyAgentOS with a two-camera replay and score verification" aria-describedby="skill-description">
+                <source src="assets/media/pamm_os.mp4" type="video/mp4">
+                <a href="assets/media/pamm_os.mp4">Watch the PhyAgentOS demo</a>
+              </video>
+              <button class="big-play" type="button" hidden aria-label="Play PhyAgentOS demo">
+                <svg class="icon"><use href="#i-play"/></svg>
+              </button>
+            </div>
+            <div class="media-controls" hidden>
+              <button class="ctrl-btn" data-action="play" type="button" aria-label="Play or pause demo">
+                <svg class="icon"><use href="#i-play"/></svg>
+              </button>
+              <label class="ctrl-scrub-wrap">
+                <input class="ctrl-scrub" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek demo">
+              </label>
+              <button class="ctrl-btn" data-action="fullscreen" type="button" aria-label="Fullscreen">
+                <svg class="icon"><use href="#i-expand"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
 
         <div class="figure-explorer reveal" data-tabs>
           <div class="tab-strip" role="group" aria-label="Benchmark figures">

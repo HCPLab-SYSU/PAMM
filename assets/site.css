@@ -897,6 +897,30 @@ h3 {
 }
 .pref-example strong { color: var(--ink); font-weight: 600; }
 
+/* PhyAgentOS evaluation demo */
+.skill-demo {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(0, 2fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+  padding-block: clamp(28px, 3.5vw, 48px);
+  margin-bottom: 32px;
+  border-block: 1px solid var(--line);
+}
+.skill-demo h3 {
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+}
+#skill-description { margin-top: 16px; color: var(--muted); text-wrap: pretty; }
+.skill-demo code, .news-entry code { font: 500 0.91em/1.4 var(--mono); color: var(--ink); }
+.skill-demo .media-shell { box-shadow: var(--shadow-card); }
+.skill-demo video { aspect-ratio: 8 / 5; }
+.skill-demo .ctrl-scrub-wrap, .skill-demo .ctrl-scrub { min-width: 0; }
+.skill-demo .media-shell:fullscreen { display: flex; flex-direction: column; }
+.skill-demo .media-shell:fullscreen .media-viewport { flex: 1; min-height: 0; }
+.skill-demo .media-shell:fullscreen video { height: 100%; }
+
 .figure-explorer {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -1752,6 +1776,9 @@ pre#bibtex {
 }
 
 @media (max-width: 960px) {
+  .skill-demo { grid-template-columns: minmax(0, 1fr); }
+  .skill-demo h3 { font-size: clamp(2rem, 5vw, 2.6rem); }
+  #skill-description { max-width: 62ch; }
   .nav-pill { width: 100%; justify-content: space-between; }
   .nav-cta { display: none; }
   .js #site-nav {
@@ -1795,6 +1822,8 @@ pre#bibtex {
 }
 
 @media (max-width: 560px) {
+  .skill-demo .media-controls { padding: 6px 8px; gap: 6px; }
+  .skill-demo .big-play { width: 48px; height: 48px; }
   .hero-inner { min-height: 620px; justify-content: flex-end; padding-block: 140px 84px; }
   .hero-media { object-position: 82% center; }
   .hero-shade {

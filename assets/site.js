@@ -130,7 +130,7 @@ new IntersectionObserver(([entry]) => {
 }).observe(heroVideo);
 
 /* ==========================================================================
-   4. Custom Bespoke Video Player Chrome (Film + Episodes)
+   4. Video controls for the film, benchmark demo and episodes
    ========================================================================== */
 function formatTime(sec) {
   if (!Number.isFinite(sec) || sec < 0) return "0:00";
@@ -151,6 +151,7 @@ function initCustomPlayer(shell) {
   const scrub = one(".ctrl-scrub", controls);
 
   controls.hidden = false;
+  one(".big-play", shell).hidden = false;
   video.controls = false;
   allPlayers.push(video);
 
@@ -160,10 +161,10 @@ function initCustomPlayer(shell) {
     const playing = !video.paused && !video.ended;
     shell.classList.toggle("is-playing", playing);
     one("use", playBtn).setAttribute("href", playing ? "#i-pause" : "#i-play");
-    one("use", muteBtn).setAttribute("href", video.muted || video.volume === 0 ? "#i-mute" : "#i-volume");
+    if (muteBtn) one("use", muteBtn).setAttribute("href", video.muted || video.volume === 0 ? "#i-mute" : "#i-volume");
     const dur = Number.isFinite(video.duration) ? video.duration : 0;
     const cur = video.currentTime || 0;
-    timeEl.textContent = formatTime(cur) + " / " + formatTime(dur);
+    if (timeEl) timeEl.textContent = formatTime(cur) + " / " + formatTime(dur);
     if (!seeking) {
       const pct = dur > 0 ? (cur / dur) * 100 : 0;
       scrub.value = String(Math.round(pct * 10));
@@ -184,10 +185,12 @@ function initCustomPlayer(shell) {
 
   viewport.addEventListener("click", togglePlay);
   playBtn.addEventListener("click", togglePlay);
-  muteBtn.addEventListener("click", () => { video.muted = !video.muted; syncUI(); });
+  muteBtn?.addEventListener("click", () => { video.muted = !video.muted; syncUI(); });
   fsBtn.addEventListener("click", () => {
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-    else (shell.requestFullscreen ? shell.requestFullscreen() : video.requestFullscreen?.()).catch?.(() => {});
+    else if (shell.requestFullscreen) shell.requestFullscreen().catch(() => {});
+    else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+    else video.requestFullscreen?.().catch(() => {});
   });
 
   scrub.addEventListener("input", () => {
@@ -196,7 +199,7 @@ function initCustomPlayer(shell) {
     scrub.style.setProperty("--pct", pct.toFixed(2) + "%");
     if (Number.isFinite(video.duration)) {
       video.currentTime = (pct / 100) * video.duration;
-      timeEl.textContent = formatTime(video.currentTime) + " / " + formatTime(video.duration);
+      if (timeEl) timeEl.textContent = formatTime(video.currentTime) + " / " + formatTime(video.duration);
     }
   });
   scrub.addEventListener("change", () => { seeking = false; });
@@ -209,6 +212,7 @@ function initCustomPlayer(shell) {
 }
 
 const filmPlayer = initCustomPlayer(one('[data-player="film"]'));
+initCustomPlayer(one('[data-player="phyagentos"]'));
 const episodePlayer = initCustomPlayer(one('[data-player="episode"]'));
 
 one("#watch-film").addEventListener("click", () => {

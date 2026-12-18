@@ -27,6 +27,7 @@
 
 ## News
 
+- **December 18, 2026** — The PAMM benchmark is now live on [PhyAgentOS](https://github.com/PhyAgentOS/PhyAgentOS-core). Use the `pamm` skill to run evaluations.
 - **December 15, 2026** — Released the PAMM codebase, including [simulation data collection](collection/README.md), [π₀.₅ behavior cloning and inference](training/README.md), [the evaluation benchmark](benchmark/README.md), and [the Agent Harness](harness/README.md).
 - **December 9, 2026** — Released the [real-world Unitree G1D training dataset](https://huggingface.co/datasets/pamm-project/pamm-g1d-realworld) (`402` VR-teleoperated demonstrations, `1.09M` frames, LeRobot v3.0) on [Hugging Face](https://huggingface.co/pamm-project).
 - **December 8, 2026**
@@ -84,6 +85,55 @@ pamm-eval --suite agent40 --limit 1 --steps 2 \
 ```
 
 Check `runs/first/summary.json` for the result. The case directory contains the trajectory and scoring report. See the [benchmark guide](benchmark/README.md#evaluate-a-policy) for full-length evaluations on `agent40` and `seen161`.
+
+## Run PAMM with PhyAgentOS
+
+Use the `pamm` skill in [PhyAgentOS](https://github.com/PhyAgentOS/PhyAgentOS-core) to evaluate Franka π₀.₅ policies in RoboCasa. The `agent40` suite covers 40 requests. The `seen161` suite tests all four preferences on each of 161 kitchen layouts.
+
+<details>
+<summary>Prepare a PhyAgentOS evaluation workspace</summary>
+
+Start at the PAMM repository root on Linux x86-64 with Python 3.11, CUDA, EGL, FFmpeg, GitHub CLI and Hugging Face CLI. Prepare the [simulator and kitchen assets](collection/deploy/README.md) and the [OpenPI environment](training/README.md#environment). The skill requires 18,000 MiB of free GPU memory. The five checkpoints occupy about 62 GB.
+
+Run these commands in a fresh shell. The setup script prepares the simulator and policy runtimes, checks the model files and installs PhyAgentOS in the workspace.
+
+```bash
+export BP_SIM_ENV="$PWD/collection/.venv"
+export BP_POLICY_ENV="$PWD/training/vendor/openpi/.venv"
+export BP_ROOT="$(realpath ../pamm-phyagentos)"
+export BP_SIM_ROOT="$BP_ROOT/simulator"
+export BP_MODEL_ROOT="$BP_ROOT/checkpoints"
+mkdir -p "$BP_SIM_ROOT"
+ln -s "$PWD/collection/.deps" "$BP_SIM_ROOT/deps"
+cd "$BP_ROOT"
+gh repo clone sxshco/benchmark-pamm
+git -C benchmark-pamm checkout --detach 698093172ac76f7ac0ba28ade0a19d36b8f23b2d
+hf download pamm-project/pamm-franka-simulation-pi0.5 \
+  --revision 4d88ea0e3788a59189350130781f6d24d7cb17a8 \
+  --local-dir "$BP_MODEL_ROOT"
+bash benchmark-pamm/scripts/bootstrap.sh
+```
+
+</details>
+
+From the evaluation workspace, install the published skill and inspect its profiles.
+
+```bash
+source environments/activate.sh
+paos skill install pamm
+paos skill inspect pamm
+```
+
+Run the mixed policy (`pi05`) on all 40 requests with the official step budget for each task.
+
+```bash
+bash benchmark-pamm/scripts/evaluate.sh pi05 --suite agent40 --all
+bash benchmark-pamm/scripts/dora-service.sh stop
+```
+
+Select `pi05_f`, `pi05_c`, `pi05_g` or `pi05_s` to evaluate a preference-specific policy on its matching requests. Use `--suite seen161` for the larger suite or replace `--all` with `--task-ids` followed by zero-based request IDs to run a subset.
+
+The runner prints the path to `summary.json` on the `SUMMARY` line. Compare task success and preference compliance in the summary and inspect per-request scores in `metrics.csv`.
 
 ## 📦 Datasets & Models
 
