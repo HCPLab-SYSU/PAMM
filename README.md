@@ -88,14 +88,16 @@ Check `runs/first/summary.json` for the result. The case directory contains the 
 
 ## 🤖 Run PAMM with PhyAgentOS
 
-Use the `pamm` skill in [PhyAgentOS](https://github.com/PhyAgentOS/PhyAgentOS-core) to evaluate Franka π₀.₅ policies in RoboCasa. The `agent40` suite covers 40 requests. The `seen161` suite tests all four preferences on each of 161 kitchen layouts.
+The [PhyAgentOS](https://github.com/PhyAgentOS/PhyAgentOS-core) agent uses the `pamm` Skill to orchestrate Franka π₀.₅ evaluations in RoboCasa. Describe the policy, tasks and metrics in natural language.
+
+> Use the `pamm` Skill to evaluate the mixed π₀.₅ policy (`pi05`) on all 40 requests in `agent40` with each task’s official step budget. For each preference (F, C, G, S), report the number of requests scored, success rate (SR) and preference compliance (PC). Share the path to `summary.json`.
 
 <details>
-<summary>Prepare a PhyAgentOS evaluation workspace</summary>
+<summary>Set up the evaluation workspace and install the <code>pamm</code> Skill</summary>
 
-Start at the PAMM repository root on Linux x86-64 with Python 3.11, CUDA, EGL, FFmpeg, GitHub CLI and Hugging Face CLI. Prepare the [simulator and kitchen assets](collection/deploy/README.md) and the [OpenPI environment](training/README.md#environment). The skill requires 18,000 MiB of free GPU memory. The five checkpoints occupy about 62 GB.
+Start at the PAMM repository root on Linux x86-64 with Python 3.11, CUDA, EGL, FFmpeg, GitHub CLI and Hugging Face CLI. Prepare the [simulator and kitchen assets](collection/deploy/README.md) and the [OpenPI environment](training/README.md#environment). The Skill requires 18,000 MiB of free GPU memory. The five checkpoints occupy about 62 GB.
 
-Run these commands in a fresh shell. The setup script prepares the simulator and policy runtimes, checks the model files and installs PhyAgentOS in the workspace.
+Run these commands in a fresh shell to prepare the simulator and policy runtimes, verify the checkpoints and install PhyAgentOS, the `pamm` Skill and its nodes.
 
 ```bash
 export BP_SIM_ENV="$PWD/collection/.venv"
@@ -112,28 +114,29 @@ hf download pamm-project/pamm-franka-simulation-pi0.5 \
   --revision 4d88ea0e3788a59189350130781f6d24d7cb17a8 \
   --local-dir "$BP_MODEL_ROOT"
 bash benchmark-pamm/scripts/bootstrap.sh
+source environments/activate.sh
+paos onboard
 ```
+
+In the same shell, [connect a model provider](https://github.com/PhyAgentOS/PhyAgentOS-core#2-connect-a-model) for the agent. Run `paos skill inspect pamm` to view the installed profiles.
+
+For an existing PhyAgentOS workspace with the PAMM simulator and checkpoints configured, install the Skill from the registry with `paos skill install pamm`.
 
 </details>
 
-From the evaluation workspace, install the published skill and inspect its profiles.
+From the evaluation workspace, start the Skill runtime for the mixed policy and open a conversation with the agent.
 
 ```bash
 source environments/activate.sh
-paos skill install pamm
-paos skill inspect pamm
+paos skill start pamm --profile pi05
+paos agent
 ```
 
-Run the mixed policy (`pi05`) on all 40 requests with the official step budget for each task.
+Send the request above. The agent starts a `pamm.policy` session and waits for it to reach `running`. It reads the task IDs from `pamm.benchmark.describe`, passes them to `pamm.benchmark.run` and monitors progress. Once the run finishes, the agent reads `summary.json`, reports the scores and closes the policy session. The same directory contains per-request scores in `metrics.csv`.
 
-```bash
-bash benchmark-pamm/scripts/evaluate.sh pi05 --suite agent40 --all
-bash benchmark-pamm/scripts/dora-service.sh stop
-```
+To select a subset, give the agent the zero-based task IDs. For all four preferences across 161 kitchen layouts, ask it to run `seen161`. For a preference-specific policy, set `--profile` to `pi05_f`, `pi05_c`, `pi05_g` or `pi05_s` and ask for the matching requests.
 
-Select `pi05_f`, `pi05_c`, `pi05_g` or `pi05_s` to evaluate a preference-specific policy on its matching requests. Use `--suite seen161` for the larger suite or replace `--all` with `--task-ids` followed by zero-based request IDs to run a subset.
-
-The runner prints the path to `summary.json` on the `SUMMARY` line. Compare task success and preference compliance in the summary and inspect per-request scores in `metrics.csv`.
+After the conversation, run `paos skill stop pamm` to release the runtime.
 
 ## 📦 Datasets & Models
 
