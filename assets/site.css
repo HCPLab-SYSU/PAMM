@@ -554,6 +554,7 @@ h1 {
 }
 .news-entry a:hover { text-decoration-color: currentColor; }
 .news-entry p { text-wrap: pretty; }
+.news-entry code { font: 500 0.91em/1.4 var(--mono); color: var(--ink); }
 .news-band summary {
   width: fit-content;
   margin-top: 12px;
@@ -896,30 +897,6 @@ h3 {
   line-height: 1.48;
 }
 .pref-example strong { color: var(--ink); font-weight: 600; }
-
-/* PhyAgentOS evaluation demo */
-.skill-demo {
-  display: grid;
-  grid-template-columns: minmax(280px, 1fr) minmax(0, 2fr);
-  gap: clamp(28px, 4vw, 56px);
-  align-items: center;
-  padding-block: clamp(28px, 3.5vw, 48px);
-  margin-bottom: 32px;
-  border-block: 1px solid var(--line);
-}
-.skill-demo h3 {
-  font-size: clamp(2rem, 3.2vw, 3rem);
-  letter-spacing: -0.035em;
-  line-height: 1.06;
-}
-#skill-description { margin-top: 16px; color: var(--muted); text-wrap: pretty; }
-.skill-demo code, .news-entry code { font: 500 0.91em/1.4 var(--mono); color: var(--ink); }
-.skill-demo .media-shell { box-shadow: var(--shadow-card); }
-.skill-demo video { aspect-ratio: 8 / 5; }
-.skill-demo .ctrl-scrub-wrap, .skill-demo .ctrl-scrub { min-width: 0; }
-.skill-demo .media-shell:fullscreen { display: flex; flex-direction: column; }
-.skill-demo .media-shell:fullscreen .media-viewport { flex: 1; min-height: 0; }
-.skill-demo .media-shell:fullscreen video { height: 100%; }
 
 .figure-explorer {
   background: var(--surface);
@@ -1505,6 +1482,28 @@ h3 {
   max-width: 68ch;
 }
 
+/* PhyAgentOS evaluation demo */
+.skill-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: 24px;
+  padding: clamp(16px, 2vw, 24px);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--dark-line);
+  background: var(--dark-2);
+}
+.skill-demo h3 { font-size: clamp(1.6rem, 2.4vw, 2.15rem); line-height: 1.1; }
+.skill-demo p { margin: 14px 0 20px; color: rgba(220, 228, 235, 0.78); text-wrap: pretty; }
+.skill-demo code { font: 500 0.94em/1.4 var(--mono); color: var(--amber-soft); }
+.skill-demo .media-shell { border-radius: var(--radius-sm); box-shadow: none; }
+.skill-demo video { aspect-ratio: 8 / 5; }
+.skill-demo .ctrl-scrub-wrap, .skill-demo .ctrl-scrub { min-width: 0; }
+.skill-demo .media-shell:fullscreen { display: flex; flex-direction: column; }
+.skill-demo .media-shell:fullscreen .media-viewport { flex: 1; min-height: 0; }
+.skill-demo .media-shell:fullscreen video { height: 100%; }
+
 /* ==========================================================================
    05 · Rollout Case Studies
    ========================================================================== */
@@ -1776,9 +1775,6 @@ pre#bibtex {
 }
 
 @media (max-width: 960px) {
-  .skill-demo { grid-template-columns: minmax(0, 1fr); }
-  .skill-demo h3 { font-size: clamp(2rem, 5vw, 2.6rem); }
-  #skill-description { max-width: 62ch; }
   .nav-pill { width: 100%; justify-content: space-between; }
   .nav-cta { display: none; }
   .js #site-nav {
@@ -1810,6 +1806,7 @@ pre#bibtex {
 }
 
 @media (max-width: 780px) {
+  .skill-demo { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .news-inner { grid-template-columns: 1fr; gap: 18px; }
   .news-entry { grid-template-columns: 1fr; gap: 6px; font-size: 0.95rem; }
   .section-intro { grid-template-columns: 1fr; gap: 16px; }
